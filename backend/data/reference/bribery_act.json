@@ -1,0 +1,638 @@
+{
+  "doc_id": "UK_BRIBERY_ACT_2010",
+  "title": "Bribery Act 2010",
+  "doc_type": "national_law",
+  "jurisdiction": "UK",
+  "defined_terms": [
+    {
+      "term": "Relevant function or activity",
+      "definition_text": "A function or activity is relevant if it falls within subsection (2) and meets one or more of conditions A to C. Subsection (2): (a) any function of a public nature, (b) any activity connected with a business, (c) any activity performed in the course of a person's employment, (d) any activity performed by or on behalf of a body of persons (whether corporate or unincorporate). Condition A: person performing it is expected to perform it in good faith. Condition B: person performing it is expected to perform it impartially. Condition C: person performing it is in a position of trust by virtue of performing it. A function or activity is relevant even if it has no connection with the United Kingdom and is performed outside the United Kingdom.",
+      "source_provision": "UKBA/S3"
+    },
+    {
+      "term": "Improper performance",
+      "definition_text": "A relevant function or activity is performed improperly if it is performed in breach of a relevant expectation, and is to be treated as being performed improperly if there is a failure to perform the function or activity and that failure is itself a breach of a relevant expectation. 'Relevant expectation' in relation to condition A or B means the expectation mentioned in the condition concerned, and in relation to condition C means any expectation as to the manner in which, or the reasons for which, the function or activity will be performed that arises from the position of trust.",
+      "source_provision": "UKBA/S4"
+    },
+    {
+      "term": "Expectation test",
+      "definition_text": "The test of what is expected is a test of what a reasonable person in the United Kingdom would expect in relation to the performance of the type of function or activity concerned. In deciding what such a person would expect in relation to the performance of a function or activity where the performance is not subject to the law of any part of the United Kingdom, any local custom or practice is to be disregarded unless it is permitted or required by the written law applicable to the country or territory concerned.",
+      "source_provision": "UKBA/S5"
+    },
+    {
+      "term": "Foreign public official",
+      "definition_text": "An individual who (a) holds a legislative, administrative or judicial position of any kind, whether appointed or elected, of a country or territory outside the United Kingdom (or any subdivision of such a country or territory), (b) exercises a public function for or on behalf of a country or territory outside the United Kingdom (or any subdivision), or for any public agency or public enterprise of that country or territory (or subdivision), or (c) is an official or agent of a public international organisation.",
+      "source_provision": "UKBA/S6_5"
+    },
+    {
+      "term": "Public international organisation",
+      "definition_text": "An organisation whose members are any of the following: (a) countries or territories, (b) governments of countries or territories, (c) other public international organisations, (d) a mixture of any of the above.",
+      "source_provision": "UKBA/S6_6"
+    },
+    {
+      "term": "Associated person",
+      "definition_text": "For the purposes of section 7, a person ('A') is associated with C if (disregarding any bribe under consideration) A is a person who performs services for or on behalf of C. The capacity in which A performs services does not matter. A may be C's employee, agent or subsidiary. Whether A is associated is determined by reference to all the relevant circumstances. If A is an employee of C, it is to be presumed unless the contrary is shown that A performs services for or on behalf of C.",
+      "source_provision": "UKBA/S8"
+    },
+    {
+      "term": "Relevant commercial organisation",
+      "definition_text": "(a) a body which is incorporated under the law of any part of the United Kingdom and which carries on a business (whether there or elsewhere), (b) any other body corporate (wherever incorporated) which carries on a business, or part of a business, in any part of the United Kingdom, (c) a partnership which is formed under the law of any part of the United Kingdom and which carries on a business (whether there or elsewhere), or (d) any other partnership (wherever formed) which carries on a business, or part of a business, in any part of the United Kingdom. A trade or profession is a business.",
+      "source_provision": "UKBA/S7_5"
+    },
+    {
+      "term": "Close connection with the United Kingdom",
+      "definition_text": "A person has a close connection with the United Kingdom if, and only if, the person was one of the following at the time the acts or omissions were done or made: (a) a British citizen, (b) a British overseas territories citizen, (c) a British National (Overseas), (d) a British Overseas citizen, (e) a person who under the British Nationality Act 1981 was a British subject, (f) a British protected person, (g) an individual ordinarily resident in the United Kingdom, (h) a body incorporated under the law of any part of the United Kingdom, (i) a Scottish partnership.",
+      "source_provision": "UKBA/S12_4"
+    }
+  ],
+  "provisions": [
+
+    {
+      "id": "UKBA/S1_CASE1",
+      "parent_id": "UKBA/S1",
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "1",
+      "paragraph": "case_1",
+      "title": "Offences of bribing another person — Case 1 (intent to induce/reward)",
+      "full_text": "(1) A person (\"P\") is guilty of an offence if either of the following cases applies. (2) Case 1 is where— (a) P offers, promises or gives a financial or other advantage to another person, and (b) P intends the advantage— (i) to induce a person to perform improperly a relevant function or activity, or (ii) to reward a person for the improper performance of such a function or activity. (4) In case 1 it does not matter whether the person to whom the advantage is offered, promised or given is the same person as the person who is to perform, or has performed, the function or activity concerned. (5) In cases 1 and 2 it does not matter whether the advantage is offered, promised or given by P directly or through a third party.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person (P)", "original_text": "A person (\"P\") is guilty of an offence"},
+        "conduct": {"value": ["offers", "promises", "gives"], "original_text": "P offers, promises or gives a financial or other advantage to another person"},
+        "recipient": {"value": "another person", "original_text": "to another person", "conditions": ["need not be the same person as the one who performs the function (s.1(4))"]},
+        "advantage": {"value": "financial or other advantage", "original_text": "a financial or other advantage"},
+        "mens_rea": {"value": "intends to induce or reward improper performance", "original_text": "P intends the advantage— (i) to induce a person to perform improperly a relevant function or activity, or (ii) to reward a person for the improper performance of such a function or activity"},
+        "mode": {"value": ["directly", "through a third party"], "original_text": "it does not matter whether the advantage is offered, promised or given by P directly or through a third party"},
+        "purpose": {"value": ["induce improper performance of relevant function or activity", "reward improper performance of relevant function or activity"], "original_text": "to induce a person to perform improperly a relevant function or activity, or to reward a person for the improper performance", "conditions": ["improper performance = breach of relevant expectation (s.4)", "relevant function = public function, business activity, employment, body of persons (s.3)", "expectation test = reasonable person in UK (s.5)"]},
+        "beneficiary": null
+      },
+      "sanctions": {
+        "criminal": true,
+        "civil": false,
+        "administrative": false,
+        "imprisonment_max": "10 years (on indictment); 12 months (summary)",
+        "fine_max": "unlimited (on indictment); statutory maximum (summary)",
+        "other": ["non-individuals: unlimited fine only"],
+        "details": "S.11(1)-(2). Individual: up to 10 years imprisonment and/or unlimited fine on indictment. Non-individual (body corporate): unlimited fine."
+      },
+      "jurisdiction": {
+        "territorial": true,
+        "nationality_based": true,
+        "extraterritorial": true,
+        "universal": false,
+        "details": "S.12: offence committed if any act or omission forming part of offence takes place in UK. Extraterritorial if person has 'close connection' with UK (s.12(2)-(4))."
+      },
+      "cross_references": ["3", "4", "5", "11", "12"],
+      "notes": "Recipient of advantage and person who performs improperly need not be the same person."
+    },
+
+    {
+      "id": "UKBA/S1_CASE2",
+      "parent_id": "UKBA/S1",
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "1",
+      "paragraph": "case_2",
+      "title": "Offences of bribing another person — Case 2 (acceptance itself constitutes improper performance)",
+      "full_text": "(3) Case 2 is where— (a) P offers, promises or gives a financial or other advantage to another person, and (b) P knows or believes that the acceptance of the advantage would itself constitute the improper performance of a relevant function or activity. (5) In cases 1 and 2 it does not matter whether the advantage is offered, promised or given by P directly or through a third party.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person (P)", "original_text": "A person (\"P\") is guilty of an offence"},
+        "conduct": {"value": ["offers", "promises", "gives"], "original_text": "P offers, promises or gives a financial or other advantage to another person"},
+        "recipient": {"value": "another person", "original_text": "to another person"},
+        "advantage": {"value": "financial or other advantage", "original_text": "a financial or other advantage"},
+        "mens_rea": {"value": "knows or believes that acceptance would itself constitute improper performance", "original_text": "P knows or believes that the acceptance of the advantage would itself constitute the improper performance of a relevant function or activity"},
+        "mode": {"value": ["directly", "through a third party"], "original_text": "it does not matter whether the advantage is offered, promised or given by P directly or through a third party"},
+        "purpose": {"value": "acceptance of advantage itself constitutes improper performance", "conditions": ["no specific quid pro quo required — the mere acceptance is the improper act"]},
+        "beneficiary": null
+      },
+      "sanctions": {
+        "criminal": true,
+        "civil": false,
+        "administrative": false,
+        "imprisonment_max": "10 years (on indictment); 12 months (summary)",
+        "fine_max": "unlimited (on indictment); statutory maximum (summary)",
+        "other": ["non-individuals: unlimited fine only"],
+        "details": "S.11(1)-(2)."
+      },
+      "jurisdiction": {
+        "territorial": true,
+        "nationality_based": true,
+        "extraterritorial": true,
+        "universal": false,
+        "details": "S.12: territorial + close connection extraterritoriality."
+      },
+      "cross_references": ["3", "4", "5", "11", "12"]
+    },
+
+    {
+      "id": "UKBA/S2_CASE3",
+      "parent_id": "UKBA/S2",
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "2",
+      "paragraph": "case_3",
+      "title": "Offences relating to being bribed — Case 3 (request/acceptance with intent)",
+      "full_text": "(1) A person (\"R\") is guilty of an offence if any of the following cases applies. (2) Case 3 is where R requests, agrees to receive or accepts a financial or other advantage intending that, in consequence, a relevant function or activity should be performed improperly (whether by R or another person). (6) In cases 3 to 6 it does not matter— (a) whether R requests, agrees to receive or accepts (or is to request, agree to receive or accept) the advantage directly or through a third party, (b) whether the advantage is (or is to be) for the benefit of R or another person.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person (R)", "original_text": "A person (\"R\") is guilty of an offence"},
+        "conduct": {"value": ["requests", "agrees to receive", "accepts"], "original_text": "R requests, agrees to receive or accepts a financial or other advantage"},
+        "recipient": null,
+        "advantage": {"value": "financial or other advantage", "original_text": "a financial or other advantage"},
+        "mens_rea": {"value": "intending that relevant function or activity should be performed improperly", "original_text": "intending that, in consequence, a relevant function or activity should be performed improperly (whether by R or another person)"},
+        "mode": {"value": ["directly", "through a third party"], "original_text": "it does not matter whether R requests, agrees to receive or accepts the advantage directly or through a third party"},
+        "purpose": {"value": "improper performance of relevant function or activity by R or another person"},
+        "beneficiary": {"value": ["R", "another person"], "original_text": "whether the advantage is (or is to be) for the benefit of R or another person"}
+      },
+      "sanctions": {
+        "criminal": true,
+        "civil": false,
+        "administrative": false,
+        "imprisonment_max": "10 years (on indictment); 12 months (summary)",
+        "fine_max": "unlimited (on indictment); statutory maximum (summary)",
+        "other": ["non-individuals: unlimited fine only"],
+        "details": "S.11(1)-(2)."
+      },
+      "jurisdiction": {
+        "territorial": true,
+        "nationality_based": true,
+        "extraterritorial": true,
+        "universal": false,
+        "details": "S.12: territorial + close connection extraterritoriality."
+      },
+      "cross_references": ["3", "4", "5", "11", "12"]
+    },
+
+    {
+      "id": "UKBA/S2_CASE4",
+      "parent_id": "UKBA/S2",
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "2",
+      "paragraph": "case_4",
+      "title": "Offences relating to being bribed — Case 4 (request/acceptance itself constitutes improper performance)",
+      "full_text": "(3) Case 4 is where— (a) R requests, agrees to receive or accepts a financial or other advantage, and (b) the request, agreement or acceptance itself constitutes the improper performance by R of a relevant function or activity. (7) In cases 4 to 6 it does not matter whether R knows or believes that the performance of the function or activity is improper.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person (R)", "original_text": "A person (\"R\") is guilty of an offence"},
+        "conduct": {"value": ["requests", "agrees to receive", "accepts"], "original_text": "R requests, agrees to receive or accepts a financial or other advantage"},
+        "recipient": null,
+        "advantage": {"value": "financial or other advantage"},
+        "mens_rea": {"value": "none required — does not matter whether R knows or believes performance is improper", "original_text": "In cases 4 to 6 it does not matter whether R knows or believes that the performance of the function or activity is improper"},
+        "mode": {"value": ["directly", "through a third party"]},
+        "purpose": {"value": "request, agreement or acceptance itself constitutes improper performance by R", "original_text": "the request, agreement or acceptance itself constitutes the improper performance by R of a relevant function or activity"},
+        "beneficiary": {"value": ["R", "another person"]}
+      },
+      "sanctions": {
+        "criminal": true,
+        "civil": false,
+        "administrative": false,
+        "imprisonment_max": "10 years (on indictment); 12 months (summary)",
+        "fine_max": "unlimited (on indictment); statutory maximum (summary)",
+        "other": ["non-individuals: unlimited fine only"],
+        "details": "S.11(1)-(2)."
+      },
+      "jurisdiction": {
+        "territorial": true,
+        "nationality_based": true,
+        "extraterritorial": true,
+        "universal": false,
+        "details": "S.12."
+      },
+      "cross_references": ["3", "4", "5", "11", "12"],
+      "notes": "No mens rea requirement — objective test. R need not know or believe conduct is improper."
+    },
+
+    {
+      "id": "UKBA/S2_CASE5",
+      "parent_id": "UKBA/S2",
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "2",
+      "paragraph": "case_5",
+      "title": "Offences relating to being bribed — Case 5 (reward for improper performance)",
+      "full_text": "(4) Case 5 is where R requests, agrees to receive or accepts a financial or other advantage as a reward for the improper performance (whether by R or another person) of a relevant function or activity. (7) In cases 4 to 6 it does not matter whether R knows or believes that the performance of the function or activity is improper.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person (R)"},
+        "conduct": {"value": ["requests", "agrees to receive", "accepts"], "original_text": "R requests, agrees to receive or accepts a financial or other advantage"},
+        "recipient": null,
+        "advantage": {"value": "financial or other advantage"},
+        "mens_rea": {"value": "none required — does not matter whether R knows or believes performance is improper", "original_text": "it does not matter whether R knows or believes that the performance of the function or activity is improper"},
+        "mode": {"value": ["directly", "through a third party"]},
+        "purpose": {"value": "reward for improper performance of relevant function or activity by R or another person", "original_text": "as a reward for the improper performance (whether by R or another person) of a relevant function or activity"},
+        "beneficiary": {"value": ["R", "another person"]}
+      },
+      "sanctions": {
+        "criminal": true,
+        "civil": false,
+        "administrative": false,
+        "imprisonment_max": "10 years (on indictment); 12 months (summary)",
+        "fine_max": "unlimited (on indictment); statutory maximum (summary)",
+        "other": ["non-individuals: unlimited fine only"],
+        "details": "S.11(1)-(2)."
+      },
+      "jurisdiction": {
+        "territorial": true,
+        "nationality_based": true,
+        "extraterritorial": true,
+        "universal": false,
+        "details": "S.12."
+      },
+      "cross_references": ["3", "4", "5", "11", "12"]
+    },
+
+    {
+      "id": "UKBA/S2_CASE6",
+      "parent_id": "UKBA/S2",
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "2",
+      "paragraph": "case_6",
+      "title": "Offences relating to being bribed — Case 6 (improper performance in anticipation/consequence)",
+      "full_text": "(5) Case 6 is where, in anticipation of or in consequence of R requesting, agreeing to receive or accepting a financial or other advantage, a relevant function or activity is performed improperly— (a) by R, or (b) by another person at R's request or with R's assent or acquiescence. (7) In cases 4 to 6 it does not matter whether R knows or believes that the performance of the function or activity is improper. (8) In case 6, where a person other than R is performing the function or activity, it also does not matter whether that person knows or believes that the performance of the function or activity is improper.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person (R)"},
+        "conduct": {"value": ["requests", "agrees to receive", "accepts"], "original_text": "R requesting, agreeing to receive or accepting a financial or other advantage"},
+        "recipient": null,
+        "advantage": {"value": "financial or other advantage"},
+        "mens_rea": {"value": "none required — neither R nor the person performing needs to know or believe performance is improper", "original_text": "it does not matter whether R knows or believes that the performance of the function or activity is improper ... it also does not matter whether that person knows or believes that the performance of the function or activity is improper"},
+        "mode": {"value": ["directly", "through a third party"]},
+        "purpose": {"value": "improper performance of relevant function or activity in anticipation of or in consequence of the advantage", "original_text": "in anticipation of or in consequence of R requesting, agreeing to receive or accepting a financial or other advantage, a relevant function or activity is performed improperly", "conditions": ["by R, or by another person at R's request or with R's assent or acquiescence"]},
+        "beneficiary": {"value": ["R", "another person"]}
+      },
+      "sanctions": {
+        "criminal": true,
+        "civil": false,
+        "administrative": false,
+        "imprisonment_max": "10 years (on indictment); 12 months (summary)",
+        "fine_max": "unlimited (on indictment); statutory maximum (summary)",
+        "other": ["non-individuals: unlimited fine only"],
+        "details": "S.11(1)-(2)."
+      },
+      "jurisdiction": {
+        "territorial": true,
+        "nationality_based": true,
+        "extraterritorial": true,
+        "universal": false,
+        "details": "S.12."
+      },
+      "cross_references": ["3", "4", "5", "11", "12"],
+      "notes": "Broadest passive bribery offence. No mens rea for R or the person performing. Covers anticipatory and consequential improper performance."
+    },
+
+    {
+      "id": "UKBA/S3",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "3",
+      "paragraph": null,
+      "title": "Function or activity to which bribe relates",
+      "full_text": "(1) For the purposes of this Act a function or activity is a relevant function or activity if— (a) it falls within subsection (2), and (b) meets one or more of conditions A to C. (2) The following functions and activities fall within this subsection— (a) any function of a public nature, (b) any activity connected with a business, (c) any activity performed in the course of a person's employment, (d) any activity performed by or on behalf of a body of persons (whether corporate or unincorporate). (3) Condition A is that a person performing the function or activity is expected to perform it in good faith. (4) Condition B is that a person performing the function or activity is expected to perform it impartially. (5) Condition C is that a person performing the function or activity is in a position of trust by virtue of performing it. (6) A function or activity is a relevant function or activity even if it— (a) has no connection with the United Kingdom, and (b) is performed in a country or territory outside the United Kingdom. (7) In this section \"business\" includes trade or profession.",
+      "deontic_strength": "mandatory",
+      "normative_force": "definition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": null,
+        "conduct": null,
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": ["1", "2", "4", "5"],
+      "notes": "Defines scope of 'relevant function or activity' for all offences. Notably covers functions with no UK connection performed entirely outside UK."
+    },
+
+    {
+      "id": "UKBA/S4",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "4",
+      "paragraph": null,
+      "title": "Improper performance to which bribe relates",
+      "full_text": "(1) For the purposes of this Act a relevant function or activity— (a) is performed improperly if it is performed in breach of a relevant expectation, and (b) is to be treated as being performed improperly if there is a failure to perform the function or activity and that failure is itself a breach of a relevant expectation. (2) In subsection (1) \"relevant expectation\"— (a) in relation to a function or activity which meets condition A or B, means the expectation mentioned in the condition concerned, and (b) in relation to a function or activity which meets condition C, means any expectation as to the manner in which, or the reasons for which, the function or activity will be performed that arises from the position of trust mentioned in that condition. (3) Anything that a person does (or omits to do) arising from or in connection with that person's past performance of a relevant function or activity is to be treated for the purposes of this Act as being done (or omitted) by that person in the performance of that function or activity.",
+      "deontic_strength": "mandatory",
+      "normative_force": "definition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": null,
+        "conduct": null,
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": ["3", "5"],
+      "notes": "Defines 'improper performance' as breach of relevant expectation. Covers both acts and omissions, including past performance."
+    },
+
+    {
+      "id": "UKBA/S5",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "5",
+      "paragraph": null,
+      "title": "Expectation test",
+      "full_text": "(1) For the purposes of sections 3 and 4, the test of what is expected is a test of what a reasonable person in the United Kingdom would expect in relation to the performance of the type of function or activity concerned. (2) In deciding what such a person would expect in relation to the performance of a function or activity where the performance is not subject to the law of any part of the United Kingdom, any local custom or practice is to be disregarded unless it is permitted or required by the written law applicable to the country or territory concerned. (3) In subsection (2) \"written law\" means law contained in— (a) any written constitution, or provision made by or under legislation, applicable to the country or territory concerned, or (b) any judicial decision which is so applicable and is evidenced in published written sources.",
+      "deontic_strength": "mandatory",
+      "normative_force": "definition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": null,
+        "conduct": null,
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": ["3", "4"],
+      "notes": "UK-centric objective test. Local custom disregarded unless permitted by written law. Significant for international application."
+    },
+
+    {
+      "id": "UKBA/S6",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "6",
+      "paragraph": null,
+      "title": "Bribery of foreign public officials",
+      "full_text": "(1) A person (\"P\") who bribes a foreign public official (\"F\") is guilty of an offence if P's intention is to influence F in F's capacity as a foreign public official. (2) P must also intend to obtain or retain— (a) business, or (b) an advantage in the conduct of business. (3) P bribes F if, and only if— (a) directly or through a third party, P offers, promises or gives any financial or other advantage— (i) to F, or (ii) to another person at F's request or with F's assent or acquiescence, and (b) F is neither permitted nor required by the written law applicable to F to be influenced in F's capacity as a foreign public official by the offer, promise or gift. (4) References in this section to influencing F in F's capacity as a foreign public official mean influencing F in the performance of F's functions as such an official, which includes— (a) any omission to exercise those functions, and (b) any use of F's position as such an official, even if not within F's authority.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person (P)", "original_text": "A person (\"P\") who bribes a foreign public official (\"F\") is guilty of an offence"},
+        "conduct": {"value": ["offers", "promises", "gives"], "original_text": "P offers, promises or gives any financial or other advantage"},
+        "recipient": {"value": ["foreign public official (F)", "another person at F's request or with F's assent or acquiescence"], "original_text": "to F, or to another person at F's request or with F's assent or acquiescence"},
+        "advantage": {"value": "financial or other advantage", "original_text": "any financial or other advantage", "conditions": ["F must not be permitted or required by applicable written law to be influenced by the offer, promise or gift"]},
+        "mens_rea": {"value": "intention to influence F in F's capacity as a foreign public official", "original_text": "P's intention is to influence F in F's capacity as a foreign public official"},
+        "mode": {"value": ["directly", "through a third party"], "original_text": "directly or through a third party"},
+        "purpose": {"value": "obtain or retain business, or an advantage in the conduct of business", "original_text": "P must also intend to obtain or retain— (a) business, or (b) an advantage in the conduct of business"},
+        "beneficiary": {"value": ["F", "another person at F's request or with F's assent or acquiescence"]}
+      },
+      "sanctions": {
+        "criminal": true,
+        "civil": false,
+        "administrative": false,
+        "imprisonment_max": "10 years (on indictment); 12 months (summary)",
+        "fine_max": "unlimited (on indictment); statutory maximum (summary)",
+        "other": ["non-individuals: unlimited fine only"],
+        "details": "S.11(1)-(2)."
+      },
+      "jurisdiction": {
+        "territorial": true,
+        "nationality_based": true,
+        "extraterritorial": true,
+        "universal": false,
+        "details": "S.12: territorial + close connection extraterritoriality."
+      },
+      "cross_references": ["5", "11", "12"],
+      "notes": "Written law defence built into definition of bribery (s.6(3)(b)). Influence includes omission to exercise functions and use of position even if not within authority."
+    },
+
+    {
+      "id": "UKBA/S7",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "7",
+      "paragraph": null,
+      "title": "Failure of commercial organisations to prevent bribery",
+      "full_text": "(1) A relevant commercial organisation (\"C\") is guilty of an offence under this section if a person (\"A\") associated with C bribes another person intending— (a) to obtain or retain business for C, or (b) to obtain or retain an advantage in the conduct of business for C. (2) But it is a defence for C to prove that C had in place adequate procedures designed to prevent persons associated with C from undertaking such conduct. (3) For the purposes of this section, A bribes another person if, and only if, A— (a) is, or would be, guilty of an offence under section 1 or 6 (whether or not A has been prosecuted for such an offence), or (b) would be guilty of such an offence if section 12(2)(c) and (4) were omitted.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "relevant commercial organisation (C)", "original_text": "A relevant commercial organisation (\"C\") is guilty of an offence", "conditions": ["a person (A) associated with C commits bribery under s.1 or s.6", "A intends to obtain or retain business or advantage for C", "associated person defined broadly: employee, agent, subsidiary (s.8)"]},
+        "conduct": {"value": "failure to prevent bribery by associated person", "original_text": "a person (\"A\") associated with C bribes another person"},
+        "recipient": null,
+        "advantage": {"value": "business or advantage in the conduct of business", "original_text": "to obtain or retain business for C, or to obtain or retain an advantage in the conduct of business for C"},
+        "mens_rea": {"value": "strict liability for the organisation", "original_text": "[no mens rea required for C — liability arises from A's conduct]", "exceptions": ["adequate procedures defence: C must prove it had in place adequate procedures designed to prevent associated persons from bribing (s.7(2))"]},
+        "mode": null,
+        "purpose": {"value": "obtain or retain business or advantage in conduct of business for C", "original_text": "intending— (a) to obtain or retain business for C, or (b) to obtain or retain an advantage in the conduct of business for C"},
+        "beneficiary": {"value": "the commercial organisation (C)"}
+      },
+      "sanctions": {
+        "criminal": true,
+        "civil": false,
+        "administrative": false,
+        "imprisonment_max": null,
+        "fine_max": "unlimited",
+        "other": [],
+        "details": "S.11(3). Conviction on indictment only. Unlimited fine. No imprisonment (organisation cannot be imprisoned)."
+      },
+      "jurisdiction": {
+        "territorial": true,
+        "nationality_based": true,
+        "extraterritorial": true,
+        "universal": false,
+        "details": "S.12(5)-(6): offence committed irrespective of whether acts take place in UK or elsewhere. Broadest territorial reach of any Bribery Act offence."
+      },
+      "cross_references": ["1", "6", "8", "9", "11", "12"],
+      "notes": "Goes beyond UNCAC Art. 26 (liability of legal persons). Strict liability with affirmative defence. Secretary of State must publish guidance on adequate procedures (s.9)."
+    },
+
+    {
+      "id": "UKBA/S8",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "8",
+      "paragraph": null,
+      "title": "Meaning of associated person",
+      "full_text": "(1) For the purposes of section 7, a person (\"A\") is associated with C if (disregarding any bribe under consideration) A is a person who performs services for or on behalf of C. (2) The capacity in which A performs services for or on behalf of C does not matter. (3) Accordingly A may (for example) be C's employee, agent or subsidiary. (4) Whether or not A is a person who performs services for or on behalf of C is to be determined by reference to all the relevant circumstances and not merely by reference to the nature of the relationship between A and C. (5) But if A is an employee of C, it is to be presumed unless the contrary is shown that A is a person who performs services for or on behalf of C.",
+      "deontic_strength": "mandatory",
+      "normative_force": "definition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": null,
+        "conduct": null,
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": ["7"],
+      "notes": "Broad definition — all relevant circumstances test. Employee presumption is rebuttable."
+    },
+
+    {
+      "id": "UKBA/S9",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "9",
+      "paragraph": null,
+      "title": "Guidance about commercial organisations preventing bribery",
+      "full_text": "(1) The Secretary of State must publish guidance about procedures that relevant commercial organisations can put in place to prevent persons associated with them from bribing as mentioned in section 7(1). (2) The Secretary of State may, from time to time, publish revisions to guidance under this section or revised guidance. (3) The Secretary of State must consult the Scottish Ministers and the Department of Justice in Northern Ireland before publishing anything under this section.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": "Secretary of State"},
+        "mandate": {"value": "publish guidance about adequate procedures to prevent bribery by associated persons", "original_text": "The Secretary of State must publish guidance about procedures that relevant commercial organisations can put in place to prevent persons associated with them from bribing"},
+        "independence": null,
+        "resources": null,
+        "powers": null,
+        "reporting": null,
+        "accountability": {"value": "must consult Scottish Ministers and Department of Justice in Northern Ireland before publishing"}
+      },
+      "cross_references": ["7", "8"]
+    },
+
+    {
+      "id": "UKBA/S10",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "10",
+      "paragraph": null,
+      "title": "Consent to prosecution",
+      "full_text": "(1) No proceedings for an offence under this Act may be instituted in England and Wales except by or with the consent of— (a) the Director of Public Prosecutions, or (b) the Director of the Serious Fraud Office. (2) No proceedings for an offence under this Act may be instituted in Northern Ireland except by or with the consent of— (a) the Director of Public Prosecutions for Northern Ireland, or (b) the Director of the Serious Fraud Office. (4) The Director of Public Prosecutions and the Director of the Serious Fraud Office must exercise personally any function under subsection (1), (2) or (3) of giving consent.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": ["Director of Public Prosecutions", "Director of Serious Fraud Office", "Director of Public Prosecutions for Northern Ireland"]},
+        "mandate": {"value": "consent to prosecution of Bribery Act offences"},
+        "independence": {"value": "consent function must be exercised personally", "original_text": "must exercise personally any function of giving consent"},
+        "resources": null,
+        "powers": {"value": "personal consent required for all Bribery Act prosecutions"},
+        "reporting": null,
+        "accountability": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UKBA/S12",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "12",
+      "paragraph": null,
+      "title": "Offences under this Act: territorial application",
+      "full_text": "(1) An offence is committed under section 1, 2 or 6 in England and Wales, Scotland or Northern Ireland if any act or omission which forms part of the offence takes place in that part of the United Kingdom. (2) Subsection (3) applies if— (a) no act or omission which forms part of an offence under section 1, 2 or 6 takes place in the United Kingdom, (b) a person's acts or omissions done or made outside the United Kingdom would form part of such an offence if done or made in the United Kingdom, and (c) that person has a close connection with the United Kingdom. (5) An offence is committed under section 7 irrespective of whether the acts or omissions which form part of the offence take place in the United Kingdom or elsewhere.",
+      "deontic_strength": "mandatory",
+      "normative_force": "definition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": null,
+        "conduct": null,
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "jurisdiction": {
+        "territorial": true,
+        "nationality_based": true,
+        "extraterritorial": true,
+        "universal": false,
+        "details": "S.1, S.2, S.6: territorial (any act in UK) + extraterritorial for persons with close connection to UK. S.7: universal — irrespective of where acts take place. Close connection includes British citizens, residents, bodies incorporated in UK, Scottish partnerships."
+      },
+      "cross_references": ["1", "2", "6", "7"],
+      "notes": "S.7 has the broadest territorial reach: offence committed regardless of where acts take place."
+    },
+
+    {
+      "id": "UKBA/S13",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "13",
+      "paragraph": null,
+      "title": "Defence for certain bribery offences etc.",
+      "full_text": "(1) It is a defence for a person charged with a relevant bribery offence to prove that the person's conduct was necessary for— (a) the proper exercise of any function of an intelligence service, or (b) the proper exercise of any function of the armed forces when engaged on active service. (2) The head of each intelligence service must ensure that the service has in place arrangements designed to ensure that any conduct of a member of the service which would otherwise be a relevant bribery offence is necessary for a purpose falling within subsection (1)(a).",
+      "deontic_strength": "mandatory",
+      "normative_force": "exception",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": ["members of intelligence services", "members of armed forces on active service", "civilians subject to service discipline supporting armed forces on active service"]},
+        "conduct": {"value": "conduct that would otherwise be a relevant bribery offence"},
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": {"value": ["proper exercise of function of intelligence service", "proper exercise of function of armed forces on active service"], "original_text": "the person's conduct was necessary for— (a) the proper exercise of any function of an intelligence service, or (b) the proper exercise of any function of the armed forces when engaged on active service"},
+        "beneficiary": null
+      },
+      "cross_references": ["1", "2"],
+      "notes": "Defence applies to s.1 (where not also s.6), s.2, and associated aiding/abetting/conspiracy offences. Does NOT apply to s.6 (bribery of foreign public officials) or s.7 (failure to prevent)."
+    },
+
+    {
+      "id": "UKBA/S14",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "14",
+      "paragraph": null,
+      "title": "Offences under sections 1, 2 and 6 by bodies corporate etc.",
+      "full_text": "(1) This section applies if an offence under section 1, 2 or 6 is committed by a body corporate or a Scottish partnership. (2) If the offence is proved to have been committed with the consent or connivance of— (a) a senior officer of the body corporate or Scottish partnership, or (b) a person purporting to act in such a capacity, the senior officer or person (as well as the body corporate or partnership) is guilty of the offence and liable to be proceeded against and punished accordingly. (4) In this section \"senior officer\" means— (a) in relation to a body corporate, a director, manager, secretary or other similar officer of the body corporate, and (b) in relation to a Scottish partnership, a partner in the partnership.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": ["senior officer of body corporate or Scottish partnership", "person purporting to act as senior officer"], "original_text": "a senior officer of the body corporate or Scottish partnership, or a person purporting to act in such a capacity", "conditions": ["offence by body corporate/partnership must be proved", "senior officer consented to or connived in the offence"]},
+        "conduct": {"value": "consent or connivance in s.1, s.2 or s.6 offence committed by body corporate"},
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": {"value": "consent or connivance", "original_text": "committed with the consent or connivance of a senior officer"},
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "sanctions": {
+        "criminal": true,
+        "civil": false,
+        "administrative": false,
+        "imprisonment_max": "10 years (on indictment); 12 months (summary)",
+        "fine_max": "unlimited (on indictment); statutory maximum (summary)",
+        "other": [],
+        "details": "Senior officer liable as if they committed the primary offence — same penalties as s.1/s.2/s.6."
+      },
+      "cross_references": ["1", "2", "6", "12"],
+      "notes": "Separate from s.7 corporate liability. This is liability of individual senior officers for the corporation's offence, requiring consent or connivance."
+    },
+
+    {
+      "id": "UKBA/S16",
+      "parent_id": null,
+      "document": "UK_BRIBERY_ACT_2010",
+      "number": "16",
+      "paragraph": null,
+      "title": "Application to Crown",
+      "full_text": "This Act applies to individuals in the public service of the Crown as it applies to other individuals.",
+      "deontic_strength": "mandatory",
+      "normative_force": "definition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "individuals in the public service of the Crown", "original_text": "This Act applies to individuals in the public service of the Crown as it applies to other individuals"},
+        "conduct": null,
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": [],
+      "notes": "Ensures no Crown immunity. All Bribery Act offences apply equally to Crown servants."
+    }
+
+  ]
+}

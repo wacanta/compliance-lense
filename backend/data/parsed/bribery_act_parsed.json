@@ -1,0 +1,5846 @@
+{
+  "filename": "uk_bribery_act.pdf",
+  "total_pages": 19,
+  "pages": [
+    {
+      "page_number": 0,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "Changes to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 0,
+          "bbox": {
+            "x0": 191.49700927734375,
+            "y0": 34.709999084472656,
+            "x1": 403.77703857421875,
+            "y1": 55.013999938964844
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "Bribery Act 2010",
+          "page": 0,
+          "bbox": {
+            "x0": 213.70999145507812,
+            "y0": 254.27598571777344,
+            "x1": 381.5660095214844,
+            "y1": 285.76397705078125
+          },
+          "block_type": "heading",
+          "font_size": 24.0,
+          "is_bold": false
+        },
+        {
+          "text": "2010 CHAPTER 23",
+          "page": 0,
+          "bbox": {
+            "x0": 247.3280029296875,
+            "y0": 302.156005859375,
+            "x1": 347.9480285644531,
+            "y1": 318.12799072265625
+          },
+          "block_type": "heading",
+          "font_size": 12.0,
+          "is_bold": true
+        },
+        {
+          "text": "An Act to make provision about offences relating to bribery; and for connected\npurposes.\n[8th April 2010]",
+          "page": 0,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 339.4800109863281,
+            "x1": 505.27398681640625,
+            "y1": 369.2239990234375
+          },
+          "block_type": "text",
+          "font_size": 12.0,
+          "is_bold": false
+        },
+        {
+          "text": "BEITENACTED by the Queen's most Excellent Majesty, by and with the advice and consent of\nthe Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by\nthe authority of the same, as follows:—",
+          "page": 0,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 379.2469787597656,
+            "x1": 505.2857360839844,
+            "y1": 417.6789855957031
+          },
+          "block_type": "text",
+          "font_size": 10.1,
+          "is_bold": false
+        },
+        {
+          "text": "General bribery offences",
+          "page": 0,
+          "bbox": {
+            "x0": 242.70899963378906,
+            "y0": 463.06500244140625,
+            "x1": 352.5660095214844,
+            "y1": 477.6839904785156
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "1\nOffences of bribing another person",
+          "page": 0,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 492.95001220703125,
+            "x1": 290.2629699707031,
+            "y1": 507.59100341796875
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) A person (“P”) is guilty of an offence if either of the following cases applies.",
+          "page": 0,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 513.2470092773438,
+            "x1": 470.2828063964844,
+            "y1": 527.6790161132812
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) Case 1 is where—",
+          "page": 0,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 533.2470092773438,
+            "x1": 212.27801513671875,
+            "y1": 547.6790161132812
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nP offers, promises or gives a financial or other advantage to another person,\nand\n(b)\nP intends the advantage—",
+          "page": 0,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 547.2470092773438,
+            "x1": 505.2718811035156,
+            "y1": 587.6790161132812
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(i) to induce a person to perform improperly a relevant function or",
+          "page": 0,
+          "bbox": {
+            "x0": 190.6269989013672,
+            "y0": 587.2470092773438,
+            "x1": 505.2757568359375,
+            "y1": 601.6790161132812
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "activity, or\n(ii) to reward a person for the improper performance of such a function",
+          "page": 0,
+          "bbox": {
+            "x0": 187.5800018310547,
+            "y0": 599.2470092773438,
+            "x1": 505.2677917480469,
+            "y1": 627.6790161132812
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "or activity.",
+          "page": 0,
+          "bbox": {
+            "x0": 204.0,
+            "y0": 625.2470092773438,
+            "x1": 250.8929901123047,
+            "y1": 639.6790161132812
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) Case 2 is where—",
+          "page": 0,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 645.2470092773438,
+            "x1": 212.27801513671875,
+            "y1": 659.6790161132812
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nP offers, promises or gives a financial or other advantage to another person,\nand\n(b)\nP knows or believes that the acceptance of the advantage would itself\nconstitute the improper performance of a relevant function or activity.",
+          "page": 0,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 659.2470092773438,
+            "x1": 505.2718811035156,
+            "y1": 711.6790161132812
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) In case 1 it does not matter whether the person to whom the advantage is offered,",
+          "page": 0,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 717.2470092773438,
+            "x1": 505.2748718261719,
+            "y1": 731.6790161132812
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "promised or given is the same person as the person who is to perform, or has\nperformed, the function or activity concerned.",
+          "page": 0,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 729.2470092773438,
+            "x1": 505.2759094238281,
+            "y1": 755.6790161132812
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 1,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "2\nBribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\nChanges to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 1,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2750244140625,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.3,
+          "is_bold": false
+        },
+        {
+          "text": "(5) In cases 1 and 2 it does not matter whether the advantage is offered, promised or given",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 127.56299591064453,
+            "x1": 505.289794921875,
+            "y1": 141.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "by P directly or through a third party.",
+          "page": 1,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 139.56300354003906,
+            "x1": 295.5479736328125,
+            "y1": 153.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "2\nOffences relating to being bribed",
+          "page": 1,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 169.26600646972656,
+            "x1": 280.2640075683594,
+            "y1": 183.90699768066406
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) A person (“R”) is guilty of an offence if any of the following cases applies.",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 189.56300354003906,
+            "x1": 462.3628234863281,
+            "y1": 203.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) Case 3 is where R requests, agrees to receive or accepts a financial or other advantage",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 209.56300354003906,
+            "x1": 505.28485107421875,
+            "y1": 223.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "intending that, in consequence, a relevant function or activity should be performed\nimproperly (whether by R or another person).",
+          "page": 1,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 221.56300354003906,
+            "x1": 505.27392578125,
+            "y1": 247.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) Case 4 is where—",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 253.56300354003906,
+            "x1": 212.27801513671875,
+            "y1": 267.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nR requests, agrees to receive or accepts a financial or other advantage, and\n(b)\nthe request, agreement or acceptance itself constitutes the improper\nperformance by R of a relevant function or activity.",
+          "page": 1,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 267.56298828125,
+            "x1": 505.2757873535156,
+            "y1": 307.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) Case 5 is where R requests, agrees to receive or accepts a financial or other advantage",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 313.56298828125,
+            "x1": 505.28485107421875,
+            "y1": 327.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "as a reward for the improper performance (whether by R or another person) of a\nrelevant function or activity.",
+          "page": 1,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 325.56298828125,
+            "x1": 505.269775390625,
+            "y1": 351.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) Case 6 is where, in anticipation of or in consequence of R requesting, agreeing to",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 357.56298828125,
+            "x1": 505.2628173828125,
+            "y1": 371.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "receive or accepting a financial or other advantage, a relevant function or activity is\nperformed improperly—",
+          "page": 1,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 369.56298828125,
+            "x1": 505.27484130859375,
+            "y1": 395.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nby R, or\n(b)\nby another person at R's request or with R's assent or acquiescence.",
+          "page": 1,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 395.56298828125,
+            "x1": 463.7458190917969,
+            "y1": 423.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(6) In cases 3 to 6 it does not matter—",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 429.56298828125,
+            "x1": 285.22998046875,
+            "y1": 443.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nwhether R requests, agrees to receive or accepts (or is to request, agree to\nreceive or accept) the advantage directly or through a third party,\n(b)\nwhether the advantage is (or is to be) for the benefit of R or another person.",
+          "page": 1,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 443.56298828125,
+            "x1": 505.2707824707031,
+            "y1": 483.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(7) In cases 4 to 6 it does not matter whether R knows or believes that the performance",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 489.56298828125,
+            "x1": 505.26873779296875,
+            "y1": 503.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "of the function or activity is improper.",
+          "page": 1,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 501.5630187988281,
+            "x1": 299.573974609375,
+            "y1": 515.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(8) In case 6, where a person other than R is performing the function or activity, it also",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 521.5630493164062,
+            "x1": 505.2668151855469,
+            "y1": 535.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "does not matter whether that person knows or believes that the performance of the\nfunction or activity is improper.",
+          "page": 1,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 533.5630493164062,
+            "x1": 505.2728271484375,
+            "y1": 559.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "3\nFunction or activity to which bribe relates",
+          "page": 1,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 575.2659912109375,
+            "x1": 322.99896240234375,
+            "y1": 589.9070434570312
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) For the purposes of this Act a function or activity is a relevant function or activity if—",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 595.5630493164062,
+            "x1": 505.2760009765625,
+            "y1": 609.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nit falls within subsection (2), and\n(b)\nmeets one or more of conditions A to C.",
+          "page": 1,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 609.5630493164062,
+            "x1": 344.75897216796875,
+            "y1": 637.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) The following functions and activities fall within this subsection—",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 643.5630493164062,
+            "x1": 426.2279357910156,
+            "y1": 657.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nany function of a public nature,\n(b)\nany activity connected with a business,\n(c)\nany activity performed in the course of a person's employment,\n(d)\nany activity performed by or on behalf of a body of persons (whether corporate\nor unincorporate).",
+          "page": 1,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 657.5630493164062,
+            "x1": 505.27978515625,
+            "y1": 725.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) Condition A is that a person performing the function or activity is expected to perform",
+          "page": 1,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 731.5630493164062,
+            "x1": 505.2857360839844,
+            "y1": 745.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "it in good faith.",
+          "page": 1,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 743.5630493164062,
+            "x1": 199.77099609375,
+            "y1": 757.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "Bribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\n3",
+          "page": 2,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2749938964844,
+            "y1": 54.763999938964844
+          },
+          "block_type": "text",
+          "font_size": 8.7,
+          "is_bold": false
+        },
+        {
+          "text": "Changes to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 2,
+          "bbox": {
+            "x0": 191.49700927734375,
+            "y0": 54.15999984741211,
+            "x1": 403.77703857421875,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) Condition B is that a person performing the function or activity is expected to perform",
+          "page": 2,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 127.56299591064453,
+            "x1": 505.2857360839844,
+            "y1": 141.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "it impartially.",
+          "page": 2,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 139.56300354003906,
+            "x1": 191.08099365234375,
+            "y1": 153.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) Condition C is that a person performing the function or activity is in a position of trust",
+          "page": 2,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 159.56300354003906,
+            "x1": 505.27789306640625,
+            "y1": 173.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "by virtue of performing it.",
+          "page": 2,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 171.56300354003906,
+            "x1": 247.09300231933594,
+            "y1": 185.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(6) A function or activity is a relevant function or activity even if it—",
+          "page": 2,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 191.56300354003906,
+            "x1": 422.52099609375,
+            "y1": 205.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nhas no connection with the United Kingdom, and\n(b)\nis performed in a country or territory outside the United Kingdom.",
+          "page": 2,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 205.56300354003906,
+            "x1": 460.13787841796875,
+            "y1": 233.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(7) In this section “business” includes trade or profession.",
+          "page": 2,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 239.56300354003906,
+            "x1": 370.6999816894531,
+            "y1": 253.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "4\nImproper performance to which bribe relates",
+          "page": 2,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 269.2660217285156,
+            "x1": 338.9599609375,
+            "y1": 283.9070129394531
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) For the purposes of this Act a relevant function or activity—",
+          "page": 2,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 289.56298828125,
+            "x1": 398.1669616699219,
+            "y1": 303.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nis performed improperly if it is performed in breach of a relevant expectation,\nand\n(b)\nis to be treated as being performed improperly if there is a failure to perform\nthe function or activity and that failure is itself a breach of a relevant\nexpectation.",
+          "page": 2,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 303.56298828125,
+            "x1": 505.28369140625,
+            "y1": 367.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) In subsection (1) “relevant expectation”—",
+          "page": 2,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 373.56298828125,
+            "x1": 318.1419982910156,
+            "y1": 387.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nin relation to a function or activity which meets condition A or B, means the\nexpectation mentioned in the condition concerned, and\n(b)\nin relation to a function or activity which meets condition C, means any\nexpectation as to the manner in which, or the reasons for which, the function\nor activity will be performed that arises from the position of trust mentioned\nin that condition.",
+          "page": 2,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 387.56298828125,
+            "x1": 505.2747802734375,
+            "y1": 463.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) Anything that a person does (or omits to do) arising from or in connection with that",
+          "page": 2,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 469.56298828125,
+            "x1": 505.2718811035156,
+            "y1": 483.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "person's past performance of a relevant function or activity is to be treated for the\npurposes of this Act as being done (or omitted) by that person in the performance of\nthat function or activity.",
+          "page": 2,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 481.56298828125,
+            "x1": 505.26385498046875,
+            "y1": 519.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "5\nExpectation test",
+          "page": 2,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 535.2659912109375,
+            "x1": 201.40499877929688,
+            "y1": 549.9070434570312
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) For the purposes of sections 3 and 4, the test of what is expected is a test of what a",
+          "page": 2,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 555.5630493164062,
+            "x1": 505.2657775878906,
+            "y1": 569.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "reasonable person in the United Kingdom would expect in relation to the performance\nof the type of function or activity concerned.",
+          "page": 2,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 567.5630493164062,
+            "x1": 505.2828063964844,
+            "y1": 593.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) In deciding what such a person would expect in relation to the performance of a",
+          "page": 2,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 599.5630493164062,
+            "x1": 505.27587890625,
+            "y1": 613.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "function or activity where the performance is not subject to the law of any part of the\nUnited Kingdom, any local custom or practice is to be disregarded unless it is permitted\nor required by the written law applicable to the country or territory concerned.",
+          "page": 2,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 611.5630493164062,
+            "x1": 505.2817687988281,
+            "y1": 649.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) In subsection (2) “written law” means law contained in—",
+          "page": 2,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 655.5630493164062,
+            "x1": 385.3079833984375,
+            "y1": 669.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nany written constitution, or provision made by or under legislation, applicable\nto the country or territory concerned, or\n(b)\nany judicial decision which is so applicable and is evidenced in published\nwritten sources.",
+          "page": 2,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 669.5630493164062,
+            "x1": 505.28277587890625,
+            "y1": 721.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 3,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "4\nBribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\nChanges to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 3,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2750244140625,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.3,
+          "is_bold": false
+        },
+        {
+          "text": "Bribery of foreign public officials",
+          "page": 3,
+          "bbox": {
+            "x0": 223.98699951171875,
+            "y0": 127.3810043334961,
+            "x1": 371.2879638671875,
+            "y1": 142.0
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "6\nBribery of foreign public officials",
+          "page": 3,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 157.26600646972656,
+            "x1": 282.0789794921875,
+            "y1": 171.90699768066406
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) A person (“P”) who bribes a foreign public official (“F”) is guilty of an offence if P's",
+          "page": 3,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 177.56300354003906,
+            "x1": 505.2767639160156,
+            "y1": 191.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "intention is to influence F in F's capacity as a foreign public official.",
+          "page": 3,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 189.56300354003906,
+            "x1": 431.9368896484375,
+            "y1": 203.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) P must also intend to obtain or retain—",
+          "page": 3,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 209.56300354003906,
+            "x1": 305.0849914550781,
+            "y1": 223.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nbusiness, or\n(b)\nan advantage in the conduct of business.",
+          "page": 3,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 223.56300354003906,
+            "x1": 345.3420104980469,
+            "y1": 251.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) P bribes F if, and only if—",
+          "page": 3,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 257.56298828125,
+            "x1": 250.18399047851562,
+            "y1": 271.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\ndirectly or through a third party, P offers, promises or gives any financial or\nother advantage—",
+          "page": 3,
+          "bbox": {
+            "x0": 143.80099487304688,
+            "y0": 271.56298828125,
+            "x1": 505.2738037109375,
+            "y1": 297.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(i) to F, or\n(ii) to another person at F's request or with F's assent or acquiescence, and\n(b)\nF is neither permitted nor required by the written law applicable to F to be\ninfluenced in F's capacity as a foreign public official by the offer, promise or\ngift.",
+          "page": 3,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 297.56298828125,
+            "x1": 505.27581787109375,
+            "y1": 363.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) References in this section to influencing F in F's capacity as a foreign public official",
+          "page": 3,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 369.56298828125,
+            "x1": 505.2668151855469,
+            "y1": 383.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "mean influencing F in the performance of F's functions as such an official, which\nincludes—",
+          "page": 3,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 381.56298828125,
+            "x1": 505.2637939453125,
+            "y1": 407.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nany omission to exercise those functions, and\n(b)\nany use of F's position as such an official, even if not within F's authority.",
+          "page": 3,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 407.56298828125,
+            "x1": 491.6089172363281,
+            "y1": 435.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) “Foreign public official” means an individual who—",
+          "page": 3,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 441.56298828125,
+            "x1": 364.375,
+            "y1": 455.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nholds a legislative, administrative or judicial position of any kind, whether\nappointed or elected, of a country or territory outside the United Kingdom (or\nany subdivision of such a country or territory),\n(b)\nexercises a public function—",
+          "page": 3,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 455.56298828125,
+            "x1": 505.27691650390625,
+            "y1": 507.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(i) for or on behalf of a country or territory outside the United Kingdom",
+          "page": 3,
+          "bbox": {
+            "x0": 190.6269989013672,
+            "y0": 507.5630187988281,
+            "x1": 505.2807922363281,
+            "y1": 521.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(or any subdivision of such a country or territory), or\n(ii) for any public agency or public enterprise of that country or territory",
+          "page": 3,
+          "bbox": {
+            "x0": 187.5800018310547,
+            "y0": 519.5630493164062,
+            "x1": 505.2788391113281,
+            "y1": 547.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(or subdivision), or\n(c)\nis an official or agent of a public international organisation.",
+          "page": 3,
+          "bbox": {
+            "x0": 143.80099487304688,
+            "y0": 545.5630493164062,
+            "x1": 428.8208923339844,
+            "y1": 573.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(6) “Public international organisation” means an organisation whose members are any of",
+          "page": 3,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 579.5630493164062,
+            "x1": 505.2837829589844,
+            "y1": 593.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "the following—",
+          "page": 3,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 591.5630493164062,
+            "x1": 201.91598510742188,
+            "y1": 605.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\ncountries or territories,\n(b)\ngovernments of countries or territories,\n(c)\nother public international organisations,\n(d)\na mixture of any of the above.",
+          "page": 3,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 605.5630493164062,
+            "x1": 342.97698974609375,
+            "y1": 661.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(7) For the purposes of subsection (3)(b), the written law applicable to F is—",
+          "page": 3,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 667.5630493164062,
+            "x1": 455.27899169921875,
+            "y1": 681.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nwhere the performance of the functions of F which P intends to influence\nwould be subject to the law of any part of the United Kingdom, the law of\nthat part of the United Kingdom,\n(b)\nwhere paragraph (a) does not apply and F is an official or agent of a public\ninternational organisation, the applicable written rules of that organisation,",
+          "page": 3,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 681.5630493164062,
+            "x1": 505.2708740234375,
+            "y1": 745.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "Bribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\n5",
+          "page": 4,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2749938964844,
+            "y1": 54.763999938964844
+          },
+          "block_type": "text",
+          "font_size": 8.7,
+          "is_bold": false
+        },
+        {
+          "text": "Changes to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 4,
+          "bbox": {
+            "x0": 191.49700927734375,
+            "y0": 54.15999984741211,
+            "x1": 403.77703857421875,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "(c)\nwhere paragraphs (a) and (b) do not apply, the law of the country or territory\nin relation to which F is a foreign public official so far as that law is contained\nin—",
+          "page": 4,
+          "bbox": {
+            "x0": 143.80099487304688,
+            "y0": 127.56299591064453,
+            "x1": 505.2787170410156,
+            "y1": 165.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(i) any written constitution, or provision made by or under legislation,",
+          "page": 4,
+          "bbox": {
+            "x0": 190.6269989013672,
+            "y0": 165.56300354003906,
+            "x1": 505.2757873535156,
+            "y1": 179.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "applicable to the country or territory concerned, or\n(ii) any judicial decision which is so applicable and is evidenced in",
+          "page": 4,
+          "bbox": {
+            "x0": 187.5800018310547,
+            "y0": 177.56300354003906,
+            "x1": 505.27081298828125,
+            "y1": 205.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "published written sources.",
+          "page": 4,
+          "bbox": {
+            "x0": 204.0,
+            "y0": 203.56300354003906,
+            "x1": 319.0820007324219,
+            "y1": 217.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(8) For the purposes of this section, a trade or profession is a business.",
+          "page": 4,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 223.56300354003906,
+            "x1": 425.6999206542969,
+            "y1": 237.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Failure of commercial organisations to prevent bribery",
+          "page": 4,
+          "bbox": {
+            "x0": 176.35198974609375,
+            "y0": 253.38099670410156,
+            "x1": 418.92388916015625,
+            "y1": 268.0
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "7\nFailure of commercial organisations to prevent bribery",
+          "page": 4,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 283.2660217285156,
+            "x1": 383.6419677734375,
+            "y1": 297.9070129394531
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) A relevant commercial organisation (“C”) is guilty of an offence under this section if",
+          "page": 4,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 303.56298828125,
+            "x1": 505.284912109375,
+            "y1": 317.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "a person (“A”) associated with C bribes another person intending—",
+          "page": 4,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 315.56298828125,
+            "x1": 429.60498046875,
+            "y1": 329.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nto obtain or retain business for C, or\n(b)\nto obtain or retain an advantage in the conduct of business for C.",
+          "page": 4,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 329.56298828125,
+            "x1": 452.17388916015625,
+            "y1": 357.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) But it is a defence for C to prove that C had in place adequate procedures designed to",
+          "page": 4,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 363.56298828125,
+            "x1": 505.2817687988281,
+            "y1": 377.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "prevent persons associated with C from undertaking such conduct.",
+          "page": 4,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 375.56298828125,
+            "x1": 424.1269226074219,
+            "y1": 389.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) For the purposes of this section, A bribes another person if, and only if, A—",
+          "page": 4,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 395.56298828125,
+            "x1": 467.55499267578125,
+            "y1": 409.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nis, or would be, guilty of an offence under section 1 or 6 (whether or not A\nhas been prosecuted for such an offence), or\n(b)\nwould be guilty of such an offence if section 12(2)(c) and (4) were omitted.",
+          "page": 4,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 409.56298828125,
+            "x1": 505.2657775878906,
+            "y1": 449.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) See section 8 for the meaning of a person associated with C and see section 9 for a",
+          "page": 4,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 455.56298828125,
+            "x1": 505.2597351074219,
+            "y1": 469.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "duty on the Secretary of State to publish guidance.",
+          "page": 4,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 467.56298828125,
+            "x1": 353.9029541015625,
+            "y1": 481.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) In this section—",
+          "page": 4,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 487.56298828125,
+            "x1": 204.65499877929688,
+            "y1": 501.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“partnership” means—\n(a)a partnership within the Partnership Act 1890, or\n(b)a limited partnership registered under the Limited Partnerships Act",
+          "page": 4,
+          "bbox": {
+            "x0": 173.17401123046875,
+            "y0": 501.5630187988281,
+            "x1": 505.2687683105469,
+            "y1": 543.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "1907,",
+          "page": 4,
+          "bbox": {
+            "x0": 192.0,
+            "y0": 541.5630493164062,
+            "x1": 216.75,
+            "y1": 555.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "or a firm or entity of a similar character formed under the law of a country\nor territory outside the United Kingdom,",
+          "page": 4,
+          "bbox": {
+            "x0": 168.0,
+            "y0": 561.5630493164062,
+            "x1": 505.28277587890625,
+            "y1": 587.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“relevant commercial organisation” means—\n(a)a body which is incorporated under the law of any part of the United",
+          "page": 4,
+          "bbox": {
+            "x0": 173.80099487304688,
+            "y0": 587.5630493164062,
+            "x1": 505.2648010253906,
+            "y1": 615.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Kingdom and which carries on a business (whether there or elsewhere),\n(b)any other body corporate (wherever incorporated) which carries on a",
+          "page": 4,
+          "bbox": {
+            "x0": 173.17401123046875,
+            "y0": 613.5630493164062,
+            "x1": 505.27777099609375,
+            "y1": 641.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "business, or part of a business, in any part of the United Kingdom,\n(c)a partnership which is formed under the law of any part of the United",
+          "page": 4,
+          "bbox": {
+            "x0": 173.80099487304688,
+            "y0": 639.5630493164062,
+            "x1": 505.2637939453125,
+            "y1": 667.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Kingdom and which carries on a business (whether there or elsewhere),\nor\n(d)any other partnership (wherever formed) which carries on a business, or",
+          "page": 4,
+          "bbox": {
+            "x0": 173.17401123046875,
+            "y0": 665.5630493164062,
+            "x1": 505.27777099609375,
+            "y1": 705.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "part of a business, in any part of the United Kingdom,\nand, for the purposes of this section, a trade or profession is a business.",
+          "page": 4,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 703.5630493164062,
+            "x1": 444.6199035644531,
+            "y1": 732.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 5,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "6\nBribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\nChanges to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 5,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2750244140625,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.3,
+          "is_bold": false
+        },
+        {
+          "text": "8\nMeaning of associated person",
+          "page": 5,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 127.26599884033203,
+            "x1": 264.3249816894531,
+            "y1": 141.90699768066406
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) For the purposes of section 7, a person (“A”) is associated with C if (disregarding any",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 147.56300354003906,
+            "x1": 505.27978515625,
+            "y1": 161.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "bribe under consideration) A is a person who performs services for or on behalf of C.",
+          "page": 5,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 159.56300354003906,
+            "x1": 505.285888671875,
+            "y1": 173.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) The capacity in which A performs services for or on behalf of C does not matter.",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 179.56300354003906,
+            "x1": 486.6728820800781,
+            "y1": 193.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) Accordingly A may (for example) be C's employee, agent or subsidiary.",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 199.56300354003906,
+            "x1": 448.2828674316406,
+            "y1": 213.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) Whether or not A is a person who performs services for or on behalf of C is to be",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 219.56300354003906,
+            "x1": 505.26593017578125,
+            "y1": 233.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "determined by reference to all the relevant circumstances and not merely by reference\nto the nature of the relationship between A and C.",
+          "page": 5,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 231.56300354003906,
+            "x1": 505.2868347167969,
+            "y1": 257.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) But if A is an employee of C, it is to be presumed unless the contrary is shown that A",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 263.56298828125,
+            "x1": 505.28887939453125,
+            "y1": 277.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "is a person who performs services for or on behalf of C.",
+          "page": 5,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 275.56298828125,
+            "x1": 377.4649658203125,
+            "y1": 289.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "9\nGuidance about commercial organisations preventing bribery",
+          "page": 5,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 305.2660217285156,
+            "x1": 415.3439025878906,
+            "y1": 319.9070129394531
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) The Secretary of State must publish guidance about procedures that relevant",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 325.56298828125,
+            "x1": 505.2718200683594,
+            "y1": 339.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "commercial organisations can put in place to prevent persons associated with them\nfrom bribing as mentioned in section 7(1).",
+          "page": 5,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 337.56298828125,
+            "x1": 505.2738342285156,
+            "y1": 363.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) The Secretary of State may, from time to time, publish revisions to guidance under",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 369.56298828125,
+            "x1": 505.27386474609375,
+            "y1": 383.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "this section or revised guidance.",
+          "page": 5,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 381.56298828125,
+            "x1": 273.3059997558594,
+            "y1": 395.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) The Secretary of State must consult the Scottish Ministers [F1and the Department of",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 400.9469909667969,
+            "x1": 505.27484130859375,
+            "y1": 415.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 9.9,
+          "is_bold": false
+        },
+        {
+          "text": "Justice in Northern Ireland] before publishing anything under this section.",
+          "page": 5,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 413.35400390625,
+            "x1": 457.4018859863281,
+            "y1": 427.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) Publication under this section is to be in such manner as the Secretary of State",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 433.56298828125,
+            "x1": 505.2747802734375,
+            "y1": 447.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "considers appropriate.",
+          "page": 5,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 445.56298828125,
+            "x1": 229.05299377441406,
+            "y1": 459.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) Expressions used in this section have the same meaning as in section 7.",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 465.56298828125,
+            "x1": 445.4669189453125,
+            "y1": 479.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Textual Amendments",
+          "page": 5,
+          "bbox": {
+            "x0": 96.75,
+            "y0": 505.55999755859375,
+            "x1": 187.72999572753906,
+            "y1": 518.8699951171875
+          },
+          "block_type": "heading",
+          "font_size": 10.0,
+          "is_bold": true
+        },
+        {
+          "text": "F1\nWords in s. 9(3) inserted (18.10.2012) by The Northern Ireland Act 1998 (Devolution of Policing and\nJustice Functions) Order 2012 (S.I. 2012/2595), arts. 1(2), 19(2) (with arts. 24-28)",
+          "page": 5,
+          "bbox": {
+            "x0": 102.75,
+            "y0": 518.35400390625,
+            "x1": 492.258056640625,
+            "y1": 542.405029296875
+          },
+          "block_type": "text",
+          "font_size": 9.0,
+          "is_bold": false
+        },
+        {
+          "text": "Prosecution and penalties",
+          "page": 5,
+          "bbox": {
+            "x0": 240.45399475097656,
+            "y0": 565.6310424804688,
+            "x1": 354.82098388671875,
+            "y1": 580.2500610351562
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "10\nConsent to prosecution",
+          "page": 5,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 595.5159912109375,
+            "x1": 233.9099884033203,
+            "y1": 610.1570434570312
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) No proceedings for an offence under this Act may be instituted in England and Wales",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 615.8130493164062,
+            "x1": 505.2799377441406,
+            "y1": 630.2450561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "except by or with the consent of—",
+          "page": 5,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 627.8130493164062,
+            "x1": 284.0199890136719,
+            "y1": 642.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nthe Director of Public Prosecutions,[F2or]\n(b)\nthe Director of the Serious Fraud Office F3...\nF3(c)\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+          "page": 5,
+          "bbox": {
+            "x0": 136.47500610351562,
+            "y0": 641.1969604492188,
+            "x1": 361.92999267578125,
+            "y1": 684.2450561523438
+          },
+          "block_type": "list",
+          "font_size": 10.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) No proceedings for an offence under this Act may be instituted in Northern Ireland",
+          "page": 5,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 689.8130493164062,
+            "x1": 505.2738342285156,
+            "y1": 704.2450561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "except by or with the consent of—",
+          "page": 5,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 701.8130493164062,
+            "x1": 284.0199890136719,
+            "y1": 716.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nthe Director of Public Prosecutions for Northern Ireland, or\n(b)\nthe Director of the Serious Fraud Office.",
+          "page": 5,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 715.8130493164062,
+            "x1": 428.99688720703125,
+            "y1": 744.2450561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "Bribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\n7",
+          "page": 6,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2749938964844,
+            "y1": 54.763999938964844
+          },
+          "block_type": "text",
+          "font_size": 8.7,
+          "is_bold": false
+        },
+        {
+          "text": "Changes to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 6,
+          "bbox": {
+            "x0": 191.49700927734375,
+            "y0": 54.15999984741211,
+            "x1": 403.77703857421875,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) No proceedings for an offence under this Act may be instituted in England and Wales",
+          "page": 6,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 127.56299591064453,
+            "x1": 505.2799377441406,
+            "y1": 141.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "or Northern Ireland by a person—",
+          "page": 6,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 139.56300354003906,
+            "x1": 281.90802001953125,
+            "y1": 153.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nwho is acting—",
+          "page": 6,
+          "bbox": {
+            "x0": 143.80099487304688,
+            "y0": 153.56300354003906,
+            "x1": 237.60800170898438,
+            "y1": 167.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(i) under the direction or instruction of the Director of Public",
+          "page": 6,
+          "bbox": {
+            "x0": 190.6269989013672,
+            "y0": 167.56300354003906,
+            "x1": 505.2718811035156,
+            "y1": 181.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Prosecutions [F4or the Director of the Serious Fraud Office], or\n(ii) on behalf of such a Director, or\n(b)\nto whom such a function has been assigned by such a Director,\nexcept with the consent of the Director concerned to the institution of the proceedings.",
+          "page": 6,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 178.94700622558594,
+            "x1": 505.27789306640625,
+            "y1": 236.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 10.6,
+          "is_bold": false
+        },
+        {
+          "text": "(4) The Director of Public Prosecutions [F5and the Director of the Serious Fraud Office]",
+          "page": 6,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 241.94700622558594,
+            "x1": 505.2749938964844,
+            "y1": 256.9949951171875
+          },
+          "block_type": "heading",
+          "font_size": 10.1,
+          "is_bold": true
+        },
+        {
+          "text": "must exercise personally any function under subsection (1), (2) or (3) of giving\nconsent.",
+          "page": 6,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 254.56300354003906,
+            "x1": 505.26885986328125,
+            "y1": 280.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) The only exception is if—",
+          "page": 6,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 286.56298828125,
+            "x1": 247.37899780273438,
+            "y1": 300.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nthe Director concerned is unavailable, and\n(b)\nthere is another person who is designated in writing by the Director acting\npersonally as the person who is authorised to exercise any such function when\nthe Director is unavailable.",
+          "page": 6,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 300.56298828125,
+            "x1": 505.2847900390625,
+            "y1": 352.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(6) In that case, the other person may exercise the function but must do so personally.",
+          "page": 6,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 358.56298828125,
+            "x1": 492.0738830566406,
+            "y1": 372.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(7) Subsections (4) to (6) apply instead of any other provisions which would otherwise",
+          "page": 6,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 378.56298828125,
+            "x1": 505.2729187011719,
+            "y1": 392.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "have enabled any function of the Director of Public Prosecutions [F6or the Director\nof the Serious Fraud Office] under subsection (1), (2) or (3) of giving consent to be\nexercised by a person other than the Director concerned.",
+          "page": 6,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 389.9469909667969,
+            "x1": 505.2739562988281,
+            "y1": 428.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 10.4,
+          "is_bold": false
+        },
+        {
+          "text": "(8) No proceedings for an offence under this Act may be instituted in Northern Ireland",
+          "page": 6,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 434.56298828125,
+            "x1": 505.2738342285156,
+            "y1": 448.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "by virtue of section 36 of the Justice (Northern Ireland) Act 2002 (delegation of\nthe functions of the Director of Public Prosecutions for Northern Ireland to persons\nother than the Deputy Director) except with the consent of the Director of Public\nProsecutions for Northern Ireland to the institution of the proceedings.",
+          "page": 6,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 446.56298828125,
+            "x1": 505.266845703125,
+            "y1": 496.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(9) The Director of Public Prosecutions for Northern Ireland must exercise personally any",
+          "page": 6,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 502.5630187988281,
+            "x1": 505.2847900390625,
+            "y1": 516.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "function under subsection (2) or (8) of giving consent unless the function is exercised\npersonally by the Deputy Director of Public Prosecutions for Northern Ireland by\nvirtue of section 30(4) or (7) of the Act of 2002 (powers of Deputy Director to exercise\nfunctions of Director).",
+          "page": 6,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 514.5630493164062,
+            "x1": 505.28778076171875,
+            "y1": 564.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(10) Subsection (9) applies instead of section 36 of the Act of 2002 in relation to the",
+          "page": 6,
+          "bbox": {
+            "x0": 110.67399597167969,
+            "y0": 570.5630493164062,
+            "x1": 505.26300048828125,
+            "y1": 584.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "functions of the Director of Public Prosecutions for Northern Ireland and the Deputy\nDirector of Public Prosecutions for Northern Ireland under, or (as the case may be) by\nvirtue of, subsections (2) and (8) above of giving consent.",
+          "page": 6,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 582.5630493164062,
+            "x1": 505.2817077636719,
+            "y1": 620.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Textual Amendments",
+          "page": 6,
+          "bbox": {
+            "x0": 96.75,
+            "y0": 646.5599975585938,
+            "x1": 187.72999572753906,
+            "y1": 659.8699951171875
+          },
+          "block_type": "heading",
+          "font_size": 10.0,
+          "is_bold": true
+        },
+        {
+          "text": "F2\nWord in s. 10(1)(a) inserted (27.3.2014) by The Public Bodies (Merger of the Director of Public\nProsecutions and the Director of Revenue and Customs Prosecutions) Order 2014 (S.I. 2014/834), art.\n1(1), Sch. 2 para. 74(2)(a)\nF3\nS. 10(1)(c) and preceding word omitted (27.3.2014) by virtue of The Public Bodies (Merger of the\nDirector of Public Prosecutions and the Director of Revenue and Customs Prosecutions) Order 2014\n(S.I. 2014/834), art. 1(1), Sch. 2 para. 74(2)(b)",
+          "page": 6,
+          "bbox": {
+            "x0": 102.75,
+            "y0": 659.35400390625,
+            "x1": 493.70703125,
+            "y1": 731.405029296875
+          },
+          "block_type": "text",
+          "font_size": 9.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 7,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "8\nBribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\nChanges to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 7,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2750244140625,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.3,
+          "is_bold": false
+        },
+        {
+          "text": "F4\nWords in s. 10(3)(a)(i) substituted (27.3.2014) by The Public Bodies (Merger of the Director of Public\nProsecutions and the Director of Revenue and Customs Prosecutions) Order 2014 (S.I. 2014/834), art.\n1(1), Sch. 2 para. 74(3)\nF5\nWords in s. 10(4) substituted (27.3.2014) by The Public Bodies (Merger of the Director of Public\nProsecutions and the Director of Revenue and Customs Prosecutions) Order 2014 (S.I. 2014/834), art.\n1(1), Sch. 2 para. 74(4)\nF6\nWords in s. 10(7) substituted (27.3.2014) by The Public Bodies (Merger of the Director of Public\nProsecutions and the Director of Revenue and Customs Prosecutions) Order 2014 (S.I. 2014/834), art.\n1(1), Sch. 2 para. 74(5)",
+          "page": 7,
+          "bbox": {
+            "x0": 102.75,
+            "y0": 128.85398864746094,
+            "x1": 494.5621032714844,
+            "y1": 236.90499877929688
+          },
+          "block_type": "text",
+          "font_size": 9.0,
+          "is_bold": false
+        },
+        {
+          "text": "11\nPenalties",
+          "page": 7,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 260.0160217285156,
+            "x1": 168.10801696777344,
+            "y1": 274.6570129394531
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) An individual guilty of an offence under section 1, 2 or 6 is liable—",
+          "page": 7,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 280.31298828125,
+            "x1": 430.9579772949219,
+            "y1": 294.7449951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\non summary conviction, to imprisonment for a term not exceeding 12 months,\nor to a fine not exceeding the statutory maximum, or to both,\n(b)\non conviction on indictment, to imprisonment for a term not exceeding 10\nyears, or to a fine, or to both.",
+          "page": 7,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 294.31298828125,
+            "x1": 505.28192138671875,
+            "y1": 346.7449951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "[F7(1A) In the application of this section in England and Wales, the reference in subsection (1)",
+          "page": 7,
+          "bbox": {
+            "x0": 97.24299621582031,
+            "y0": 351.6969909667969,
+            "x1": 505.288818359375,
+            "y1": 366.7449951171875
+          },
+          "block_type": "heading",
+          "font_size": 9.5,
+          "is_bold": true
+        },
+        {
+          "text": "(a) to 12 months is to be read as a reference to the general limit in a magistrates’ court\n(or to 6 months in relation to an offence committed before 2 May 2022).]",
+          "page": 7,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 364.31298828125,
+            "x1": 505.2838439941406,
+            "y1": 390.7449951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) Any other person guilty of an offence under section 1, 2 or 6 is liable—",
+          "page": 7,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 396.31298828125,
+            "x1": 446.5449523925781,
+            "y1": 410.7449951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\non summary conviction, to a fine not exceeding the statutory maximum,\n(b)\non conviction on indictment, to a fine.",
+          "page": 7,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 410.31298828125,
+            "x1": 484.8218688964844,
+            "y1": 438.7449951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) A person guilty of an offence under section 7 is liable on conviction on indictment",
+          "page": 7,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 444.31298828125,
+            "x1": 505.2668151855469,
+            "y1": 458.7449951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "to a fine.",
+          "page": 7,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 456.31298828125,
+            "x1": 170.75299072265625,
+            "y1": 470.7449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) The reference in subsection (1)(a) to 12 months is to be read—",
+          "page": 7,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 476.31298828125,
+            "x1": 408.2319641113281,
+            "y1": 490.7449951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "F8(a)\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n(b)\nin its application to Northern Ireland,\nas a reference to 6 months.",
+          "page": 7,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 489.6969909667969,
+            "x1": 341.25,
+            "y1": 533.7450561523438
+          },
+          "block_type": "text",
+          "font_size": 10.3,
+          "is_bold": false
+        },
+        {
+          "text": "Textual Amendments",
+          "page": 7,
+          "bbox": {
+            "x0": 96.75,
+            "y0": 559.3099975585938,
+            "x1": 187.72999572753906,
+            "y1": 572.6199951171875
+          },
+          "block_type": "heading",
+          "font_size": 10.0,
+          "is_bold": true
+        },
+        {
+          "text": "F7\nS. 11(1A) inserted (7.2.2023 at 12.00 p.m.) by The Judicial Review and Courts Act 2022 (Magistrates’\nCourt Sentencing Powers) Regulations 2023 (S.I. 2023/149), regs. 1(2), 22(2)\nF8\nS. 11(4)(a) omitted (7.2.2023 at 12.00 p.m.) by virtue of The Judicial Review and Courts Act 2022\n(Magistrates’ Court Sentencing Powers) Regulations 2023 (S.I. 2023/149), regs. 1(2), 22(3)",
+          "page": 7,
+          "bbox": {
+            "x0": 102.75,
+            "y0": 572.10400390625,
+            "x1": 496.3620910644531,
+            "y1": 620.155029296875
+          },
+          "block_type": "text",
+          "font_size": 9.0,
+          "is_bold": false
+        },
+        {
+          "text": "Other provisions about offences",
+          "page": 7,
+          "bbox": {
+            "x0": 227.4739990234375,
+            "y0": 643.3809814453125,
+            "x1": 367.80096435546875,
+            "y1": 658.0
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "12\nOffences under this Act: territorial application",
+          "page": 7,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 673.2659912109375,
+            "x1": 345.4609680175781,
+            "y1": 687.9070434570312
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) An offence is committed under section 1, 2 or 6 in England and Wales, Scotland or",
+          "page": 7,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 693.5630493164062,
+            "x1": 505.26788330078125,
+            "y1": 707.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Northern Ireland if any act or omission which forms part of the offence takes place\nin that part of the United Kingdom.",
+          "page": 7,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 705.5630493164062,
+            "x1": 505.2678527832031,
+            "y1": 731.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) Subsection (3) applies if—",
+          "page": 7,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 737.5630493164062,
+            "x1": 250.13998413085938,
+            "y1": 751.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 8,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "Bribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\n9",
+          "page": 8,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2749938964844,
+            "y1": 54.763999938964844
+          },
+          "block_type": "text",
+          "font_size": 8.7,
+          "is_bold": false
+        },
+        {
+          "text": "Changes to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 8,
+          "bbox": {
+            "x0": 191.49700927734375,
+            "y0": 54.15999984741211,
+            "x1": 403.77703857421875,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nno act or omission which forms part of an offence under section 1, 2 or 6 takes\nplace in the United Kingdom,\n(b)\na person's acts or omissions done or made outside the United Kingdom would\nform part of such an offence if done or made in the United Kingdom, and\n(c)\nthat person has a close connection with the United Kingdom.",
+          "page": 8,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 127.56299591064453,
+            "x1": 505.2909240722656,
+            "y1": 193.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) In such a case—",
+          "page": 8,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 199.56300354003906,
+            "x1": 204.33599853515625,
+            "y1": 213.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nthe acts or omissions form part of the offence referred to in subsection (2)\n(a), and\n(b)\nproceedings for the offence may be taken at any place in the United Kingdom.",
+          "page": 8,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 213.56300354003906,
+            "x1": 505.2848815917969,
+            "y1": 253.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) For the purposes of subsection (2)(c) a person has a close connection with the United",
+          "page": 8,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 259.56298828125,
+            "x1": 505.2898864746094,
+            "y1": 273.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Kingdom if, and only if, the person was one of the following at the time the acts or\nomissions concerned were done or made—",
+          "page": 8,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 271.56298828125,
+            "x1": 505.2608947753906,
+            "y1": 297.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\na British citizen,\n(b)\na British overseas territories citizen,\n(c)\na British National (Overseas),\n(d)\na British Overseas citizen,\n(e)\na person who under the British Nationality Act 1981 was a British subject,\n(f)\na British protected person within the meaning of that Act,\n(g)\nan individual ordinarily resident in the United Kingdom,\n(h)\na body incorporated under the law of any part of the United Kingdom,\n(i)\na Scottish partnership.",
+          "page": 8,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 297.56298828125,
+            "x1": 495.52484130859375,
+            "y1": 423.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) An offence is committed under section 7 irrespective of whether the acts or omissions",
+          "page": 8,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 429.56298828125,
+            "x1": 505.2767639160156,
+            "y1": 443.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "which form part of the offence take place in the United Kingdom or elsewhere.",
+          "page": 8,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 441.56298828125,
+            "x1": 479.1048583984375,
+            "y1": 455.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(6) Where no act or omission which forms part of an offence under section 7 takes place",
+          "page": 8,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 461.56298828125,
+            "x1": 505.26971435546875,
+            "y1": 475.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "in the United Kingdom, proceedings for the offence may be taken at any place in the\nUnited Kingdom.",
+          "page": 8,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 473.56298828125,
+            "x1": 505.2647399902344,
+            "y1": 499.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(7) Subsection (8) applies if, by virtue of this section, proceedings for an offence are to",
+          "page": 8,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 505.5630187988281,
+            "x1": 505.26483154296875,
+            "y1": 519.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "be taken in Scotland against a person.",
+          "page": 8,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 517.5630493164062,
+            "x1": 297.72601318359375,
+            "y1": 531.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(8) Such proceedings may be taken—",
+          "page": 8,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 537.5630493164062,
+            "x1": 282.1829833984375,
+            "y1": 551.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nin any sheriff court district in which the person is apprehended or in custody, or\n(b)\nin such sheriff court district as the Lord Advocate may determine.",
+          "page": 8,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 551.5630493164062,
+            "x1": 505.28277587890625,
+            "y1": 579.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(9) In subsection (8) “sheriff court district” is to be read in accordance with section 307(1)",
+          "page": 8,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 585.5630493164062,
+            "x1": 505.2847900390625,
+            "y1": 599.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "of the Criminal Procedure (Scotland) Act 1995.",
+          "page": 8,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 597.5630493164062,
+            "x1": 341.08795166015625,
+            "y1": 611.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "13\nDefence for certain bribery offences etc.",
+          "page": 8,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 627.2659912109375,
+            "x1": 313.34100341796875,
+            "y1": 641.9070434570312
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) It is a defence for a person charged with a relevant bribery offence to prove that the",
+          "page": 8,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 647.5630493164062,
+            "x1": 505.2737731933594,
+            "y1": 661.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "person's conduct was necessary for—",
+          "page": 8,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 659.5630493164062,
+            "x1": 297.0,
+            "y1": 673.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nthe proper exercise of any function of an intelligence service, or\n(b)\nthe proper exercise of any function of the armed forces when engaged on\nactive service.",
+          "page": 8,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 673.5630493164062,
+            "x1": 505.26580810546875,
+            "y1": 713.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) The head of each intelligence service must ensure that the service has in place",
+          "page": 8,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 719.5630493164062,
+            "x1": 505.27081298828125,
+            "y1": 733.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "arrangements designed to ensure that any conduct of a member of the service which",
+          "page": 8,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 731.5630493164062,
+            "x1": 505.2757568359375,
+            "y1": 745.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 9,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "10\nBribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\nChanges to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 9,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2750244140625,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.3,
+          "is_bold": false
+        },
+        {
+          "text": "would otherwise be a relevant bribery offence is necessary for a purpose falling within\nsubsection (1)(a).",
+          "page": 9,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 127.56299591064453,
+            "x1": 505.27984619140625,
+            "y1": 153.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) The Defence Council must ensure that the armed forces have in place arrangements",
+          "page": 9,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 159.56300354003906,
+            "x1": 505.2697448730469,
+            "y1": 173.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "designed to ensure that any conduct of—",
+          "page": 9,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 171.56300354003906,
+            "x1": 312.1029968261719,
+            "y1": 185.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\na member of the armed forces who is engaged on active service, or\n(b)\na civilian subject to service discipline when working in support of any person\nfalling within paragraph (a),\nwhich would otherwise be a relevant bribery offence is necessary for a purpose falling\nwithin subsection (1)(b).",
+          "page": 9,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 185.56300354003906,
+            "x1": 505.2807312011719,
+            "y1": 252.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) The arrangements which are in place by virtue of subsection (2) or (3) must be",
+          "page": 9,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 258.56298828125,
+            "x1": 505.2718811035156,
+            "y1": 272.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "arrangements which the Secretary of State considers to be satisfactory.",
+          "page": 9,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 270.56298828125,
+            "x1": 441.94683837890625,
+            "y1": 284.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) For the purposes of this section, the circumstances in which a person's conduct is",
+          "page": 9,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 290.56298828125,
+            "x1": 505.2688293457031,
+            "y1": 304.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "necessary for a purpose falling within subsection (1)(a) or (b) are to be treated as\nincluding any circumstances in which the person's conduct—",
+          "page": 9,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 302.56298828125,
+            "x1": 505.27374267578125,
+            "y1": 328.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nwould otherwise be an offence under section 2, and\n(b)\ninvolves conduct by another person which, but for subsection (1)(a) or (b),\nwould be an offence under section 1.",
+          "page": 9,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 328.56298828125,
+            "x1": 505.2709045410156,
+            "y1": 368.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(6) In this section—",
+          "page": 9,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 374.56298828125,
+            "x1": 204.65499877929688,
+            "y1": 388.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“active service” means service in—\n(a)an action or operation against an enemy,\n(b)an operation outside the British Islands for the protection of life or",
+          "page": 9,
+          "bbox": {
+            "x0": 173.17401123046875,
+            "y0": 388.56298828125,
+            "x1": 505.268798828125,
+            "y1": 430.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "property, or\n(c)the military occupation of a foreign country or territory,",
+          "page": 9,
+          "bbox": {
+            "x0": 173.80099487304688,
+            "y0": 428.56298828125,
+            "x1": 436.98089599609375,
+            "y1": 456.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“armed forces” means Her Majesty's forces (within the meaning of the\nArmed Forces Act 2006),",
+          "page": 9,
+          "bbox": {
+            "x0": 168.0,
+            "y0": 456.56298828125,
+            "x1": 505.2698059082031,
+            "y1": 482.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“civilian subject to service discipline” and “enemy” have the same meaning\nas in the Act of 2006,",
+          "page": 9,
+          "bbox": {
+            "x0": 168.0,
+            "y0": 482.56298828125,
+            "x1": 505.27685546875,
+            "y1": 508.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“GCHQ” has the meaning given by section 3(3) of the Intelligence Services\nAct 1994,",
+          "page": 9,
+          "bbox": {
+            "x0": 168.0,
+            "y0": 508.5630187988281,
+            "x1": 505.2808532714844,
+            "y1": 534.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“head” means—\n(a)in relation to the Security Service, the Director General of the Security",
+          "page": 9,
+          "bbox": {
+            "x0": 173.80099487304688,
+            "y0": 534.5630493164062,
+            "x1": 505.26873779296875,
+            "y1": 562.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Service,\n(b)in relation to the Secret Intelligence Service, the Chief of the Secret",
+          "page": 9,
+          "bbox": {
+            "x0": 173.17401123046875,
+            "y0": 560.5630493164062,
+            "x1": 505.2687072753906,
+            "y1": 588.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Intelligence Service, and\n(c)in relation to GCHQ, the Director of GCHQ,",
+          "page": 9,
+          "bbox": {
+            "x0": 173.80099487304688,
+            "y0": 586.5630493164062,
+            "x1": 388.888916015625,
+            "y1": 614.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“intelligence service” means the Security Service, the Secret Intelligence\nService or GCHQ,",
+          "page": 9,
+          "bbox": {
+            "x0": 168.0,
+            "y0": 614.5630493164062,
+            "x1": 505.2747802734375,
+            "y1": 640.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“relevant bribery offence” means—\n(a)an offence under section 1 which would not also be an offence under",
+          "page": 9,
+          "bbox": {
+            "x0": 173.80099487304688,
+            "y0": 640.5630493164062,
+            "x1": 505.2729187011719,
+            "y1": 668.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "section 6,\n(b)an offence under section 2,",
+          "page": 9,
+          "bbox": {
+            "x0": 173.17401123046875,
+            "y0": 666.5630493164062,
+            "x1": 310.5249938964844,
+            "y1": 694.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(c)an offence committed by aiding, abetting, counselling or procuring the",
+          "page": 9,
+          "bbox": {
+            "x0": 173.80099487304688,
+            "y0": 694.5630493164062,
+            "x1": 505.2688903808594,
+            "y1": 708.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "commission of an offence falling within paragraph (a) or (b),\n(d)an offence of attempting or conspiring to commit, or of inciting the",
+          "page": 9,
+          "bbox": {
+            "x0": 173.17401123046875,
+            "y0": 706.5630493164062,
+            "x1": 505.2688903808594,
+            "y1": 734.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "commission of, an offence falling within paragraph (a) or (b), or",
+          "page": 9,
+          "bbox": {
+            "x0": 192.0,
+            "y0": 732.5630493164062,
+            "x1": 474.4578552246094,
+            "y1": 746.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "Bribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\n11",
+          "page": 10,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2749938964844,
+            "y1": 54.763999938964844
+          },
+          "block_type": "text",
+          "font_size": 8.7,
+          "is_bold": false
+        },
+        {
+          "text": "Changes to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 10,
+          "bbox": {
+            "x0": 191.49700927734375,
+            "y0": 54.15999984741211,
+            "x1": 403.77703857421875,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "(e)an offence under Part 2 of the Serious Crime Act 2007 (encouraging or",
+          "page": 10,
+          "bbox": {
+            "x0": 173.80099487304688,
+            "y0": 127.56299591064453,
+            "x1": 505.2648010253906,
+            "y1": 141.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "assisting crime) in relation to an offence falling within paragraph (a) or\n(b).",
+          "page": 10,
+          "bbox": {
+            "x0": 192.0,
+            "y0": 139.56300354003906,
+            "x1": 505.2688293457031,
+            "y1": 165.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "14\nOffences under sections 1, 2 and 6 by bodies corporate etc.",
+          "page": 10,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 181.26600646972656,
+            "x1": 399.5699157714844,
+            "y1": 195.90699768066406
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) This section applies if an offence under section 1, 2 or 6 is committed by a body",
+          "page": 10,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 201.56300354003906,
+            "x1": 505.2640075683594,
+            "y1": 215.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "corporate or a Scottish partnership.",
+          "page": 10,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 213.56300354003906,
+            "x1": 286.13201904296875,
+            "y1": 227.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) If the offence is proved to have been committed with the consent or connivance of—",
+          "page": 10,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 233.56300354003906,
+            "x1": 504.76800537109375,
+            "y1": 247.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\na senior officer of the body corporate or Scottish partnership, or\n(b)\na person purporting to act in such a capacity,\nthe senior officer or person (as well as the body corporate or partnership) is guilty of\nthe offence and liable to be proceeded against and punished accordingly.",
+          "page": 10,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 247.56300354003906,
+            "x1": 505.2628479003906,
+            "y1": 302.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) But subsection (2) does not apply, in the case of an offence which is committed under",
+          "page": 10,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 308.56298828125,
+            "x1": 505.2898864746094,
+            "y1": 322.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "section 1, 2 or 6 by virtue of section 12(2) to (4), to a senior officer or person purporting\nto act in such a capacity unless the senior officer or person has a close connection with\nthe United Kingdom (within the meaning given by section 12(4)).",
+          "page": 10,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 320.56298828125,
+            "x1": 505.2898254394531,
+            "y1": 358.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) In this section—",
+          "page": 10,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 364.56298828125,
+            "x1": 204.65499877929688,
+            "y1": 378.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“director”, in relation to a body corporate whose affairs are managed by its\nmembers, means a member of the body corporate,",
+          "page": 10,
+          "bbox": {
+            "x0": 168.0,
+            "y0": 378.56298828125,
+            "x1": 505.28375244140625,
+            "y1": 404.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“senior officer” means—\n(a)in relation to a body corporate, a director, manager, secretary or other",
+          "page": 10,
+          "bbox": {
+            "x0": 173.80099487304688,
+            "y0": 404.56298828125,
+            "x1": 505.2687072753906,
+            "y1": 432.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "similar officer of the body corporate, and\n(b)in relation to a Scottish partnership, a partner in the partnership.",
+          "page": 10,
+          "bbox": {
+            "x0": 173.17401123046875,
+            "y0": 430.56298828125,
+            "x1": 472.77484130859375,
+            "y1": 458.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "15\nOffences under section 7 by partnerships",
+          "page": 10,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 474.2659912109375,
+            "x1": 318.0489501953125,
+            "y1": 488.906982421875
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) Proceedings for an offence under section 7 alleged to have been committed by a",
+          "page": 10,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 494.56298828125,
+            "x1": 505.2738952636719,
+            "y1": 508.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "partnership must be brought in the name of the partnership (and not in that of any of\nthe partners).",
+          "page": 10,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 506.5630187988281,
+            "x1": 505.2647705078125,
+            "y1": 532.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) For the purposes of such proceedings—",
+          "page": 10,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 538.5630493164062,
+            "x1": 306.96600341796875,
+            "y1": 552.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nrules of court relating to the service of documents have effect as if the\npartnership were a body corporate, and\n(b)\nthe following provisions apply as they apply in relation to a body corporate—",
+          "page": 10,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 552.5630493164062,
+            "x1": 505.27593994140625,
+            "y1": 592.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(i) section 33 of the Criminal Justice Act 1925 and Schedule 3 to the",
+          "page": 10,
+          "bbox": {
+            "x0": 190.6269989013672,
+            "y0": 592.5630493164062,
+            "x1": 505.27386474609375,
+            "y1": 606.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Magistrates' Courts Act 1980,\n(ii) section 18 of the Criminal Justice Act (Northern Ireland) 1945 (c. 15",
+          "page": 10,
+          "bbox": {
+            "x0": 187.5800018310547,
+            "y0": 604.5630493164062,
+            "x1": 505.27880859375,
+            "y1": 632.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(N.I.)) and Schedule 4 to the Magistrates' Courts (Northern Ireland)\nOrder 1981 (S.I. 1981/1675 (N.I.26)),\n(iii) section 70 of the Criminal Procedure (Scotland) Act 1995.",
+          "page": 10,
+          "bbox": {
+            "x0": 184.53298950195312,
+            "y0": 630.5630493164062,
+            "x1": 505.27587890625,
+            "y1": 670.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) A fine imposed on the partnership on its conviction for an offence under section 7 is",
+          "page": 10,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 676.5630493164062,
+            "x1": 505.2679138183594,
+            "y1": 690.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "to be paid out of the partnership assets.",
+          "page": 10,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 688.5630493164062,
+            "x1": 303.54498291015625,
+            "y1": 702.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) In this section “partnership” has the same meaning as in section 7.",
+          "page": 10,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 708.5630493164062,
+            "x1": 423.14794921875,
+            "y1": 722.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 11,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "12\nBribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\nChanges to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 11,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2750244140625,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.3,
+          "is_bold": false
+        },
+        {
+          "text": "Supplementary and final provisions",
+          "page": 11,
+          "bbox": {
+            "x0": 219.52699279785156,
+            "y0": 127.3810043334961,
+            "x1": 375.74896240234375,
+            "y1": 142.0
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "16\nApplication to Crown",
+          "page": 11,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 157.26600646972656,
+            "x1": 227.8050079345703,
+            "y1": 171.90699768066406
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "This Act applies to individuals in the public service of the Crown as it applies to other\nindividuals.",
+          "page": 11,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 177.56300354003906,
+            "x1": 505.2868347167969,
+            "y1": 203.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "17\nConsequential provision",
+          "page": 11,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 219.26600646972656,
+            "x1": 239.71798706054688,
+            "y1": 233.90699768066406
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) The following common law offences are abolished—",
+          "page": 11,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 239.56300354003906,
+            "x1": 366.2120056152344,
+            "y1": 253.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nthe offences under the law of England and Wales and Northern Ireland of\nbribery and embracery,\n(b)\nthe offences under the law of Scotland of bribery and accepting a bribe.",
+          "page": 11,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 253.56300354003906,
+            "x1": 505.2698974609375,
+            "y1": 293.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) Schedule 1 (which contains consequential amendments) has effect.",
+          "page": 11,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 299.56298828125,
+            "x1": 425.9858703613281,
+            "y1": 313.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) Schedule 2 (which contains repeals and revocations) has effect.",
+          "page": 11,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 319.56298828125,
+            "x1": 410.4208984375,
+            "y1": 333.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) The relevant national authority may by order make such supplementary, incidental or",
+          "page": 11,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 339.56298828125,
+            "x1": 505.28472900390625,
+            "y1": 353.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "consequential provision as the relevant national authority considers appropriate for\nthe purposes of this Act or in consequence of this Act.",
+          "page": 11,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 351.56298828125,
+            "x1": 505.2688293457031,
+            "y1": 377.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) The power to make an order under this section—",
+          "page": 11,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 383.56298828125,
+            "x1": 347.5010070800781,
+            "y1": 397.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nis exercisable by statutory instrument[F9(subject to subsection (9A))],\n(b)\nincludes power to make transitional, transitory or saving provision,\n(c)\nmay, in particular, be exercised by amending, repealing, revoking or otherwise\nmodifying any provision made by or under an enactment (including any Act\npassed in the same Session as this Act).",
+          "page": 11,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 396.9469909667969,
+            "x1": 505.27886962890625,
+            "y1": 463.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 10.7,
+          "is_bold": false
+        },
+        {
+          "text": "(6) Subject to subsection (7), a statutory instrument containing an order of the Secretary",
+          "page": 11,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 469.56298828125,
+            "x1": 505.267822265625,
+            "y1": 483.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "of State under this section may not be made unless a draft of the instrument has been\nlaid before, and approved by a resolution of, each House of Parliament.",
+          "page": 11,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 481.56298828125,
+            "x1": 505.27288818359375,
+            "y1": 507.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(7) A statutory instrument containing an order of the Secretary of State under this section",
+          "page": 11,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 513.5630493164062,
+            "x1": 505.27874755859375,
+            "y1": 527.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "which does not amend or repeal a provision of a public general Act or of devolved\nlegislation is subject to annulment in pursuance of a resolution of either House of\nParliament.",
+          "page": 11,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 525.5630493164062,
+            "x1": 505.2718505859375,
+            "y1": 563.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(8) Subject to subsection (9), a statutory instrument containing an order of the Scottish",
+          "page": 11,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 569.5630493164062,
+            "x1": 505.26776123046875,
+            "y1": 583.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Ministers under this section may not be made unless a draft of the instrument has been\nlaid before, and approved by a resolution of, the Scottish Parliament.",
+          "page": 11,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 581.5630493164062,
+            "x1": 505.2858581542969,
+            "y1": 607.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(9) A statutory instrument containing an order of the Scottish Ministers under this section",
+          "page": 11,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 613.5630493164062,
+            "x1": 505.2857666015625,
+            "y1": 627.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "which does not amend or repeal a provision of an Act of the Scottish Parliament or\nof a public general Act is subject to annulment in pursuance of a resolution of the\nScottish Parliament.",
+          "page": 11,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 625.5630493164062,
+            "x1": 505.27593994140625,
+            "y1": 663.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "[F10(9A) The power of the Department of Justice in Northern Ireland to make an order under",
+          "page": 11,
+          "bbox": {
+            "x0": 93.94300079345703,
+            "y0": 668.9469604492188,
+            "x1": 505.26983642578125,
+            "y1": 683.9950561523438
+          },
+          "block_type": "heading",
+          "font_size": 9.5,
+          "is_bold": true
+        },
+        {
+          "text": "this section is exercisable by statutory rule for the purposes of the Statutory Rules\n(Northern Ireland) Order 1979 (and not by statutory instrument).",
+          "page": 11,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 681.5630493164062,
+            "x1": 505.27587890625,
+            "y1": 707.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(9B) Subject to subsection (9C), an order of the Department of Justice in Northern Ireland",
+          "page": 11,
+          "bbox": {
+            "x0": 108.8479995727539,
+            "y0": 713.5630493164062,
+            "x1": 505.27386474609375,
+            "y1": 727.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "made under this section is subject to affirmative resolution (within the meaning of\nsection 41(4) of the Interpretation Act (Northern Ireland) 1954).",
+          "page": 11,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 725.5630493164062,
+            "x1": 505.26788330078125,
+            "y1": 751.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 12,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "Bribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\n13",
+          "page": 12,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2749938964844,
+            "y1": 54.763999938964844
+          },
+          "block_type": "text",
+          "font_size": 8.7,
+          "is_bold": false
+        },
+        {
+          "text": "Changes to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 12,
+          "bbox": {
+            "x0": 191.49700927734375,
+            "y0": 54.15999984741211,
+            "x1": 403.77703857421875,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "(9C) An order of the Department of Justice in Northern Ireland made under this section",
+          "page": 12,
+          "bbox": {
+            "x0": 108.8479995727539,
+            "y0": 127.56299591064453,
+            "x1": 505.268798828125,
+            "y1": 141.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "which does not amend or repeal a provision of an Act of the Northern Ireland Assembly\nor of a public general Act is subject to negative resolution (within the meaning of\nsection 41(6) of the Interpretation Act (Northern Ireland) 1954).]",
+          "page": 12,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 139.56300354003906,
+            "x1": 505.2897644042969,
+            "y1": 177.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(10) In this section—",
+          "page": 12,
+          "bbox": {
+            "x0": 110.67399597167969,
+            "y0": 183.56300354003906,
+            "x1": 204.65499877929688,
+            "y1": 197.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“devolved legislation” means an Act of the Scottish Parliament, a Measure\nof the National Assembly for Wales or an Act of the Northern Ireland\nAssembly,",
+          "page": 12,
+          "bbox": {
+            "x0": 168.0,
+            "y0": 197.56300354003906,
+            "x1": 505.2767333984375,
+            "y1": 235.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“enactment” includes an Act of the Scottish Parliament and Northern\nIreland legislation,",
+          "page": 12,
+          "bbox": {
+            "x0": 168.0,
+            "y0": 235.56300354003906,
+            "x1": 505.27587890625,
+            "y1": 261.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“relevant national authority” means—\n(a)in the case of provision which would be within the legislative",
+          "page": 12,
+          "bbox": {
+            "x0": 173.80099487304688,
+            "y0": 261.56298828125,
+            "x1": 505.2738952636719,
+            "y1": 289.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "competence of the Scottish Parliament if it were contained in an Act of\nthat Parliament, the Scottish Ministers,F11...\n(aa)[F12in the case of provision which could be made by an Act of the",
+          "page": 12,
+          "bbox": {
+            "x0": 168.92800903320312,
+            "y0": 287.56298828125,
+            "x1": 505.2719421386719,
+            "y1": 327.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 9.9,
+          "is_bold": false
+        },
+        {
+          "text": "Northern Ireland Assembly without the consent of the Secretary of State\n(see sections 6 to 8 of the Northern Ireland Act 1998), the Department\nof Justice in Northern Ireland, and]\n(b)in any other case, the Secretary of State.",
+          "page": 12,
+          "bbox": {
+            "x0": 173.17401123046875,
+            "y0": 325.56298828125,
+            "x1": 505.28173828125,
+            "y1": 377.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Textual Amendments",
+          "page": 12,
+          "bbox": {
+            "x0": 96.75,
+            "y0": 403.55999755859375,
+            "x1": 187.72999572753906,
+            "y1": 416.8699951171875
+          },
+          "block_type": "heading",
+          "font_size": 10.0,
+          "is_bold": true
+        },
+        {
+          "text": "F9\nWords in s. 17(5)(a) inserted (18.10.2012) by The Northern Ireland Act 1998 (Devolution of Policing\nand Justice Functions) Order 2012 (S.I. 2012/2595) , arts. 1(2) , 19(3)(a) (with arts. 24-28 )\nF10\nS. 17(9A)-(9C) inserted (18.10.2012) by The Northern Ireland Act 1998 (Devolution of Policing and\nJustice Functions) Order 2012 (S.I. 2012/2595) , arts. 1(2) , 19(3)(b) (with arts. 24-28 )\nF11\nWord in s. 17(10) omitted (18.10.2012) by virtue of The Northern Ireland Act 1998 (Devolution of\nPolicing and Justice Functions) Order 2012 (S.I. 2012/2595) , arts. 1(2) , 19(3)(c) (with arts. 24-28 )\nF12\nWords in s. 17(10) inserted (18.10.2012) by The Northern Ireland Act 1998 (Devolution of Policing\nand Justice Functions) Order 2012 (S.I. 2012/2595), arts. 1(2), 19(3)(c) (with arts. 24-28)",
+          "page": 12,
+          "bbox": {
+            "x0": 102.75,
+            "y0": 416.35400390625,
+            "x1": 491.5020751953125,
+            "y1": 512.405029296875
+          },
+          "block_type": "text",
+          "font_size": 9.0,
+          "is_bold": false
+        },
+        {
+          "text": "Commencement Information",
+          "page": 12,
+          "bbox": {
+            "x0": 96.75,
+            "y0": 524.3099975585938,
+            "x1": 220.8300018310547,
+            "y1": 537.6199951171875
+          },
+          "block_type": "heading",
+          "font_size": 10.0,
+          "is_bold": true
+        },
+        {
+          "text": "I1\nS. 17 wholly in force at 1.7.2011; s. 17(4)-(10) in force at Royal Assent, see s. 19(2) ; s. 17 in force\notherwise at 1.7.2011 by S.I. 2011/1418 , art. 2",
+          "page": 12,
+          "bbox": {
+            "x0": 102.75,
+            "y0": 537.10400390625,
+            "x1": 483.6450500488281,
+            "y1": 561.155029296875
+          },
+          "block_type": "text",
+          "font_size": 9.0,
+          "is_bold": false
+        },
+        {
+          "text": "18\nExtent",
+          "page": 12,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 584.2659912109375,
+            "x1": 157.1409912109375,
+            "y1": 598.9070434570312
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) Subject as follows, this Act extends to England and Wales, Scotland and Northern",
+          "page": 12,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 604.5630493164062,
+            "x1": 505.2688903808594,
+            "y1": 618.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Ireland.",
+          "page": 12,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 616.5630493164062,
+            "x1": 165.86900329589844,
+            "y1": 630.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) Subject to subsections (3) to (5), any amendment, repeal or revocation made by",
+          "page": 12,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 636.5630493164062,
+            "x1": 505.268798828125,
+            "y1": 650.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Schedule 1 or 2 has the same extent as the provision amended, repealed or revoked.",
+          "page": 12,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 648.5630493164062,
+            "x1": 499.4768371582031,
+            "y1": 662.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) The amendment of, and repeals in, the Armed Forces Act 2006 do not extend to the",
+          "page": 12,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 668.5630493164062,
+            "x1": 505.2618408203125,
+            "y1": 682.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Channel Islands.",
+          "page": 12,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 680.5630493164062,
+            "x1": 205.260009765625,
+            "y1": 694.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) The amendments of the International Criminal Court Act 2001 extend to England and",
+          "page": 12,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 700.5630493164062,
+            "x1": 505.2808532714844,
+            "y1": 714.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Wales and Northern Ireland only.",
+          "page": 12,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 712.5630493164062,
+            "x1": 277.8380126953125,
+            "y1": 726.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) Subsection (2) does not apply to the repeal in the Civil Aviation Act 1982.",
+          "page": 12,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 732.5630493164062,
+            "x1": 458.41387939453125,
+            "y1": 746.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 13,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "14\nBribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\nChanges to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 13,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2750244140625,
+            "y1": 74.46399688720703
+          },
+          "block_type": "text",
+          "font_size": 8.3,
+          "is_bold": false
+        },
+        {
+          "text": "19\nCommencement and transitional provision etc.",
+          "page": 13,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 127.26599884033203,
+            "x1": 345.3399658203125,
+            "y1": 141.90699768066406
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "(1) Subject to subsection (2), this Act comes into force on such day as the Secretary of",
+          "page": 13,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 147.56300354003906,
+            "x1": 505.2757263183594,
+            "y1": 161.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "State may by order made by statutory instrument appoint.",
+          "page": 13,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 159.56300354003906,
+            "x1": 385.0439758300781,
+            "y1": 173.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) Sections 16, 17(4) to (10) and 18, this section (other than subsections (5) to (7)) and",
+          "page": 13,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 179.56300354003906,
+            "x1": 505.2668762207031,
+            "y1": 193.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "section 20 come into force on the day on which this Act is passed.",
+          "page": 13,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 191.56300354003906,
+            "x1": 422.597900390625,
+            "y1": 205.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) An order under subsection (1) may—",
+          "page": 13,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 211.56300354003906,
+            "x1": 296.57098388671875,
+            "y1": 225.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nappoint different days for different purposes,\n(b)\nmake such transitional, transitory or saving provision as the Secretary of\nState considers appropriate in connection with the coming into force of any\nprovision of this Act.",
+          "page": 13,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 225.56300354003906,
+            "x1": 505.27093505859375,
+            "y1": 277.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(4) The Secretary of State must consult the Scottish Ministers before making an order",
+          "page": 13,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 283.56298828125,
+            "x1": 505.2718505859375,
+            "y1": 297.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "under this section in connection with any provision of this Act which would be within\nthe legislative competence of the Scottish Parliament if it were contained in an Act\nof that Parliament.",
+          "page": 13,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 295.56298828125,
+            "x1": 505.27581787109375,
+            "y1": 333.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(5) This Act does not affect any liability, investigation, legal proceeding or penalty for",
+          "page": 13,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 339.56298828125,
+            "x1": 505.2648620605469,
+            "y1": 353.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "or in respect of—",
+          "page": 13,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 351.56298828125,
+            "x1": 209.2310028076172,
+            "y1": 365.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\na common law offence mentioned in subsection (1) of section 17 which is\ncommitted wholly or partly before the coming into force of that subsection in\nrelation to such an offence, or\n(b)\nan offence under the Public Bodies Corrupt Practices Act 1889 or the\nPrevention of Corruption Act 1906 committed wholly or partly before the\ncoming into force of the repeal of the Act by Schedule 2 to this Act.",
+          "page": 13,
+          "bbox": {
+            "x0": 143.1739959716797,
+            "y0": 365.56298828125,
+            "x1": 505.2858581542969,
+            "y1": 441.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(6) For the purposes of subsection (5) an offence is partly committed before a particular",
+          "page": 13,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 447.56298828125,
+            "x1": 505.267822265625,
+            "y1": 461.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "time if any act or omission which forms part of the offence takes place before that time.",
+          "page": 13,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 459.56298828125,
+            "x1": 505.2837219238281,
+            "y1": 473.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(7) Subsections (5) and (6) are without prejudice to section 16 of the Interpretation Act",
+          "page": 13,
+          "bbox": {
+            "x0": 116.17399597167969,
+            "y0": 479.56298828125,
+            "x1": 505.2717590332031,
+            "y1": 493.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "1978 (general savings on repeal).",
+          "page": 13,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 491.56298828125,
+            "x1": 278.2120056152344,
+            "y1": 505.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Subordinate Legislation Made",
+          "page": 13,
+          "bbox": {
+            "x0": 96.75,
+            "y0": 531.5599975585938,
+            "x1": 226.1099853515625,
+            "y1": 544.8699951171875
+          },
+          "block_type": "heading",
+          "font_size": 10.0,
+          "is_bold": true
+        },
+        {
+          "text": "P1\nS. 19(1) power fully exercised: 1.7.2011 appointed by {S.I. 2011/1418}, art. 2",
+          "page": 13,
+          "bbox": {
+            "x0": 102.75,
+            "y0": 544.35400390625,
+            "x1": 407.5320129394531,
+            "y1": 556.405029296875
+          },
+          "block_type": "text",
+          "font_size": 9.0,
+          "is_bold": false
+        },
+        {
+          "text": "Commencement Information",
+          "page": 13,
+          "bbox": {
+            "x0": 96.75,
+            "y0": 568.3099975585938,
+            "x1": 220.8300018310547,
+            "y1": 581.6199951171875
+          },
+          "block_type": "heading",
+          "font_size": 10.0,
+          "is_bold": true
+        },
+        {
+          "text": "I2\nS. 19 wholly in force at 1.7.2011; s. 19(1)-(4) in force at Royal Assent, see s. 19(2); s. 19 in force\notherwise at 1.7.2011 by S.I. 2011/1418, art. 2",
+          "page": 13,
+          "bbox": {
+            "x0": 102.75,
+            "y0": 581.10400390625,
+            "x1": 476.89501953125,
+            "y1": 605.155029296875
+          },
+          "block_type": "text",
+          "font_size": 9.0,
+          "is_bold": false
+        },
+        {
+          "text": "20\nShort title",
+          "page": 13,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 628.2659912109375,
+            "x1": 173.31100463867188,
+            "y1": 642.9070434570312
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "This Act may be cited as the Bribery Act 2010.",
+          "page": 13,
+          "bbox": {
+            "x0": 132.0,
+            "y0": 648.5630493164062,
+            "x1": 339.5369873046875,
+            "y1": 662.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 14,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "Bribery Act 2010 (c. 23)\nSCHEDULE 1 – Consequential amendments\nDocument Generated: 2024-05-04",
+          "page": 14,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.53199768066406,
+            "x1": 233.0080108642578,
+            "y1": 64.36399841308594
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "15",
+          "page": 14,
+          "bbox": {
+            "x0": 495.2749938964844,
+            "y0": 34.32999801635742,
+            "x1": 505.2749938964844,
+            "y1": 47.45000076293945
+          },
+          "block_type": "text",
+          "font_size": 10.0,
+          "is_bold": false
+        },
+        {
+          "text": "Changes to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 14,
+          "bbox": {
+            "x0": 191.49700927734375,
+            "y0": 63.760005950927734,
+            "x1": 403.77703857421875,
+            "y1": 84.06400299072266
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "S C H E D U L E S",
+          "page": 14,
+          "bbox": {
+            "x0": 257.2200012207031,
+            "y0": 161.2620086669922,
+            "x1": 362.0559997558594,
+            "y1": 179.6300048828125
+          },
+          "block_type": "heading",
+          "font_size": 14.0,
+          "is_bold": false
+        },
+        {
+          "text": "SCHEDULE 1\nSection 17(2)",
+          "page": 14,
+          "bbox": {
+            "x0": 264.81298828125,
+            "y0": 211.56300354003906,
+            "x1": 505.2750244140625,
+            "y1": 225.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 9.5,
+          "is_bold": false
+        },
+        {
+          "text": "CONSEQUENTIALAMENDMENTS",
+          "page": 14,
+          "bbox": {
+            "x0": 226.39100646972656,
+            "y0": 235.56300354003906,
+            "x1": 368.88397216796875,
+            "y1": 249.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 9.7,
+          "is_bold": false
+        },
+        {
+          "text": "Ministry of Defence Police Act 1987 (c. 4)",
+          "page": 14,
+          "bbox": {
+            "x0": 204.56700134277344,
+            "y0": 265.3810119628906,
+            "x1": 390.708984375,
+            "y1": 280.0
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "1\nIn section 2(3)(ba) of the Ministry of Defence Police Act 1987 (jurisdiction of\nmembers of Ministry of Defence Police Force) for “Prevention of Corruption Acts\n1889 to 1916” substitute “ Bribery Act 2010 ”.",
+          "page": 14,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 283.56298828125,
+            "x1": 505.2838134765625,
+            "y1": 321.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "F13...",
+          "page": 14,
+          "bbox": {
+            "x0": 288.0150146484375,
+            "y0": 338.6568298339844,
+            "x1": 307.260009765625,
+            "y1": 353.5639953613281
+          },
+          "block_type": "text",
+          "font_size": 8.8,
+          "is_bold": false
+        },
+        {
+          "text": "Textual Amendments",
+          "page": 14,
+          "bbox": {
+            "x0": 96.75,
+            "y0": 379.1239929199219,
+            "x1": 187.72999572753906,
+            "y1": 392.4339904785156
+          },
+          "block_type": "heading",
+          "font_size": 10.0,
+          "is_bold": true
+        },
+        {
+          "text": "F13\nSch. 1 para. 2 and cross-heading omitted (26.10.2023 for specified purposes, 15.1.2024 in so far as not\nalready in force) by virtue of Economic Crime and Corporate Transparency Act 2023 (c. 56), ss. 211(2),\n219(1)(2)(b); S.I. 2023/1206, reg. 3(i)",
+          "page": 14,
+          "bbox": {
+            "x0": 102.75,
+            "y0": 391.9179992675781,
+            "x1": 498.5270080566406,
+            "y1": 427.968994140625
+          },
+          "block_type": "text",
+          "font_size": 9.0,
+          "is_bold": false
+        },
+        {
+          "text": "F132\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+          "page": 14,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 439.3769836425781,
+            "x1": 317.25,
+            "y1": 455.57098388671875
+          },
+          "block_type": "text",
+          "font_size": 9.5,
+          "is_bold": false
+        },
+        {
+          "text": "International Criminal Court Act 2001 (c. 17)",
+          "page": 14,
+          "bbox": {
+            "x0": 196.427001953125,
+            "y0": 470.9570007324219,
+            "x1": 398.8489990234375,
+            "y1": 485.57598876953125
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "3\nThe International Criminal Court Act 2001 is amended as follows.",
+          "page": 14,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 489.13897705078125,
+            "x1": 435.785888671875,
+            "y1": 503.57098388671875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "4\nIn section 54(3) (offences in relation to the ICC: England and Wales)—",
+          "page": 14,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 507.1389465332031,
+            "x1": 458.2038879394531,
+            "y1": 521.5709838867188
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nin paragraph (b) for “or” substitute “ , an offence under the Bribery Act\n2010 or (as the case may be) an offence ”, and\n(b)\nin paragraph (c) after “common law” insert “ or (as the case may be) under\nthe Bribery Act 2010 ”.",
+          "page": 14,
+          "bbox": {
+            "x0": 155.17401123046875,
+            "y0": 521.1389770507812,
+            "x1": 505.2818603515625,
+            "y1": 573.5709838867188
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "5\nIn section 61(3)(b) (offences in relation to the ICC: Northern Ireland) after\n“common law” insert “ or (as the case may be) under the Bribery Act 2010 ”.",
+          "page": 14,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 577.1389770507812,
+            "x1": 505.2728271484375,
+            "y1": 603.5709838867188
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "International Criminal Court (Scotland) Act 2001 (asp 13)",
+          "page": 14,
+          "bbox": {
+            "x0": 168.32699584960938,
+            "y0": 618.9569702148438,
+            "x1": 426.94793701171875,
+            "y1": 633.5759887695312
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "6\nIn section 4(2) of the International Criminal Court (Scotland) Act 2001 (offences\nin relation to the ICC)—",
+          "page": 14,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 637.1390380859375,
+            "x1": 505.2728576660156,
+            "y1": 663.571044921875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nin paragraph (b) after “common law” insert “ or (as the case may be) under\nthe Bribery Act 2010 ”, and\n(b)\nin paragraph (c) for “section 1 of the Prevention of Corruption Act 1906\n(c.34) or at common law” substitute “ the Bribery Act 2010 ”.",
+          "page": 14,
+          "bbox": {
+            "x0": 155.17401123046875,
+            "y0": 663.1390380859375,
+            "x1": 505.27978515625,
+            "y1": 715.571044921875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Serious Organised Crime and Police Act 2005 (c. 15)",
+          "page": 14,
+          "bbox": {
+            "x0": 179.843994140625,
+            "y0": 730.95703125,
+            "x1": 415.43096923828125,
+            "y1": 745.5760498046875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "7\nThe Serious Organised Crime and Police Act 2005 is amended as follows.",
+          "page": 14,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 749.1390380859375,
+            "x1": 469.8088684082031,
+            "y1": 763.571044921875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 15,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "16\nBribery Act 2010 (c. 23)\nSCHEDULE 1 – Consequential amendments",
+          "page": 15,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2750549316406,
+            "y1": 54.763999938964844
+          },
+          "block_type": "text",
+          "font_size": 8.7,
+          "is_bold": false
+        },
+        {
+          "text": "Document Generated: 2024-05-04\nChanges to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 15,
+          "bbox": {
+            "x0": 191.49700927734375,
+            "y0": 53.73200225830078,
+            "x1": 505.2750244140625,
+            "y1": 84.06400299072266
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "8\nIn section 61(1) (offences in respect of which investigatory powers apply) for\nparagraph (h) substitute—",
+          "page": 15,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 127.56299591064453,
+            "x1": 505.27288818359375,
+            "y1": 153.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“(h)\nany offence under the Bribery Act 2010.”",
+          "page": 15,
+          "bbox": {
+            "x0": 180.30099487304688,
+            "y0": 153.56300354003906,
+            "x1": 392.6329345703125,
+            "y1": 167.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "9\nIn section 76(3) (financial reporting orders: making) for paragraphs (d) to (f)\nsubstitute—",
+          "page": 15,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 171.56300354003906,
+            "x1": 505.27276611328125,
+            "y1": 197.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“(da)\nan offence under any of the following provisions of the Bribery Act\n2010—",
+          "page": 15,
+          "bbox": {
+            "x0": 175.42800903320312,
+            "y0": 197.56300354003906,
+            "x1": 505.2837829589844,
+            "y1": 223.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "section 1 (offences of bribing another person),\nsection 2 (offences relating to being bribed),\nsection 6 (bribery of foreign public officials),”.",
+          "page": 15,
+          "bbox": {
+            "x0": 234.0,
+            "y0": 223.56300354003906,
+            "x1": 440.73388671875,
+            "y1": 265.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "10\nIn section 77(3) (financial reporting orders: making in Scotland) after paragraph (b)\ninsert—",
+          "page": 15,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 269.56298828125,
+            "x1": 505.28375244140625,
+            "y1": 295.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“(c)\nan offence under section 1, 2 or 6 of the Bribery Act 2010.”",
+          "page": 15,
+          "bbox": {
+            "x0": 180.92800903320312,
+            "y0": 295.56298828125,
+            "x1": 472.327880859375,
+            "y1": 309.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Armed Forces Act 2006 (c. 52)",
+          "page": 15,
+          "bbox": {
+            "x0": 229.76800537109375,
+            "y0": 325.3810119628906,
+            "x1": 365.5080261230469,
+            "y1": 340.0
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "11\nIn Schedule 2 to the Armed Forces Act 2006 (which lists serious offences the\npossible commission of which, if suspected, must be referred to a service police\nforce), in paragraph 12, at the end insert—",
+          "page": 15,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 343.56298828125,
+            "x1": 505.2757568359375,
+            "y1": 381.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“(aw) an offence under section 1, 2 or 6 of the Bribery Act 2010.”",
+          "page": 15,
+          "bbox": {
+            "x0": 217.98599243164062,
+            "y0": 381.56298828125,
+            "x1": 505.2799072265625,
+            "y1": 395.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Serious Crime Act 2007 (c. 27)",
+          "page": 15,
+          "bbox": {
+            "x0": 229.25100708007812,
+            "y0": 411.3810119628906,
+            "x1": 366.0250244140625,
+            "y1": 426.0
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "12\nThe Serious Crime Act 2007 is amended as follows.",
+          "page": 15,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 429.56298828125,
+            "x1": 373.2509765625,
+            "y1": 443.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "13\n(1) Section 53 of that Act (certain extra-territorial offences to be prosecuted only by,",
+          "page": 15,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 447.56298828125,
+            "x1": 505.2707824707031,
+            "y1": 461.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "or with the consent of, the Attorney General or the Advocate General for Northern\nIreland) is amended as follows.",
+          "page": 15,
+          "bbox": {
+            "x0": 138.0,
+            "y0": 459.56298828125,
+            "x1": 505.272705078125,
+            "y1": 485.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) The existing words in that section become the first subsection of the section.",
+          "page": 15,
+          "bbox": {
+            "x0": 122.17399597167969,
+            "y0": 491.56298828125,
+            "x1": 474.0278625488281,
+            "y1": 505.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) After that subsection insert—",
+          "page": 15,
+          "bbox": {
+            "x0": 122.17399597167969,
+            "y0": 511.5630187988281,
+            "x1": 267.71197509765625,
+            "y1": 525.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“(2) Subsection (1) does not apply to an offence under this Part to which",
+          "page": 15,
+          "bbox": {
+            "x0": 153.30099487304688,
+            "y0": 531.5630493164062,
+            "x1": 505.26788330078125,
+            "y1": 545.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "section 10 of the Bribery Act 2010 applies by virtue of section 54(1) and (2)\nbelow (encouraging or assisting bribery).”",
+          "page": 15,
+          "bbox": {
+            "x0": 174.0,
+            "y0": 543.5630493164062,
+            "x1": 505.2858581542969,
+            "y1": 569.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "14\n(1) Schedule 1 to that Act (list of serious offences) is amended as follows.",
+          "page": 15,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 573.5630493164062,
+            "x1": 447.6058654785156,
+            "y1": 587.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(2) For paragraph 9 and the heading before it (corruption and bribery: England and",
+          "page": 15,
+          "bbox": {
+            "x0": 122.17399597167969,
+            "y0": 593.5630493164062,
+            "x1": 505.2728576660156,
+            "y1": 607.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Wales) substitute—",
+          "page": 15,
+          "bbox": {
+            "x0": 138.0,
+            "y0": 605.5630493164062,
+            "x1": 224.09698486328125,
+            "y1": 619.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "“Bribery",
+          "page": 15,
+          "bbox": {
+            "x0": 301.79901123046875,
+            "y0": 635.3809814453125,
+            "x1": 341.47601318359375,
+            "y1": 650.0
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "9\nAn offence under any of the following provisions of the Bribery Act 2010—",
+          "page": 15,
+          "bbox": {
+            "x0": 138.0,
+            "y0": 653.5630493164062,
+            "x1": 505.2760009765625,
+            "y1": 667.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nsection 1 (offences of bribing another person);\n(b)\nsection 2 (offences relating to being bribed);\n(c)\nsection 6 (bribery of foreign public officials).”",
+          "page": 15,
+          "bbox": {
+            "x0": 185.17401123046875,
+            "y0": 667.5630493164062,
+            "x1": 413.9838562011719,
+            "y1": 709.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(3) For paragraph 25 and the heading before it (corruption and bribery: Northern Ireland)",
+          "page": 15,
+          "bbox": {
+            "x0": 122.17399597167969,
+            "y0": 715.5630493164062,
+            "x1": 505.28387451171875,
+            "y1": 729.9950561523438
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "substitute—",
+          "page": 15,
+          "bbox": {
+            "x0": 138.0,
+            "y0": 727.5630493164062,
+            "x1": 191.11898803710938,
+            "y1": 741.9950561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 16,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "Bribery Act 2010 (c. 23)\nSCHEDULE 2 – Repeals and revocations\nDocument Generated: 2024-05-04",
+          "page": 16,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.53199768066406,
+            "x1": 223.15200805664062,
+            "y1": 64.36399841308594
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "17",
+          "page": 16,
+          "bbox": {
+            "x0": 495.2749938964844,
+            "y0": 34.32999801635742,
+            "x1": 505.2749938964844,
+            "y1": 47.45000076293945
+          },
+          "block_type": "text",
+          "font_size": 10.0,
+          "is_bold": false
+        },
+        {
+          "text": "Changes to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 16,
+          "bbox": {
+            "x0": 191.49700927734375,
+            "y0": 63.760005950927734,
+            "x1": 403.77703857421875,
+            "y1": 84.06400299072266
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "“Bribery",
+          "page": 16,
+          "bbox": {
+            "x0": 301.79901123046875,
+            "y0": 127.3810043334961,
+            "x1": 341.47601318359375,
+            "y1": 142.0
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "25\nAn offence under any of the following provisions of the Bribery Act 2010—",
+          "page": 16,
+          "bbox": {
+            "x0": 138.0,
+            "y0": 145.56300354003906,
+            "x1": 505.2760009765625,
+            "y1": 159.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "(a)\nsection 1 (offences of bribing another person);\n(b)\nsection 2 (offences relating to being bribed);\n(c)\nsection 6 (bribery of foreign public officials).”",
+          "page": 16,
+          "bbox": {
+            "x0": 185.17401123046875,
+            "y0": 159.56300354003906,
+            "x1": 413.9838562011719,
+            "y1": 201.9949951171875
+          },
+          "block_type": "list",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "SCHEDULE 2\nSection 17(3)",
+          "page": 16,
+          "bbox": {
+            "x0": 264.81298828125,
+            "y0": 235.56300354003906,
+            "x1": 505.2750244140625,
+            "y1": 249.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 9.5,
+          "is_bold": false
+        },
+        {
+          "text": "REPEALSANDREVOCATIONS",
+          "page": 16,
+          "bbox": {
+            "x0": 233.7550048828125,
+            "y0": 259.56298828125,
+            "x1": 361.5199890136719,
+            "y1": 273.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 9.5,
+          "is_bold": false
+        },
+        {
+          "text": "Short title and chapter\nExtent of repeal or revocation",
+          "page": 16,
+          "bbox": {
+            "x0": 96.0,
+            "y0": 286.43902587890625,
+            "x1": 401.79400634765625,
+            "y1": 301.1570129394531
+          },
+          "block_type": "heading",
+          "font_size": 11.0,
+          "is_bold": true
+        },
+        {
+          "text": "Public Bodies Corrupt Practices Act\n1889 (c. 69)",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 304.81298828125,
+            "x1": 257.2610168457031,
+            "y1": 331.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "The whole Act.",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 304.81298828125,
+            "x1": 331.32000732421875,
+            "y1": 319.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Prevention of Corruption Act 1906\n(c. 34)",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 334.81298828125,
+            "x1": 257.26202392578125,
+            "y1": 361.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "The whole Act.",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 334.81298828125,
+            "x1": 331.32000732421875,
+            "y1": 349.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Prevention of Corruption Act 1916\n(c. 64)",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 364.81298828125,
+            "x1": 257.26202392578125,
+            "y1": 391.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "The whole Act.",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 364.81298828125,
+            "x1": 331.32000732421875,
+            "y1": 379.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Criminal \nJustice \nAct \n(Northern\nIreland) 1945 (c. 15 (N.I.))",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 394.81298828125,
+            "x1": 257.26300048828125,
+            "y1": 421.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Section 22.",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 394.81298828125,
+            "x1": 312.718994140625,
+            "y1": 409.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Electoral Law Act (Northern Ireland)\n1962 (c. 14 (N.I.))",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 424.81298828125,
+            "x1": 257.260986328125,
+            "y1": 451.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Section 112(3).",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 424.81298828125,
+            "x1": 330.63800048828125,
+            "y1": 439.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Increase of Fines Act (Northern\nIreland) 1967 (c. 29 (N.I.))",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 454.81298828125,
+            "x1": 257.260009765625,
+            "y1": 481.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Section 1(8)(a) and (b).",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 454.81298828125,
+            "x1": 366.4430236816406,
+            "y1": 469.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Criminal \nJustice \n(Miscellaneous\nProvisions) Act (Northern Ireland)\n1968 (c. 28 (N.I.))",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 484.81298828125,
+            "x1": 257.2610168457031,
+            "y1": 523.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "In Schedule 2, the entry in the table relating to the\nPrevention of Corruption Act 1906.",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 484.81298828125,
+            "x1": 502.2749938964844,
+            "y1": 511.2449951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Local Government Act (Northern\nIreland) 1972 (c. 9 (N.I.))",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 526.8130493164062,
+            "x1": 257.2619934082031,
+            "y1": 553.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "In Schedule 8, paragraphs 1 and 3.",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 526.8130493164062,
+            "x1": 415.30499267578125,
+            "y1": 541.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Civil Aviation Act 1982 (c. 16)\nSection 19(1).",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 556.8130493164062,
+            "x1": 325.5450134277344,
+            "y1": 571.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Representation of the People Act\n1983 (c. 2)",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 574.8130493164062,
+            "x1": 257.26300048828125,
+            "y1": 601.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "In section 165(1), paragraph (b) and the word “or”\nimmediately before it.",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 574.8130493164062,
+            "x1": 502.27099609375,
+            "y1": 601.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Housing Associations Act 1985\n(c. 69)",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 604.8130493164062,
+            "x1": 257.26300048828125,
+            "y1": 631.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "In Schedule 6, paragraph 1(2).",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 604.8130493164062,
+            "x1": 396.97900390625,
+            "y1": 619.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Criminal Justice Act 1988 (c. 33)\nSection 47.",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 634.8130493164062,
+            "x1": 312.718994140625,
+            "y1": 649.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Criminal Justice (Evidence etc.)\n(Northern Ireland) Order 1988 (S.I.\n1988/1847 (N.I.17))",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 652.8130493164062,
+            "x1": 257.2619934082031,
+            "y1": 691.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Article 14.",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 652.8130493164062,
+            "x1": 310.2550048828125,
+            "y1": 667.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Enterprise and New Towns (Scotland)\nAct 1990 (c. 35)",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 694.8130493164062,
+            "x1": 257.26300048828125,
+            "y1": 721.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "In Schedule 1, paragraph 2.",
+          "page": 16,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 694.8130493164062,
+            "x1": 384.15301513671875,
+            "y1": 709.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Scotland Act 1998 (c. 46)\nSection 43.",
+          "page": 16,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 724.8130493164062,
+            "x1": 312.718994140625,
+            "y1": 739.2450561523438
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 17,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "18\nBribery Act 2010 (c. 23)\nSCHEDULE 2 – Repeals and revocations",
+          "page": 17,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2750549316406,
+            "y1": 54.763999938964844
+          },
+          "block_type": "text",
+          "font_size": 8.7,
+          "is_bold": false
+        },
+        {
+          "text": "Document Generated: 2024-05-04\nChanges to legislation: There are currently no known outstanding\neffects for the Bribery Act 2010. (See end of Document for details)",
+          "page": 17,
+          "bbox": {
+            "x0": 191.49700927734375,
+            "y0": 53.73200225830078,
+            "x1": 505.2750244140625,
+            "y1": 84.06400299072266
+          },
+          "block_type": "text",
+          "font_size": 8.0,
+          "is_bold": false
+        },
+        {
+          "text": "Anti-terrorism, Crime and Security\nAct 2001 (c. 24)",
+          "page": 17,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 130.56300354003906,
+            "x1": 257.26300048828125,
+            "y1": 156.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Sections 108 to 110.",
+          "page": 17,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 130.56300354003906,
+            "x1": 352.63800048828125,
+            "y1": 144.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Criminal Justice (Scotland) Act 2003\n(asp 7)",
+          "page": 17,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 160.56300354003906,
+            "x1": 257.260009765625,
+            "y1": 186.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Sections 68 and 69.",
+          "page": 17,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 160.56300354003906,
+            "x1": 349.3710021972656,
+            "y1": 174.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Government of Wales Act 2006\n(c. 32)",
+          "page": 17,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 190.56300354003906,
+            "x1": 257.26300048828125,
+            "y1": 216.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Section 44.",
+          "page": 17,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 190.56300354003906,
+            "x1": 312.718994140625,
+            "y1": 204.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Armed Forces Act 2006 (c. 52)\nIn Schedule 2, paragraph 12(l) and (m).",
+          "page": 17,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 220.56300354003906,
+            "x1": 437.2720031738281,
+            "y1": 234.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Section 217(1)(a).",
+          "page": 17,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 238.56300354003906,
+            "x1": 343.2440185546875,
+            "y1": 252.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Section 244(4).",
+          "page": 17,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 256.56298828125,
+            "x1": 331.0450134277344,
+            "y1": 270.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Local \nGovernment \nand \nPublic\nInvolvement in Health Act 2007\n(c. 28)",
+          "page": 17,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 238.56300354003906,
+            "x1": 257.26300048828125,
+            "y1": 276.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "In Schedule 14, paragraph 1.",
+          "page": 17,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 274.56298828125,
+            "x1": 389.65301513671875,
+            "y1": 288.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "Housing and Regeneration Act 2008\n(c. 17)",
+          "page": 17,
+          "bbox": {
+            "x0": 93.0,
+            "y0": 292.56298828125,
+            "x1": 257.26202392578125,
+            "y1": 318.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        },
+        {
+          "text": "In Schedule 1, paragraph 16.",
+          "page": 17,
+          "bbox": {
+            "x0": 263.26300048828125,
+            "y0": 292.56298828125,
+            "x1": 389.65301513671875,
+            "y1": 306.9949951171875
+          },
+          "block_type": "text",
+          "font_size": 11.0,
+          "is_bold": false
+        }
+      ]
+    },
+    {
+      "page_number": 18,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "blocks": [
+        {
+          "text": "Bribery Act 2010 (c. 23)\nDocument Generated: 2024-05-04\n19",
+          "page": 18,
+          "bbox": {
+            "x0": 90.0,
+            "y0": 34.32999801635742,
+            "x1": 505.2749938964844,
+            "y1": 54.763999938964844
+          },
+          "block_type": "text",
+          "font_size": 8.7,
+          "is_bold": false
+        },
+        {
+          "text": "Changes to legislation: \nThere are currently no known outstanding effects for the Bribery Act 2010.",
+          "page": 18,
+          "bbox": {
+            "x0": 102.5,
+            "y0": 76.55999755859375,
+            "x1": 403.1199645996094,
+            "y1": 101.94999694824219
+          },
+          "block_type": "text",
+          "font_size": 10.0,
+          "is_bold": false
+        }
+      ]
+    }
+  ]
+}

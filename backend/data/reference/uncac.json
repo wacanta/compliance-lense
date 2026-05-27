@@ -1,0 +1,1584 @@
+{
+  "doc_id": "UNCAC",
+  "title": "United Nations Convention against Corruption",
+  "doc_type": "international_standard",
+  "jurisdiction": "international",
+  "defined_terms": [
+    {
+      "term": "Public official",
+      "definition_text": "(i) any person holding a legislative, executive, administrative or judicial office of a State Party, whether appointed or elected, whether permanent or temporary, whether paid or unpaid, irrespective of that person's seniority; (ii) any other person who performs a public function, including for a public agency or public enterprise, or provides a public service, as defined in the domestic law of the State Party and as applied in the pertinent area of law of that State Party; (iii) any other person defined as a 'public official' in the domestic law of a State Party",
+      "source_provision": "UNCAC/ART_2_A"
+    },
+    {
+      "term": "Foreign public official",
+      "definition_text": "any person holding a legislative, executive, administrative or judicial office of a foreign country, whether appointed or elected; and any person exercising a public function for a foreign country, including for a public agency or public enterprise",
+      "source_provision": "UNCAC/ART_2_B"
+    },
+    {
+      "term": "Official of a public international organization",
+      "definition_text": "an international civil servant or any person who is authorized by such an organization to act on behalf of that organization",
+      "source_provision": "UNCAC/ART_2_C"
+    },
+    {
+      "term": "Property",
+      "definition_text": "assets of every kind, whether corporeal or incorporeal, movable or immovable, tangible or intangible, and legal documents or instruments evidencing title to or interest in such assets",
+      "source_provision": "UNCAC/ART_2_D"
+    },
+    {
+      "term": "Proceeds of crime",
+      "definition_text": "any property derived from or obtained, directly or indirectly, through the commission of an offence",
+      "source_provision": "UNCAC/ART_2_E"
+    },
+    {
+      "term": "Freezing or seizure",
+      "definition_text": "temporarily prohibiting the transfer, conversion, disposition or movement of property or temporarily assuming custody or control of property on the basis of an order issued by a court or other competent authority",
+      "source_provision": "UNCAC/ART_2_F"
+    },
+    {
+      "term": "Confiscation",
+      "definition_text": "the permanent deprivation of property by order of a court or other competent authority, which includes forfeiture where applicable",
+      "source_provision": "UNCAC/ART_2_G"
+    },
+    {
+      "term": "Predicate offence",
+      "definition_text": "any offence as a result of which proceeds have been generated that may become the subject of an offence as defined in article 23 of this Convention",
+      "source_provision": "UNCAC/ART_2_H"
+    },
+    {
+      "term": "Controlled delivery",
+      "definition_text": "the technique of allowing illicit or suspect consignments to pass out of, through or into the territory of one or more States, with the knowledge and under the supervision of their competent authorities, with a view to the investigation of an offence and the identification of persons involved in the commission of the offence",
+      "source_provision": "UNCAC/ART_2_I"
+    }
+  ],
+  "provisions": [
+
+    {
+      "id": "UNCAC/ART_5",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "5",
+      "paragraph": null,
+      "title": "Preventive anti-corruption policies and practices",
+      "full_text": "1. Each State Party shall, in accordance with the fundamental principles of its legal system, develop and implement or maintain effective, coordinated anti-corruption policies that promote the participation of society and reflect the principles of the rule of law, proper management of public affairs and public property, integrity, transparency and accountability. 2. Each State Party shall endeavour to establish and promote effective practices aimed at the prevention of corruption. 3. Each State Party shall endeavour to periodically evaluate relevant legal instruments and administrative measures with a view to determining their adequacy to prevent and fight corruption. 4. States Parties shall, as appropriate and in accordance with the fundamental principles of their legal system, collaborate with each other and with relevant international and regional organizations in promoting and developing the measures referred to in this article.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": "State Party (general government responsibility)"},
+        "mandate": {"value": ["develop, implement and maintain anti-corruption policies", "establish and promote effective prevention practices", "periodically evaluate legal instruments and administrative measures"]},
+        "independence": null,
+        "resources": null,
+        "powers": null,
+        "reporting": null,
+        "accountability": {"value": ["rule of law", "proper management of public affairs and public property", "integrity", "transparency", "accountability", "participation of society"]}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_6",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "6",
+      "paragraph": null,
+      "title": "Preventive anti-corruption body or bodies",
+      "full_text": "1. Each State Party shall, in accordance with the fundamental principles of its legal system, ensure the existence of a body or bodies, as appropriate, that prevent corruption by such means as: (a) Implementing the policies referred to in article 5 of this Convention and, where appropriate, overseeing and coordinating the implementation of those policies; (b) Increasing and disseminating knowledge about the prevention of corruption. 2. Each State Party shall grant the body or bodies referred to in paragraph 1 of this article the necessary independence, in accordance with the fundamental principles of its legal system, to enable the body or bodies to carry out its or their functions effectively and free from any undue influence. The necessary material resources and specialized staff, as well as the training that such staff may require to carry out their functions, should be provided. 3. Each State Party shall inform the Secretary-General of the United Nations of the name and address of the authority or authorities that may assist other States Parties in developing and implementing specific measures for the prevention of corruption.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": "anti-corruption body or bodies"},
+        "mandate": {"value": ["implement anti-corruption policies (Art. 5)", "oversee and coordinate implementation", "increase and disseminate knowledge about prevention of corruption"]},
+        "independence": {"value": "necessary independence, free from any undue influence", "original_text": "the necessary independence, in accordance with the fundamental principles of its legal system, to enable the body or bodies to carry out its or their functions effectively and free from any undue influence"},
+        "resources": {"value": ["material resources", "specialized staff", "training"], "conditions": ["'should be provided' — slightly weaker than 'shall'"]},
+        "powers": null,
+        "reporting": {"value": "inform Secretary-General of UN of name and address of authority"},
+        "accountability": null
+      },
+      "cross_references": ["5"]
+    },
+
+    {
+      "id": "UNCAC/ART_7",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "7",
+      "paragraph": null,
+      "title": "Public sector",
+      "full_text": "1. Each State Party shall, where appropriate and in accordance with the fundamental principles of its legal system, endeavour to adopt, maintain and strengthen systems for the recruitment, hiring, retention, promotion and retirement of civil servants and, where appropriate, other non-elected public officials: (a) That are based on principles of efficiency, transparency and objective criteria such as merit, equity and aptitude; (b) That include adequate procedures for the selection and training of individuals for public positions considered especially vulnerable to corruption and the rotation, where appropriate, of such individuals to other positions; (c) That promote adequate remuneration and equitable pay scales, taking into account the level of economic development of the State Party; (d) That promote education and training programmes to enable them to meet the requirements for the correct, honourable and proper performance of public functions and that provide them with specialized and appropriate training to enhance their awareness of the risks of corruption inherent in the performance of their functions. 2. Each State Party shall also consider adopting appropriate legislative and administrative measures, consistent with the objectives of this Convention and in accordance with the fundamental principles of its domestic law, to prescribe criteria concerning candidature for and election to public office. 3. Each State Party shall also consider taking appropriate legislative and administrative measures, consistent with the objectives of this Convention and in accordance with the fundamental principles of its domestic law, to enhance transparency in the funding of candidatures for elected public office and, where applicable, the funding of political parties. 4. Each State Party shall, in accordance with the fundamental principles of its domestic law, endeavour to adopt, maintain and strengthen systems that promote transparency and prevent conflicts of interest.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": ["civil service systems", "systems for non-elected public officials"]},
+        "mandate": {"value": ["recruitment, hiring, retention, promotion and retirement based on merit", "selection and training for corruption-vulnerable positions", "rotation of officials in vulnerable positions", "criteria for candidature and election to public office", "transparency in funding of candidatures and political parties", "prevent conflicts of interest"]},
+        "independence": null,
+        "resources": {"value": "adequate remuneration and equitable pay scales"},
+        "powers": null,
+        "reporting": null,
+        "accountability": {"value": ["efficiency", "transparency", "objective criteria", "merit", "equity", "aptitude"]}
+      },
+      "cross_references": [],
+      "notes": "Para 1 is 'shall endeavour', paras 2-3 are 'shall consider' (weaker). Para 4 is 'shall endeavour'."
+    },
+
+    {
+      "id": "UNCAC/ART_8",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "8",
+      "paragraph": null,
+      "title": "Codes of conduct for public officials",
+      "full_text": "1. In order to fight corruption, each State Party shall promote, inter alia, integrity, honesty and responsibility among its public officials, in accordance with the fundamental principles of its legal system. 2. In particular, each State Party shall endeavour to apply, within its own institutional and legal systems, codes or standards of conduct for the correct, honourable and proper performance of public functions. 4. Each State Party shall also consider, in accordance with the fundamental principles of its domestic law, establishing measures and systems to facilitate the reporting by public officials of acts of corruption to appropriate authorities, when such acts come to their notice in the performance of their functions. 5. Each State Party shall endeavour, where appropriate and in accordance with the fundamental principles of its domestic law, to establish measures and systems requiring public officials to make declarations to appropriate authorities regarding, inter alia, their outside activities, employment, investments, assets and substantial gifts or benefits from which a conflict of interest may result with respect to their functions as public officials. 6. Each State Party shall consider taking, in accordance with the fundamental principles of its domestic law, disciplinary or other measures against public officials who violate the codes or standards established in accordance with this article.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": "public officials"},
+        "mandate": {"value": ["codes or standards of conduct", "integrity, honesty and responsibility", "reporting of corruption by public officials", "asset declarations", "disclosure of outside activities, employment, investments, gifts"]},
+        "independence": null,
+        "resources": null,
+        "powers": {"value": "disciplinary or other measures against violators", "conditions": ["'shall consider' — not mandatory"]},
+        "reporting": {"value": "measures to facilitate reporting of corruption by public officials"},
+        "accountability": {"value": ["asset declarations", "disclosure of outside activities and investments", "conflict of interest prevention"]}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_9",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "9",
+      "paragraph": null,
+      "title": "Public procurement and management of public finances",
+      "full_text": "1. Each State Party shall, in accordance with the fundamental principles of its legal system, take the necessary steps to establish appropriate systems of procurement, based on transparency, competition and objective criteria in decision-making, that are effective, inter alia, in preventing corruption. Such systems, which may take into account appropriate threshold values in their application, shall address, inter alia: (a) The public distribution of information relating to procurement procedures and contracts; (b) The establishment, in advance, of conditions for participation, including selection and award criteria and tendering rules, and their publication; (c) The use of objective and predetermined criteria for public procurement decisions; (d) An effective system of domestic review, including an effective system of appeal; (e) Where appropriate, measures to regulate matters regarding personnel responsible for procurement. 2. Each State Party shall, in accordance with the fundamental principles of its legal system, take appropriate measures to promote transparency and accountability in the management of public finances. Such measures shall encompass, inter alia: (a) Procedures for the adoption of the national budget; (b) Timely reporting on revenue and expenditure; (c) A system of accounting and auditing standards and related oversight; (d) Effective and efficient systems of risk management and internal control; (e) Where appropriate, corrective action in the case of failure to comply. 3. Each State Party shall take such civil and administrative measures as may be necessary to preserve the integrity of accounting books, records, financial statements or other documents related to public expenditure and revenue and to prevent the falsification of such documents.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": ["public procurement system", "public finance management system"]},
+        "mandate": {"value": ["transparent procurement based on competition and objective criteria", "public distribution of procurement information", "advance publication of participation conditions", "objective and predetermined award criteria", "effective domestic review and appeal system", "transparency and accountability in public finances", "national budget adoption procedures", "accounting and auditing standards", "risk management and internal control", "preserve integrity of accounting books and records"]},
+        "independence": null,
+        "resources": null,
+        "powers": null,
+        "reporting": {"value": ["timely reporting on revenue and expenditure", "accounting and auditing oversight"]},
+        "accountability": {"value": ["transparency", "competition", "objective criteria", "risk management", "internal control", "corrective action for non-compliance"]}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_10",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "10",
+      "paragraph": null,
+      "title": "Public reporting",
+      "full_text": "Taking into account the need to combat corruption, each State Party shall, in accordance with the fundamental principles of its domestic law, take such measures as may be necessary to enhance transparency in its public administration, including with regard to its organization, functioning and decision-making processes, where appropriate. Such measures may include, inter alia: (a) Adopting procedures or regulations allowing members of the general public to obtain, where appropriate, information on the organization, functioning and decision-making processes of its public administration and, with due regard for the protection of privacy and personal data, on decisions and legal acts that concern members of the public; (b) Simplifying administrative procedures, where appropriate, in order to facilitate public access to the competent decision-making authorities; and (c) Publishing information, which may include periodic reports on the risks of corruption in its public administration.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": "public administration"},
+        "mandate": {"value": "enhance transparency in organization, functioning and decision-making"},
+        "independence": null,
+        "resources": null,
+        "powers": null,
+        "reporting": {"value": ["public access to information on organization and decision-making", "simplified administrative procedures for public access", "periodic reports on corruption risks"]},
+        "accountability": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_11",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "11",
+      "paragraph": null,
+      "title": "Measures relating to the judiciary and prosecution services",
+      "full_text": "1. Bearing in mind the independence of the judiciary and its crucial role in combating corruption, each State Party shall, in accordance with the fundamental principles of its legal system and without prejudice to judicial independence, take measures to strengthen integrity and to prevent opportunities for corruption among members of the judiciary. Such measures may include rules with respect to the conduct of members of the judiciary. 2. Measures to the same effect as those taken pursuant to paragraph 1 of this article may be introduced and applied within the prosecution service in those States Parties where it does not form part of the judiciary but enjoys independence similar to that of the judicial service.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": ["judiciary", "prosecution service"]},
+        "mandate": {"value": "strengthen integrity and prevent opportunities for corruption"},
+        "independence": {"value": "without prejudice to judicial independence", "original_text": "without prejudice to judicial independence"},
+        "resources": null,
+        "powers": null,
+        "reporting": null,
+        "accountability": {"value": "rules with respect to conduct of members"}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_12",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "12",
+      "paragraph": null,
+      "title": "Private sector",
+      "full_text": "1. Each State Party shall take measures, in accordance with the fundamental principles of its domestic law, to prevent corruption involving the private sector, enhance accounting and auditing standards in the private sector and, where appropriate, provide effective, proportionate and dissuasive civil, administrative or criminal penalties for failure to comply with such measures. 2. Measures to achieve these ends may include, inter alia: (a) Promoting cooperation between law enforcement agencies and relevant private entities; (b) Promoting the development of standards and procedures designed to safeguard the integrity of relevant private entities, including codes of conduct; (c) Promoting transparency among private entities; (d) Preventing the misuse of procedures regulating private entities; (e) Preventing conflicts of interest by imposing restrictions on the professional activities of former public officials; (f) Ensuring that private enterprises have sufficient internal auditing controls. 3. In order to prevent corruption, each State Party shall take such measures as may be necessary to prohibit the following acts carried out for the purpose of committing any of the offences established in accordance with this Convention: (a) The establishment of off-the-books accounts; (b) The making of off-the-books or inadequately identified transactions; (c) The recording of non-existent expenditure; (d) The entry of liabilities with incorrect identification of their objects; (e) The use of false documents; and (f) The intentional destruction of bookkeeping documents earlier than foreseen by the law. 4. Each State Party shall disallow the tax deductibility of expenses that constitute bribes.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": "private sector entities"},
+        "mandate": {"value": ["prevent corruption involving the private sector", "enhance accounting and auditing standards", "codes of conduct for business", "transparency among private entities", "prevent misuse of regulatory procedures", "prevent conflicts of interest (restrictions on former public officials)", "sufficient internal auditing controls", "prohibit off-the-books accounts and transactions", "prohibit recording of non-existent expenditure", "prohibit false documents and premature destruction of bookkeeping", "disallow tax deductibility of bribes"]},
+        "independence": null,
+        "resources": null,
+        "powers": null,
+        "reporting": null,
+        "accountability": {"value": ["effective, proportionate and dissuasive penalties for non-compliance", "cooperation between law enforcement and private entities"]}
+      },
+      "cross_references": ["15", "16"]
+    },
+
+    {
+      "id": "UNCAC/ART_13",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "13",
+      "paragraph": null,
+      "title": "Participation of society",
+      "full_text": "1. Each State Party shall take appropriate measures, within its means and in accordance with fundamental principles of its domestic law, to promote the active participation of individuals and groups outside the public sector, such as civil society, non-governmental organizations and community-based organizations, in the prevention of and the fight against corruption and to raise public awareness regarding the existence, causes and gravity of and the threat posed by corruption. This participation should be strengthened by such measures as: (a) Enhancing the transparency of and promoting the contribution of the public to decision-making processes; (b) Ensuring that the public has effective access to information; (c) Undertaking public information activities that contribute to non-tolerance of corruption, as well as public education programmes, including school and university curricula; (d) Respecting, promoting and protecting the freedom to seek, receive, publish and disseminate information concerning corruption. 2. Each State Party shall take appropriate measures to ensure that the relevant anti-corruption bodies referred to in this Convention are known to the public and shall provide access to such bodies, where appropriate, for the reporting, including anonymously, of any incidents that may be considered to constitute an offence established in accordance with this Convention.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": ["civil society", "NGOs", "community-based organizations", "the public"]},
+        "mandate": {"value": ["active participation in prevention and fight against corruption", "raise public awareness", "public education programmes including school and university curricula", "freedom to seek, receive, publish and disseminate information on corruption", "anonymous reporting to anti-corruption bodies"]},
+        "independence": null,
+        "resources": null,
+        "powers": null,
+        "reporting": {"value": ["effective public access to information", "access to anti-corruption bodies for reporting", "anonymous reporting of offences"]},
+        "accountability": {"value": ["transparency in decision-making", "public information activities promoting non-tolerance of corruption"]}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_14",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "14",
+      "paragraph": null,
+      "title": "Measures to prevent money-laundering",
+      "full_text": "1. Each State Party shall: (a) Institute a comprehensive domestic regulatory and supervisory regime for banks and non-bank financial institutions, including natural or legal persons that provide formal or informal services for the transmission of money or value and, where appropriate, other bodies particularly susceptible to money-laundering, within its competence, in order to deter and detect all forms of money-laundering, which regime shall emphasize requirements for customer and, where appropriate, beneficial owner identification, record-keeping and the reporting of suspicious transactions; (b) Without prejudice to article 46 of this Convention, ensure that administrative, regulatory, law enforcement and other authorities dedicated to combating money-laundering (including, where appropriate under domestic law, judicial authorities) have the ability to cooperate and exchange information at the national and international levels within the conditions prescribed by its domestic law and, to that end, shall consider the establishment of a financial intelligence unit to serve as a national centre for the collection, analysis and dissemination of information regarding potential money-laundering. 2. States Parties shall consider implementing feasible measures to detect and monitor the movement of cash and appropriate negotiable instruments across their borders. 3. States Parties shall consider implementing appropriate and feasible measures to require financial institutions, including money remitters: (a) To include on forms for the electronic transfer of funds and related messages accurate and meaningful information on the originator; (b) To maintain such information throughout the payment chain; and (c) To apply enhanced scrutiny to transfers of funds that do not contain complete information on the originator. 5. States Parties shall endeavour to develop and promote global, regional, subregional and bilateral cooperation among judicial, law enforcement and financial regulatory authorities in order to combat money-laundering.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": ["regulatory and supervisory regime for financial institutions", "financial intelligence unit"]},
+        "mandate": {"value": ["deter and detect all forms of money-laundering", "customer identification", "beneficial owner identification", "record-keeping", "reporting of suspicious transactions", "detect and monitor cross-border cash movement", "originator information on electronic fund transfers", "cooperation among judicial, law enforcement and financial regulatory authorities"]},
+        "independence": null,
+        "resources": null,
+        "powers": {"value": ["cooperate and exchange information nationally and internationally"]},
+        "reporting": null,
+        "accountability": null
+      },
+      "cross_references": ["46"],
+      "notes": "FIU establishment is 'shall consider' (para 1(b)). Cross-border cash monitoring is 'shall consider' (para 2). Originator info requirements are 'shall consider' (para 3)."
+    },
+
+    {
+      "id": "UNCAC/ART_15_A",
+      "parent_id": "UNCAC/ART_15",
+      "document": "UNCAC",
+      "number": "15",
+      "paragraph": "a",
+      "title": "Bribery of national public officials — active",
+      "full_text": "Each State Party shall adopt such legislative and other measures as may be necessary to establish as criminal offences, when committed intentionally: (a) The promise, offering or giving, to a public official, directly or indirectly, of an undue advantage, for the official himself or herself or another person or entity, in order that the official act or refrain from acting in the exercise of his or her official duties",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person", "original_text": "[implicit — not restricted]"},
+        "conduct": {"value": ["promise", "offering", "giving"], "original_text": "The promise, offering or giving"},
+        "recipient": {"value": "national public official", "original_text": "to a public official"},
+        "advantage": {"value": "undue advantage", "original_text": "of an undue advantage"},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": {"value": ["directly", "indirectly"], "original_text": "directly or indirectly"},
+        "purpose": {"value": "act or refrain from acting in exercise of official duties", "original_text": "in order that the official act or refrain from acting in the exercise of his or her official duties"},
+        "beneficiary": {"value": ["the official", "another person or entity"], "original_text": "for the official himself or herself or another person or entity"}
+      },
+      "cross_references": ["2"]
+    },
+
+    {
+      "id": "UNCAC/ART_15_B",
+      "parent_id": "UNCAC/ART_15",
+      "document": "UNCAC",
+      "number": "15",
+      "paragraph": "b",
+      "title": "Bribery of national public officials — passive",
+      "full_text": "Each State Party shall adopt such legislative and other measures as may be necessary to establish as criminal offences, when committed intentionally: (b) The solicitation or acceptance by a public official, directly or indirectly, of an undue advantage, for the official himself or herself or another person or entity, in order that the official act or refrain from acting in the exercise of his or her official duties.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "national public official", "original_text": "by a public official"},
+        "conduct": {"value": ["solicitation", "acceptance"], "original_text": "The solicitation or acceptance"},
+        "recipient": null,
+        "advantage": {"value": "undue advantage", "original_text": "of an undue advantage"},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": {"value": ["directly", "indirectly"], "original_text": "directly or indirectly"},
+        "purpose": {"value": "act or refrain from acting in exercise of official duties", "original_text": "in order that the official act or refrain from acting in the exercise of his or her official duties"},
+        "beneficiary": {"value": ["the official", "another person or entity"], "original_text": "for the official himself or herself or another person or entity"}
+      },
+      "cross_references": ["2"]
+    },
+
+    {
+      "id": "UNCAC/ART_16_1",
+      "parent_id": "UNCAC/ART_16",
+      "document": "UNCAC",
+      "number": "16",
+      "paragraph": "1",
+      "title": "Bribery of foreign public officials and officials of public international organizations — active",
+      "full_text": "1. Each State Party shall adopt such legislative and other measures as may be necessary to establish as a criminal offence, when committed intentionally, the promise, offering or giving to a foreign public official or an official of a public international organization, directly or indirectly, of an undue advantage, for the official himself or herself or another person or entity, in order that the official act or refrain from acting in the exercise of his or her official duties, in order to obtain or retain business or other undue advantage in relation to the conduct of international business.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person", "original_text": "[implicit — not restricted]"},
+        "conduct": {"value": ["promise", "offering", "giving"], "original_text": "the promise, offering or giving"},
+        "recipient": {"value": ["foreign public official", "official of a public international organization"], "original_text": "to a foreign public official or an official of a public international organization"},
+        "advantage": {"value": "undue advantage", "original_text": "of an undue advantage"},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": {"value": ["directly", "indirectly"], "original_text": "directly or indirectly"},
+        "purpose": {"value": ["act or refrain from acting in exercise of official duties", "obtain or retain business or other undue advantage in relation to conduct of international business"], "original_text": "in order that the official act or refrain from acting in the exercise of his or her official duties, in order to obtain or retain business or other undue advantage in relation to the conduct of international business"},
+        "beneficiary": {"value": ["the official", "another person or entity"], "original_text": "for the official himself or herself or another person or entity"}
+      },
+      "cross_references": ["2"]
+    },
+
+    {
+      "id": "UNCAC/ART_16_2",
+      "parent_id": "UNCAC/ART_16",
+      "document": "UNCAC",
+      "number": "16",
+      "paragraph": "2",
+      "title": "Bribery of foreign public officials and officials of public international organizations — passive",
+      "full_text": "2. Each State Party shall consider adopting such legislative and other measures as may be necessary to establish as a criminal offence, when committed intentionally, the solicitation or acceptance by a foreign public official or an official of a public international organization, directly or indirectly, of an undue advantage, for the official himself or herself or another person or entity, in order that the official act or refrain from acting in the exercise of his or her official duties.",
+      "deontic_strength": "recommended",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": ["foreign public official", "official of a public international organization"], "original_text": "by a foreign public official or an official of a public international organization"},
+        "conduct": {"value": ["solicitation", "acceptance"], "original_text": "the solicitation or acceptance"},
+        "recipient": null,
+        "advantage": {"value": "undue advantage", "original_text": "of an undue advantage"},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": {"value": ["directly", "indirectly"], "original_text": "directly or indirectly"},
+        "purpose": {"value": "act or refrain from acting in exercise of official duties", "original_text": "in order that the official act or refrain from acting in the exercise of his or her official duties"},
+        "beneficiary": {"value": ["the official", "another person or entity"], "original_text": "for the official himself or herself or another person or entity"}
+      },
+      "cross_references": ["2"]
+    },
+
+    {
+      "id": "UNCAC/ART_17",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "17",
+      "paragraph": null,
+      "title": "Embezzlement, misappropriation or other diversion of property by a public official",
+      "full_text": "Each State Party shall adopt such legislative and other measures as may be necessary to establish as criminal offences, when committed intentionally, the embezzlement, misappropriation or other diversion by a public official for his or her benefit or for the benefit of another person or entity, of any property, public or private funds or securities or any other thing of value entrusted to the public official by virtue of his or her position.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "public official", "original_text": "by a public official"},
+        "conduct": {"value": ["embezzlement", "misappropriation", "other diversion"], "original_text": "the embezzlement, misappropriation or other diversion"},
+        "recipient": null,
+        "advantage": {"value": ["any property", "public or private funds", "securities", "any other thing of value"], "original_text": "of any property, public or private funds or securities or any other thing of value", "conditions": ["entrusted to the public official by virtue of his or her position"]},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": null,
+        "purpose": null,
+        "beneficiary": {"value": ["the official", "another person or entity"], "original_text": "for his or her benefit or for the benefit of another person or entity"}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_18_A",
+      "parent_id": "UNCAC/ART_18",
+      "document": "UNCAC",
+      "number": "18",
+      "paragraph": "a",
+      "title": "Trading in influence — active",
+      "full_text": "Each State Party shall consider adopting such legislative and other measures as may be necessary to establish as criminal offences, when committed intentionally: (a) The promise, offering or giving to a public official or any other person, directly or indirectly, of an undue advantage in order that the public official or the person abuse his or her real or supposed influence with a view to obtaining from an administration or public authority of the State Party an undue advantage for the original instigator of the act or for any other person",
+      "deontic_strength": "recommended",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person", "original_text": "[implicit — not restricted]"},
+        "conduct": {"value": ["promise", "offering", "giving"], "original_text": "The promise, offering or giving"},
+        "recipient": {"value": ["public official", "any other person"], "original_text": "to a public official or any other person"},
+        "advantage": {"value": "undue advantage", "original_text": "of an undue advantage"},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": {"value": ["directly", "indirectly"], "original_text": "directly or indirectly"},
+        "purpose": {"value": "abuse real or supposed influence to obtain undue advantage from administration or public authority", "original_text": "in order that the public official or the person abuse his or her real or supposed influence with a view to obtaining from an administration or public authority of the State Party an undue advantage"},
+        "beneficiary": {"value": ["original instigator", "any other person"], "original_text": "for the original instigator of the act or for any other person"}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_18_B",
+      "parent_id": "UNCAC/ART_18",
+      "document": "UNCAC",
+      "number": "18",
+      "paragraph": "b",
+      "title": "Trading in influence — passive",
+      "full_text": "Each State Party shall consider adopting such legislative and other measures as may be necessary to establish as criminal offences, when committed intentionally: (b) The solicitation or acceptance by a public official or any other person, directly or indirectly, of an undue advantage for himself or herself or for another person in order that the public official or the person abuse his or her real or supposed influence with a view to obtaining from an administration or public authority of the State Party an undue advantage.",
+      "deontic_strength": "recommended",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": ["public official", "any other person"], "original_text": "by a public official or any other person"},
+        "conduct": {"value": ["solicitation", "acceptance"], "original_text": "The solicitation or acceptance"},
+        "recipient": null,
+        "advantage": {"value": "undue advantage", "original_text": "of an undue advantage"},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": {"value": ["directly", "indirectly"], "original_text": "directly or indirectly"},
+        "purpose": {"value": "abuse real or supposed influence to obtain undue advantage from administration or public authority", "original_text": "in order that the public official or the person abuse his or her real or supposed influence with a view to obtaining from an administration or public authority of the State Party an undue advantage"},
+        "beneficiary": {"value": ["the person", "another person"], "original_text": "for himself or herself or for another person"}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_19",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "19",
+      "paragraph": null,
+      "title": "Abuse of functions",
+      "full_text": "Each State Party shall consider adopting such legislative and other measures as may be necessary to establish as a criminal offence, when committed intentionally, the abuse of functions or position, that is, the performance of or failure to perform an act, in violation of laws, by a public official in the discharge of his or her functions, for the purpose of obtaining an undue advantage for himself or herself or for another person or entity.",
+      "deontic_strength": "recommended",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "public official", "original_text": "by a public official in the discharge of his or her functions"},
+        "conduct": {"value": ["performance of an act in violation of laws", "failure to perform an act in violation of laws"], "original_text": "the performance of or failure to perform an act, in violation of laws"},
+        "recipient": null,
+        "advantage": {"value": "undue advantage", "original_text": "an undue advantage"},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": null,
+        "purpose": {"value": "obtaining undue advantage", "original_text": "for the purpose of obtaining an undue advantage"},
+        "beneficiary": {"value": ["the official", "another person or entity"], "original_text": "for himself or herself or for another person or entity"}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_20",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "20",
+      "paragraph": null,
+      "title": "Illicit enrichment",
+      "full_text": "Subject to its constitution and the fundamental principles of its legal system, each State Party shall consider adopting such legislative and other measures as may be necessary to establish as a criminal offence, when committed intentionally, illicit enrichment, that is, a significant increase in the assets of a public official that he or she cannot reasonably explain in relation to his or her lawful income.",
+      "deontic_strength": "recommended",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "public official", "original_text": "a public official"},
+        "conduct": {"value": "significant increase in assets that cannot be reasonably explained in relation to lawful income", "original_text": "a significant increase in the assets of a public official that he or she cannot reasonably explain in relation to his or her lawful income"},
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": [],
+      "notes": "Subject to constitution and fundamental principles of legal system — strongest qualifier in UNCAC"
+    },
+
+    {
+      "id": "UNCAC/ART_21_A",
+      "parent_id": "UNCAC/ART_21",
+      "document": "UNCAC",
+      "number": "21",
+      "paragraph": "a",
+      "title": "Bribery in the private sector — active",
+      "full_text": "Each State Party shall consider adopting such legislative and other measures as may be necessary to establish as criminal offences, when committed intentionally in the course of economic, financial or commercial activities: (a) The promise, offering or giving, directly or indirectly, of an undue advantage to any person who directs or works, in any capacity, for a private sector entity, for the person himself or herself or for another person, in order that he or she, in breach of his or her duties, act or refrain from acting",
+      "deontic_strength": "recommended",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person", "original_text": "[implicit — not restricted]"},
+        "conduct": {"value": ["promise", "offering", "giving"], "original_text": "The promise, offering or giving"},
+        "recipient": {"value": "any person who directs or works, in any capacity, for a private sector entity", "original_text": "to any person who directs or works, in any capacity, for a private sector entity"},
+        "advantage": {"value": "undue advantage", "original_text": "of an undue advantage"},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": {"value": ["directly", "indirectly"], "original_text": "directly or indirectly"},
+        "purpose": {"value": "act or refrain from acting in breach of duties", "original_text": "in order that he or she, in breach of his or her duties, act or refrain from acting"},
+        "beneficiary": {"value": ["the person", "another person"], "original_text": "for the person himself or herself or for another person"}
+      },
+      "cross_references": [],
+      "notes": "Applies only in the course of economic, financial or commercial activities"
+    },
+
+    {
+      "id": "UNCAC/ART_21_B",
+      "parent_id": "UNCAC/ART_21",
+      "document": "UNCAC",
+      "number": "21",
+      "paragraph": "b",
+      "title": "Bribery in the private sector — passive",
+      "full_text": "Each State Party shall consider adopting such legislative and other measures as may be necessary to establish as criminal offences, when committed intentionally in the course of economic, financial or commercial activities: (b) The solicitation or acceptance, directly or indirectly, of an undue advantage by any person who directs or works, in any capacity, for a private sector entity, for the person himself or herself or for another person, in order that he or she, in breach of his or her duties, act or refrain from acting",
+      "deontic_strength": "recommended",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person who directs or works, in any capacity, for a private sector entity", "original_text": "by any person who directs or works, in any capacity, for a private sector entity"},
+        "conduct": {"value": ["solicitation", "acceptance"], "original_text": "The solicitation or acceptance"},
+        "recipient": null,
+        "advantage": {"value": "undue advantage", "original_text": "of an undue advantage"},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": {"value": ["directly", "indirectly"], "original_text": "directly or indirectly"},
+        "purpose": {"value": "act or refrain from acting in breach of duties", "original_text": "in order that he or she, in breach of his or her duties, act or refrain from acting"},
+        "beneficiary": {"value": ["the person", "another person"], "original_text": "for the person himself or herself or for another person"}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_22",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "22",
+      "paragraph": null,
+      "title": "Embezzlement of property in the private sector",
+      "full_text": "Each State Party shall consider adopting such legislative and other measures as may be necessary to establish as a criminal offence, when committed intentionally in the course of economic, financial or commercial activities, embezzlement by a person who directs or works, in any capacity, in a private sector entity of any property, private funds or securities or any other thing of value entrusted to him or her by virtue of his or her position.",
+      "deontic_strength": "recommended",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "person who directs or works, in any capacity, in a private sector entity", "original_text": "a person who directs or works, in any capacity, in a private sector entity"},
+        "conduct": {"value": "embezzlement", "original_text": "embezzlement"},
+        "recipient": null,
+        "advantage": {"value": ["any property", "private funds", "securities", "any other thing of value"], "original_text": "of any property, private funds or securities or any other thing of value", "conditions": ["entrusted by virtue of position"]},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": [],
+      "notes": "In the course of economic, financial or commercial activities"
+    },
+
+    {
+      "id": "UNCAC/ART_23_1A1",
+      "parent_id": "UNCAC/ART_23",
+      "document": "UNCAC",
+      "number": "23",
+      "paragraph": "1(a)(i)",
+      "title": "Laundering of proceeds of crime — conversion/transfer",
+      "full_text": "1. Each State Party shall adopt, in accordance with fundamental principles of its domestic law, such legislative and other measures as may be necessary to establish as criminal offences, when committed intentionally: (a)(i) The conversion or transfer of property, knowing that such property is the proceeds of crime, for the purpose of concealing or disguising the illicit origin of the property or of helping any person who is involved in the commission of the predicate offence to evade the legal consequences of his or her action",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person"},
+        "conduct": {"value": ["conversion", "transfer"], "original_text": "The conversion or transfer of property"},
+        "recipient": null,
+        "advantage": {"value": "proceeds of crime", "original_text": "property [that] is the proceeds of crime"},
+        "mens_rea": {"value": "knowing that property is proceeds of crime", "original_text": "knowing that such property is the proceeds of crime"},
+        "mode": null,
+        "purpose": {"value": ["concealing or disguising illicit origin", "helping predicate offender evade legal consequences"], "original_text": "for the purpose of concealing or disguising the illicit origin of the property or of helping any person who is involved in the commission of the predicate offence to evade the legal consequences of his or her action"},
+        "beneficiary": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_23_1A2",
+      "parent_id": "UNCAC/ART_23",
+      "document": "UNCAC",
+      "number": "23",
+      "paragraph": "1(a)(ii)",
+      "title": "Laundering of proceeds of crime — concealment/disguise",
+      "full_text": "(a)(ii) The concealment or disguise of the true nature, source, location, disposition, movement or ownership of or rights with respect to property, knowing that such property is the proceeds of crime",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person"},
+        "conduct": {"value": ["concealment", "disguise"], "original_text": "The concealment or disguise of the true nature, source, location, disposition, movement or ownership of or rights with respect to property"},
+        "recipient": null,
+        "advantage": {"value": "proceeds of crime"},
+        "mens_rea": {"value": "knowing that property is proceeds of crime", "original_text": "knowing that such property is the proceeds of crime"},
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_23_1B1",
+      "parent_id": "UNCAC/ART_23",
+      "document": "UNCAC",
+      "number": "23",
+      "paragraph": "1(b)(i)",
+      "title": "Laundering of proceeds of crime — acquisition/possession/use",
+      "full_text": "(b) Subject to the basic concepts of its legal system: (i) The acquisition, possession or use of property, knowing, at the time of receipt, that such property is the proceeds of crime",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person"},
+        "conduct": {"value": ["acquisition", "possession", "use"], "original_text": "The acquisition, possession or use of property"},
+        "recipient": null,
+        "advantage": {"value": "proceeds of crime"},
+        "mens_rea": {"value": "knowing, at the time of receipt, that property is proceeds of crime", "original_text": "knowing, at the time of receipt, that such property is the proceeds of crime"},
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": [],
+      "notes": "Subject to basic concepts of legal system"
+    },
+
+    {
+      "id": "UNCAC/ART_23_1B2",
+      "parent_id": "UNCAC/ART_23",
+      "document": "UNCAC",
+      "number": "23",
+      "paragraph": "1(b)(ii)",
+      "title": "Laundering of proceeds of crime — participation/conspiracy",
+      "full_text": "(b)(ii) Participation in, association with or conspiracy to commit, attempts to commit and aiding, abetting, facilitating and counselling the commission of any of the offences established in accordance with this article",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person"},
+        "conduct": {"value": ["participation", "association", "conspiracy", "attempt", "aiding", "abetting", "facilitating", "counselling"], "original_text": "Participation in, association with or conspiracy to commit, attempts to commit and aiding, abetting, facilitating and counselling the commission"},
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": [],
+      "notes": "Subject to basic concepts of legal system. Predicate offences shall include widest range; offences committed within and outside jurisdiction."
+    },
+
+    {
+      "id": "UNCAC/ART_24",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "24",
+      "paragraph": null,
+      "title": "Concealment",
+      "full_text": "Without prejudice to the provisions of article 23 of this Convention, each State Party shall consider adopting such legislative and other measures as may be necessary to establish as a criminal offence, when committed intentionally after the commission of any of the offences established in accordance with this Convention without having participated in such offences, the concealment or continued retention of property when the person involved knows that such property is the result of any of the offences established in accordance with this Convention.",
+      "deontic_strength": "recommended",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person", "conditions": ["without having participated in the predicate offence"], "original_text": "without having participated in such offences"},
+        "conduct": {"value": ["concealment", "continued retention"], "original_text": "the concealment or continued retention of property"},
+        "recipient": null,
+        "advantage": {"value": "property resulting from Convention offences", "original_text": "property [that] is the result of any of the offences established in accordance with this Convention"},
+        "mens_rea": {"value": "knows that property is result of Convention offences", "original_text": "when the person involved knows that such property is the result of any of the offences"},
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": ["23"]
+    },
+
+    {
+      "id": "UNCAC/ART_25_A",
+      "parent_id": "UNCAC/ART_25",
+      "document": "UNCAC",
+      "number": "25",
+      "paragraph": "a",
+      "title": "Obstruction of justice — witness tampering",
+      "full_text": "Each State Party shall adopt such legislative and other measures as may be necessary to establish as criminal offences, when committed intentionally: (a) The use of physical force, threats or intimidation or the promise, offering or giving of an undue advantage to induce false testimony or to interfere in the giving of testimony or the production of evidence in a proceeding in relation to the commission of offences established in accordance with this Convention",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person"},
+        "conduct": {"value": ["use of physical force", "threats", "intimidation", "promise, offering or giving of undue advantage"], "original_text": "The use of physical force, threats or intimidation or the promise, offering or giving of an undue advantage"},
+        "recipient": {"value": "witnesses or persons producing evidence"},
+        "advantage": {"value": "undue advantage"},
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": null,
+        "purpose": {"value": ["induce false testimony", "interfere in giving of testimony", "interfere in production of evidence"], "original_text": "to induce false testimony or to interfere in the giving of testimony or the production of evidence in a proceeding"},
+        "beneficiary": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_25_B",
+      "parent_id": "UNCAC/ART_25",
+      "document": "UNCAC",
+      "number": "25",
+      "paragraph": "b",
+      "title": "Obstruction of justice — interference with officials",
+      "full_text": "Each State Party shall adopt such legislative and other measures as may be necessary to establish as criminal offences, when committed intentionally: (b) The use of physical force, threats or intimidation to interfere with the exercise of official duties by a justice or law enforcement official in relation to the commission of offences established in accordance with this Convention. Nothing in this subparagraph shall prejudice the right of States Parties to have legislation that protects other categories of public official.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person"},
+        "conduct": {"value": ["use of physical force", "threats", "intimidation"], "original_text": "The use of physical force, threats or intimidation"},
+        "recipient": {"value": ["justice official", "law enforcement official"], "original_text": "a justice or law enforcement official"},
+        "advantage": null,
+        "mens_rea": {"value": "intentionally", "original_text": "when committed intentionally"},
+        "mode": null,
+        "purpose": {"value": "interfere with exercise of official duties", "original_text": "to interfere with the exercise of official duties"},
+        "beneficiary": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_26",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "26",
+      "paragraph": null,
+      "title": "Liability of legal persons",
+      "full_text": "1. Each State Party shall adopt such measures as may be necessary, consistent with its legal principles, to establish the liability of legal persons for participation in the offences established in accordance with this Convention. 2. Subject to the legal principles of the State Party, the liability of legal persons may be criminal, civil or administrative. 3. Such liability shall be without prejudice to the criminal liability of the natural persons who have committed the offences. 4. Each State Party shall, in particular, ensure that legal persons held liable in accordance with this article are subject to effective, proportionate and dissuasive criminal or non-criminal sanctions, including monetary sanctions.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "legal persons", "original_text": "the liability of legal persons"},
+        "conduct": {"value": "participation in Convention offences", "original_text": "for participation in the offences established in accordance with this Convention"},
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "sanctions": {
+        "criminal": true,
+        "civil": true,
+        "administrative": true,
+        "details": "effective, proportionate and dissuasive criminal or non-criminal sanctions, including monetary sanctions. Liability type (criminal/civil/admin) left to State Party."
+      },
+      "cross_references": [],
+      "notes": "Without prejudice to criminal liability of natural persons who committed the offences."
+    },
+
+    {
+      "id": "UNCAC/ART_27_1",
+      "parent_id": "UNCAC/ART_27",
+      "document": "UNCAC",
+      "number": "27",
+      "paragraph": "1",
+      "title": "Participation and attempt — participation (mandatory)",
+      "full_text": "1. Each State Party shall adopt such legislative and other measures as may be necessary to establish as a criminal offence, in accordance with its domestic law, participation in any capacity such as an accomplice, assistant or instigator in an offence established in accordance with this Convention.",
+      "deontic_strength": "mandatory",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": ["accomplice", "assistant", "instigator"], "original_text": "participation in any capacity such as an accomplice, assistant or instigator"},
+        "conduct": {"value": "participation in Convention offences"},
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_27_2",
+      "parent_id": "UNCAC/ART_27",
+      "document": "UNCAC",
+      "number": "27",
+      "paragraph": "2",
+      "title": "Participation and attempt — attempt (optional)",
+      "full_text": "2. Each State Party may adopt such legislative and other measures as may be necessary to establish as a criminal offence, in accordance with its domestic law, any attempt to commit an offence established in accordance with this Convention.",
+      "deontic_strength": "optional",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person"},
+        "conduct": {"value": "attempt to commit Convention offences"},
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_27_3",
+      "parent_id": "UNCAC/ART_27",
+      "document": "UNCAC",
+      "number": "27",
+      "paragraph": "3",
+      "title": "Participation and attempt — preparation (optional)",
+      "full_text": "3. Each State Party may adopt such legislative and other measures as may be necessary to establish as a criminal offence, in accordance with its domestic law, the preparation for an offence established in accordance with this Convention.",
+      "deontic_strength": "optional",
+      "normative_force": "prohibition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": {"value": "any person"},
+        "conduct": {"value": "preparation for Convention offences"},
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_28",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "28",
+      "paragraph": null,
+      "title": "Knowledge, intent and purpose as elements of an offence",
+      "full_text": "Knowledge, intent or purpose required as an element of an offence established in accordance with this Convention may be inferred from objective factual circumstances.",
+      "deontic_strength": "mandatory",
+      "normative_force": "definition",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": null,
+        "conduct": null,
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": {"value": "may be inferred from objective factual circumstances", "original_text": "Knowledge, intent or purpose required as an element of an offence established in accordance with this Convention may be inferred from objective factual circumstances."},
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": [],
+      "notes": "Interpretive provision applicable to all criminalization articles. Allows circumstantial evidence for mens rea."
+    },
+
+    {
+      "id": "UNCAC/ART_29",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "29",
+      "paragraph": null,
+      "title": "Statute of limitations",
+      "full_text": "Each State Party shall, where appropriate, establish under its domestic law a long statute of limitations period in which to commence proceedings for any offence established in accordance with this Convention and establish a longer statute of limitations period or provide for the suspension of the statute of limitations where the alleged offender has evaded the administration of justice.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": null,
+        "conduct": null,
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": [],
+      "notes": "Requires long limitation period. Longer period or suspension if offender evades justice. No specific slots filled — this is a procedural requirement applicable to all Convention offences."
+    },
+
+    {
+      "id": "UNCAC/ART_30",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "30",
+      "paragraph": null,
+      "title": "Prosecution, adjudication and sanctions",
+      "full_text": "1. Each State Party shall make the commission of an offence established in accordance with this Convention liable to sanctions that take into account the gravity of that offence. 2. Each State Party shall take such measures as may be necessary to establish or maintain, in accordance with its legal system and constitutional principles, an appropriate balance between any immunities or jurisdictional privileges accorded to its public officials for the performance of their functions and the possibility, when necessary, of effectively investigating, prosecuting and adjudicating offences established in accordance with this Convention. 3. Each State Party shall endeavour to ensure that any discretionary legal powers under its domestic law relating to the prosecution of persons for offences established in accordance with this Convention are exercised to maximize the effectiveness of law enforcement measures in respect of those offences and with due regard to the need to deter the commission of such offences. 6. Each State Party, to the extent consistent with the fundamental principles of its legal system, shall consider establishing procedures through which a public official accused of an offence established in accordance with this Convention may, where appropriate, be removed, suspended or reassigned by the appropriate authority. 7. Where warranted by the gravity of the offence, each State Party, to the extent consistent with the fundamental principles of its legal system, shall consider establishing procedures for the disqualification, by court order or any other appropriate means, of persons convicted of offences from: (a) Holding public office; and (b) Holding office in an enterprise owned in whole or in part by the State.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": ["prosecution service", "judicial system"]},
+        "mandate": {"value": ["sanctions proportionate to gravity of offence", "balance immunities with effective prosecution", "maximize effectiveness of law enforcement", "removal, suspension or reassignment of accused officials", "disqualification from public office for convicted persons"]},
+        "independence": {"value": "discretionary powers exercised to maximize effectiveness"},
+        "resources": null,
+        "powers": {"value": ["removal, suspension or reassignment of accused officials", "disqualification from public office", "disqualification from office in state enterprise"]},
+        "reporting": null,
+        "accountability": null
+      },
+      "cross_references": [],
+      "notes": "Paras 6-7 (removal, disqualification) are 'shall consider'. Para 10 requires efforts to promote reintegration of convicted persons."
+    },
+
+    {
+      "id": "UNCAC/ART_31",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "31",
+      "paragraph": null,
+      "title": "Freezing, seizure and confiscation",
+      "full_text": "1. Each State Party shall take, to the greatest extent possible within its domestic legal system, such measures as may be necessary to enable confiscation of: (a) Proceeds of crime derived from offences established in accordance with this Convention or property the value of which corresponds to that of such proceeds; (b) Property, equipment or other instrumentalities used in or destined for use in offences established in accordance with this Convention. 2. Each State Party shall take such measures as may be necessary to enable the identification, tracing, freezing or seizure of any item referred to in paragraph 1 of this article for the purpose of eventual confiscation. 3. Each State Party shall adopt, in accordance with its domestic law, such legislative and other measures as may be necessary to regulate the administration by the competent authorities of frozen, seized or confiscated property. 7. For the purpose of this article and article 55 of this Convention, each State Party shall empower its courts or other competent authorities to order that bank, financial or commercial records be made available or seized. A State Party shall not decline to act under the provisions of this paragraph on the ground of bank secrecy.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "asset_recovery",
+      "pattern": {
+        "asset_type": {"value": ["proceeds of crime", "property of equivalent value", "equipment", "instrumentalities used in or destined for use in offences"], "original_text": "Proceeds of crime derived from offences ... or property the value of which corresponds to that of such proceeds; Property, equipment or other instrumentalities used in or destined for use in offences"},
+        "asset_status": {"value": ["identified", "traced", "frozen", "seized", "confiscated"]},
+        "mechanism": {"value": ["court order", "competent authority order"], "conditions": ["bank secrecy shall not be a ground for declining"]},
+        "preconditions": null,
+        "procedures": {"value": ["regulate administration of frozen, seized or confiscated property", "courts empowered to order bank, financial or commercial records made available"]},
+        "return_conditions": null
+      },
+      "cross_references": ["55"],
+      "notes": "Also covers transformed/converted proceeds (para 4), intermingled property up to assessed value (para 5), and income derived from proceeds (para 6). Para 8: States may consider requiring offender to demonstrate lawful origin (reverse burden)."
+    },
+
+    {
+      "id": "UNCAC/ART_32",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "32",
+      "paragraph": null,
+      "title": "Protection of witnesses, experts and victims",
+      "full_text": "1. Each State Party shall take appropriate measures in accordance with its domestic legal system and within its means to provide effective protection from potential retaliation or intimidation for witnesses and experts who give testimony concerning offences established in accordance with this Convention and, as appropriate, for their relatives and other persons close to them. 2. The measures envisaged in paragraph 1 of this article may include, inter alia, without prejudice to the rights of the defendant, including the right to due process: (a) Establishing procedures for the physical protection of such persons, such as, to the extent necessary and feasible, relocating them and permitting, where appropriate, non-disclosure or limitations on the disclosure of information concerning the identity and whereabouts of such persons; (b) Providing evidentiary rules to permit witnesses and experts to give testimony in a manner that ensures the safety of such persons, such as permitting testimony to be given through the use of communications technology such as video or other adequate means. 4. The provisions of this article shall also apply to victims insofar as they are witnesses.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "protection",
+      "pattern": {
+        "protected_person": {"value": ["witnesses", "experts", "their relatives", "other persons close to them", "victims insofar as they are witnesses"], "original_text": "witnesses and experts who give testimony ... and, as appropriate, for their relatives and other persons close to them"},
+        "protected_action": {"value": "giving testimony concerning Convention offences"},
+        "prohibited_retaliation": {"value": ["retaliation", "intimidation"], "original_text": "potential retaliation or intimidation"},
+        "remedy": {"value": ["physical protection", "relocation", "non-disclosure or limitations on disclosure of identity and whereabouts", "testimony via communications technology such as video"], "original_text": "Establishing procedures for the physical protection ... relocating them and permitting ... non-disclosure ... Providing evidentiary rules to permit witnesses and experts to give testimony ... such as permitting testimony to be given through the use of communications technology such as video"},
+        "qualifying_conditions": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_33",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "33",
+      "paragraph": null,
+      "title": "Protection of reporting persons",
+      "full_text": "Each State Party shall consider incorporating into its domestic legal system appropriate measures to provide protection against any unjustified treatment for any person who reports in good faith and on reasonable grounds to the competent authorities any facts concerning offences established in accordance with this Convention.",
+      "deontic_strength": "recommended",
+      "normative_force": "obligation",
+      "pattern_type": "protection",
+      "pattern": {
+        "protected_person": {"value": "any person who reports", "original_text": "any person who reports"},
+        "protected_action": {"value": "reporting facts concerning Convention offences to competent authorities", "original_text": "reports in good faith and on reasonable grounds to the competent authorities any facts concerning offences"},
+        "prohibited_retaliation": {"value": "any unjustified treatment", "original_text": "protection against any unjustified treatment"},
+        "remedy": null,
+        "qualifying_conditions": {"value": ["good faith", "reasonable grounds"], "original_text": "in good faith and on reasonable grounds"}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_34",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "34",
+      "paragraph": null,
+      "title": "Consequences of acts of corruption",
+      "full_text": "With due regard to the rights of third parties acquired in good faith, each State Party shall take measures, in accordance with the fundamental principles of its domestic law, to address consequences of corruption. In this context, States Parties may consider corruption a relevant factor in legal proceedings to annul or rescind a contract, withdraw a concession or other similar instrument or take any other remedial action.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "protection",
+      "pattern": {
+        "protected_person": {"value": "entities or persons affected by corruption"},
+        "protected_action": {"value": "legal proceedings addressing consequences of corruption"},
+        "prohibited_retaliation": null,
+        "remedy": {"value": ["annul or rescind contract", "withdraw concession", "other remedial action"], "original_text": "annul or rescind a contract, withdraw a concession or other similar instrument or take any other remedial action", "conditions": ["'may consider' — not mandatory"]},
+        "qualifying_conditions": {"value": "with due regard to rights of third parties acquired in good faith"}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_35",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "35",
+      "paragraph": null,
+      "title": "Compensation for damage",
+      "full_text": "Each State Party shall take such measures as may be necessary, in accordance with principles of its domestic law, to ensure that entities or persons who have suffered damage as a result of an act of corruption have the right to initiate legal proceedings against those responsible for that damage in order to obtain compensation.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "protection",
+      "pattern": {
+        "protected_person": {"value": "entities or persons who suffered damage from corruption", "original_text": "entities or persons who have suffered damage as a result of an act of corruption"},
+        "protected_action": {"value": "initiating legal proceedings for compensation", "original_text": "the right to initiate legal proceedings against those responsible for that damage"},
+        "prohibited_retaliation": null,
+        "remedy": {"value": "compensation for damage", "original_text": "in order to obtain compensation"},
+        "qualifying_conditions": {"value": "damage as a result of an act of corruption"}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_36",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "36",
+      "paragraph": null,
+      "title": "Specialized authorities",
+      "full_text": "Each State Party shall, in accordance with the fundamental principles of its legal system, ensure the existence of a body or bodies or persons specialized in combating corruption through law enforcement. Such body or bodies or persons shall be granted the necessary independence, in accordance with the fundamental principles of the legal system of the State Party, to be able to carry out their functions effectively and without any undue influence. Such persons or staff of such body or bodies should have the appropriate training and resources to carry out their tasks.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": "specialized anti-corruption law enforcement body or persons"},
+        "mandate": {"value": "combating corruption through law enforcement"},
+        "independence": {"value": "necessary independence, without any undue influence", "original_text": "granted the necessary independence ... to be able to carry out their functions effectively and without any undue influence"},
+        "resources": {"value": ["appropriate training", "resources"], "conditions": ["'should have' — slightly weaker than 'shall'"]},
+        "powers": null,
+        "reporting": null,
+        "accountability": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_37",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "37",
+      "paragraph": null,
+      "title": "Cooperation with law enforcement authorities",
+      "full_text": "1. Each State Party shall take appropriate measures to encourage persons who participate or who have participated in the commission of an offence established in accordance with this Convention to supply information useful to competent authorities for investigative and evidentiary purposes and to provide factual, specific help to competent authorities that may contribute to depriving offenders of the proceeds of crime and to recovering such proceeds. 2. Each State Party shall consider providing for the possibility, in appropriate cases, of mitigating punishment of an accused person who provides substantial cooperation in the investigation or prosecution of an offence established in accordance with this Convention. 3. Each State Party shall consider providing for the possibility, in accordance with fundamental principles of its domestic law, of granting immunity from prosecution to a person who provides substantial cooperation in the investigation or prosecution of an offence established in accordance with this Convention.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": "law enforcement authorities"},
+        "mandate": {"value": ["encourage cooperation from offence participants", "facilitate supply of investigative and evidentiary information", "help deprive offenders of proceeds and recover them"]},
+        "independence": null,
+        "resources": null,
+        "powers": {"value": ["mitigation of punishment for substantial cooperation", "immunity from prosecution for substantial cooperation"], "conditions": ["both are 'shall consider' — not mandatory"]},
+        "reporting": null,
+        "accountability": null
+      },
+      "cross_references": ["32"]
+    },
+
+    {
+      "id": "UNCAC/ART_38",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "38",
+      "paragraph": null,
+      "title": "Cooperation between national authorities",
+      "full_text": "Each State Party shall take such measures as may be necessary to encourage, in accordance with its domestic law, cooperation between, on the one hand, its public authorities, as well as its public officials, and, on the other hand, its authorities responsible for investigating and prosecuting criminal offences. Such cooperation may include: (a) Informing the latter authorities, on their own initiative, where there are reasonable grounds to believe that any of the offences established in accordance with articles 15, 21 and 23 of this Convention has been committed; or (b) Providing, upon request, to the latter authorities all necessary information.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": ["public authorities and officials", "investigating and prosecuting authorities"]},
+        "mandate": {"value": ["inter-agency cooperation", "proactive reporting of suspected offences (Art. 15, 21, 23)", "providing information upon request"]},
+        "independence": null,
+        "resources": null,
+        "powers": null,
+        "reporting": null,
+        "accountability": null
+      },
+      "cross_references": ["15", "21", "23"]
+    },
+
+    {
+      "id": "UNCAC/ART_39",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "39",
+      "paragraph": null,
+      "title": "Cooperation between national authorities and the private sector",
+      "full_text": "1. Each State Party shall take such measures as may be necessary to encourage, in accordance with its domestic law, cooperation between national investigating and prosecuting authorities and entities of the private sector, in particular financial institutions, relating to matters involving the commission of offences established in accordance with this Convention. 2. Each State Party shall consider encouraging its nationals and other persons with a habitual residence in its territory to report to the national investigating and prosecuting authorities the commission of an offence established in accordance with this Convention.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": ["national investigating and prosecuting authorities", "private sector entities", "financial institutions"]},
+        "mandate": {"value": ["cooperation between authorities and private sector on Convention offences", "encourage nationals and residents to report offences"]},
+        "independence": null,
+        "resources": null,
+        "powers": null,
+        "reporting": null,
+        "accountability": null
+      },
+      "cross_references": [],
+      "notes": "Para 2 (encouraging reporting by nationals) is 'shall consider'."
+    },
+
+    {
+      "id": "UNCAC/ART_40",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "40",
+      "paragraph": null,
+      "title": "Bank secrecy",
+      "full_text": "Each State Party shall ensure that, in the case of domestic criminal investigations of offences established in accordance with this Convention, there are appropriate mechanisms available within its domestic legal system to overcome obstacles that may arise out of the application of bank secrecy laws.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": "domestic legal system mechanisms"},
+        "mandate": {"value": "overcome obstacles arising from bank secrecy in criminal investigations of Convention offences"},
+        "independence": null,
+        "resources": null,
+        "powers": {"value": "overcome bank secrecy laws"},
+        "reporting": null,
+        "accountability": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_41",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "41",
+      "paragraph": null,
+      "title": "Criminal record",
+      "full_text": "Each State Party may adopt such legislative or other measures as may be necessary to take into consideration, under such terms as and for the purpose that it deems appropriate, any previous conviction in another State of an alleged offender for the purpose of using such information in criminal proceedings relating to an offence established in accordance with this Convention.",
+      "deontic_strength": "optional",
+      "normative_force": "permission",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": null,
+        "conduct": null,
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "cross_references": [],
+      "notes": "Permissive provision ('may'). Allows consideration of foreign criminal records in domestic proceedings."
+    },
+
+    {
+      "id": "UNCAC/ART_42",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "42",
+      "paragraph": null,
+      "title": "Jurisdiction",
+      "full_text": "1. Each State Party shall adopt such measures as may be necessary to establish its jurisdiction over the offences established in accordance with this Convention when: (a) The offence is committed in the territory of that State Party; or (b) The offence is committed on board a vessel that is flying the flag of that State Party or an aircraft that is registered under the laws of that State Party at the time that the offence is committed. 2. Subject to article 4 of this Convention, a State Party may also establish its jurisdiction over any such offence when: (a) The offence is committed against a national of that State Party; or (b) The offence is committed by a national of that State Party or a stateless person who has his or her habitual residence in its territory; or (c) The offence is one of those established in accordance with article 23, paragraph 1 (b) (ii), of this Convention and is committed outside its territory with a view to the commission of an offence established in accordance with article 23, paragraph 1 (a) (i) or (ii) or (b) (i), of this Convention within its territory; or (d) The offence is committed against the State Party. 3. For the purposes of article 44 of this Convention, each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences established in accordance with this Convention when the alleged offender is present in its territory and it does not extradite such person solely on the ground that he or she is one of its nationals.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "criminalization",
+      "pattern": {
+        "perpetrator": null,
+        "conduct": null,
+        "recipient": null,
+        "advantage": null,
+        "mens_rea": null,
+        "mode": null,
+        "purpose": null,
+        "beneficiary": null
+      },
+      "jurisdiction": {
+        "territorial": true,
+        "nationality_based": true,
+        "extraterritorial": true,
+        "universal": false,
+        "details": "Mandatory: territorial (para 1(a)) + flag/aircraft (para 1(b)) + presence when not extraditing own nationals (para 3). Optional (may): passive personality — against national (para 2(a)), active personality — by national (para 2(b)), preparatory ML acts abroad (para 2(c)), state interest — against the State (para 2(d))."
+      },
+      "cross_references": ["44"]
+    },
+
+    {
+      "id": "UNCAC/ART_43",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "43",
+      "paragraph": null,
+      "title": "International cooperation",
+      "full_text": "1. States Parties shall cooperate in criminal matters in accordance with articles 44 to 50 of this Convention. Where appropriate and consistent with their domestic legal system, States Parties shall consider assisting each other in investigations of and proceedings in civil and administrative matters relating to corruption. 2. In matters of international cooperation, whenever dual criminality is considered a requirement, it shall be deemed fulfilled irrespective of whether the laws of the requested State Party place the offence within the same category of offence or denominate the offence by the same terminology as the requesting State Party, if the conduct underlying the offence for which assistance is sought is a criminal offence under the laws of both States Parties.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "cooperation",
+      "pattern": {
+        "mechanism": {"value": "cooperation in criminal matters (Art. 44-50)"},
+        "requesting_state": {"value": "any State Party"},
+        "requested_state": {"value": "any State Party"},
+        "preconditions": {"value": "dual criminality deemed fulfilled if underlying conduct is criminal in both States", "original_text": "dual criminality ... shall be deemed fulfilled irrespective of whether the laws of the requested State Party place the offence within the same category of offence or denominate the offence by the same terminology"},
+        "grounds_for_refusal": null,
+        "procedures": null
+      },
+      "cross_references": ["44", "45", "46", "47", "48", "49", "50"],
+      "notes": "Cooperation in civil and administrative matters is 'shall consider'."
+    },
+
+    {
+      "id": "UNCAC/ART_44",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "44",
+      "paragraph": null,
+      "title": "Extradition",
+      "full_text": "1. This article shall apply to the offences established in accordance with this Convention where the person who is the subject of the request for extradition is present in the territory of the requested State Party, provided that the offence for which extradition is sought is punishable under the domestic law of both the requesting State Party and the requested State Party. 4. Each of the offences to which this article applies shall be deemed to be included as an extraditable offence in any extradition treaty existing between States Parties. 5. If a State Party that makes extradition conditional on the existence of a treaty receives a request for extradition from another State Party with which it has no extradition treaty, it may consider this Convention the legal basis for extradition. 8. Extradition shall be subject to the conditions provided for by the domestic law of the requested State Party or by applicable extradition treaties, including, inter alia, conditions in relation to the minimum penalty requirement for extradition and the grounds upon which the requested State Party may refuse extradition. 11. A State Party in whose territory an alleged offender is found, if it does not extradite such person ... shall, at the request of the State Party seeking extradition, be obliged to submit the case without undue delay to its competent authorities for the purpose of prosecution. 15. Nothing in this Convention shall be interpreted as imposing an obligation to extradite if the requested State Party has substantial grounds for believing that the request has been made for the purpose of prosecuting or punishing a person on account of that person's sex, race, religion, nationality, ethnic origin or political opinions. 16. States Parties may not refuse a request for extradition on the sole ground that the offence is also considered to involve fiscal matters.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "cooperation",
+      "pattern": {
+        "mechanism": {"value": "extradition"},
+        "requesting_state": {"value": "any State Party"},
+        "requested_state": {"value": "any State Party where person is present"},
+        "preconditions": {"value": ["offence punishable under domestic law of both parties (dual criminality)", "person present in territory of requested State"], "conditions": ["State Party may waive dual criminality (para 2)"]},
+        "grounds_for_refusal": {"value": ["request made for discriminatory purpose (sex, race, religion, nationality, ethnic origin, political opinions)"], "conditions": ["political offence exclusion not permitted (para 4)", "fiscal matters not sole ground for refusal (para 16)"]},
+        "procedures": {"value": ["Convention offences deemed extraditable in existing treaties", "Convention may serve as legal basis for extradition (para 5)", "endeavour to expedite and simplify evidentiary requirements (para 9)", "aut dedere aut judicare — extradite or prosecute (para 11)"]}
+      },
+      "cross_references": ["42"]
+    },
+
+    {
+      "id": "UNCAC/ART_45",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "45",
+      "paragraph": null,
+      "title": "Transfer of sentenced persons",
+      "full_text": "States Parties may consider entering into bilateral or multilateral agreements or arrangements on the transfer to their territory of persons sentenced to imprisonment or other forms of deprivation of liberty for offences established in accordance with this Convention in order that they may complete their sentences there.",
+      "deontic_strength": "optional",
+      "normative_force": "permission",
+      "pattern_type": "cooperation",
+      "pattern": {
+        "mechanism": {"value": "transfer of sentenced persons to complete sentences in home country"},
+        "requesting_state": null,
+        "requested_state": null,
+        "preconditions": {"value": "bilateral or multilateral agreement"},
+        "grounds_for_refusal": null,
+        "procedures": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_46",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "46",
+      "paragraph": null,
+      "title": "Mutual legal assistance",
+      "full_text": "1. States Parties shall afford one another the widest measure of mutual legal assistance in investigations, prosecutions and judicial proceedings in relation to the offences covered by this Convention. 3. Mutual legal assistance to be afforded in accordance with this article may be requested for any of the following purposes: (a) Taking evidence or statements from persons; (b) Effecting service of judicial documents; (c) Executing searches and seizures, and freezing; (d) Examining objects and sites; (e) Providing information, evidentiary items and expert evaluations; (f) Providing originals or certified copies of relevant documents and records; (g) Identifying or tracing proceeds of crime, property, instrumentalities or other things for evidentiary purposes; (h) Facilitating the voluntary appearance of persons in the requesting State Party; (i) Any other type of assistance that is not contrary to the domestic law of the requested State Party; (j) Identifying, freezing and tracing proceeds of crime in accordance with chapter V; (k) The recovery of assets, in accordance with chapter V. 8. States Parties shall not decline to render mutual legal assistance pursuant to this article on the ground of bank secrecy. 21. Mutual legal assistance may be refused: (a) If the request is not made in conformity with the provisions of this article; (b) If the requested State Party considers that execution of the request is likely to prejudice its sovereignty, security, ordre public or other essential interests; (c) If the authorities of the requested State Party would be prohibited by its domestic law from carrying out the action requested with regard to any similar offence; (d) If it would be contrary to the legal system of the requested State Party relating to mutual legal assistance for the request to be granted. 22. States Parties may not refuse a request for mutual legal assistance on the sole ground that the offence is also considered to involve fiscal matters.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "cooperation",
+      "pattern": {
+        "mechanism": {"value": "mutual legal assistance"},
+        "requesting_state": {"value": "any State Party"},
+        "requested_state": {"value": "any State Party"},
+        "preconditions": {"value": "investigations, prosecutions or judicial proceedings relating to Convention offences", "conditions": ["bank secrecy shall not be ground for declining (para 8)", "dual criminality: deemed fulfilled if underlying conduct is criminal in both States (para 9(a))", "may render non-coercive assistance even absent dual criminality (para 9(b))"]},
+        "grounds_for_refusal": {"value": ["request not in conformity with article", "prejudice to sovereignty, security, ordre public or other essential interests", "domestic law would prohibit the action for similar domestic offence", "contrary to legal system relating to MLA"], "conditions": ["fiscal matters not sole ground for refusal (para 22)", "reasons shall be given for any refusal (para 23)"]},
+        "procedures": {"value": ["taking evidence and statements", "service of judicial documents", "searches, seizures, freezing", "examining objects and sites", "providing information and evidentiary items", "identifying and tracing proceeds of crime", "facilitating voluntary appearance", "recovery of assets (chapter V)", "central authority designated for requests (para 13)", "requests in writing in acceptable language (para 14)", "video testimony where individual cannot appear in person (para 18)"]}
+      },
+      "cross_references": ["26", "55"]
+    },
+
+    {
+      "id": "UNCAC/ART_47",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "47",
+      "paragraph": null,
+      "title": "Transfer of criminal proceedings",
+      "full_text": "States Parties shall consider the possibility of transferring to one another proceedings for the prosecution of an offence established in accordance with this Convention in cases where such transfer is considered to be in the interests of the proper administration of justice, in particular in cases where several jurisdictions are involved, with a view to concentrating the prosecution.",
+      "deontic_strength": "recommended",
+      "normative_force": "obligation",
+      "pattern_type": "cooperation",
+      "pattern": {
+        "mechanism": {"value": "transfer of criminal proceedings"},
+        "requesting_state": null,
+        "requested_state": null,
+        "preconditions": {"value": ["interests of proper administration of justice", "multiple jurisdictions involved"]},
+        "grounds_for_refusal": null,
+        "procedures": {"value": "concentrate prosecution in appropriate jurisdiction"}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_48",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "48",
+      "paragraph": null,
+      "title": "Law enforcement cooperation",
+      "full_text": "1. States Parties shall cooperate closely with one another, consistent with their respective domestic legal and administrative systems, to enhance the effectiveness of law enforcement action to combat the offences covered by this Convention. States Parties shall, in particular, take effective measures: (a) To enhance and, where necessary, to establish channels of communication between their competent authorities; (b) To cooperate with other States Parties in conducting inquiries concerning identity, whereabouts and activities of suspects, movement of proceeds, property, equipment or instrumentalities; (c) To provide, where appropriate, necessary items or quantities of substances for analytical or investigative purposes; (d) To exchange information concerning specific means and methods used to commit offences, including the use of false identities, forged documents and other means of concealment; (e) To facilitate effective coordination between agencies and the posting of liaison officers; (f) To exchange information and coordinate administrative and other measures for early identification of offences.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "cooperation",
+      "pattern": {
+        "mechanism": {"value": "law enforcement cooperation"},
+        "requesting_state": {"value": "any State Party"},
+        "requested_state": {"value": "any State Party"},
+        "preconditions": null,
+        "grounds_for_refusal": null,
+        "procedures": {"value": ["channels of communication between competent authorities", "cooperation in inquiries on suspects and proceeds", "exchange of analytical/investigative items", "exchange of information on means and methods of offences", "coordination between agencies", "posting of liaison officers", "early identification of offences"]}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_49",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "49",
+      "paragraph": null,
+      "title": "Joint investigations",
+      "full_text": "States Parties shall consider concluding bilateral or multilateral agreements or arrangements whereby, in relation to matters that are the subject of investigations, prosecutions or judicial proceedings in one or more States, the competent authorities concerned may establish joint investigative bodies. In the absence of such agreements or arrangements, joint investigations may be undertaken by agreement on a case-by-case basis. The States Parties involved shall ensure that the sovereignty of the State Party in whose territory such investigation is to take place is fully respected.",
+      "deontic_strength": "recommended",
+      "normative_force": "obligation",
+      "pattern_type": "cooperation",
+      "pattern": {
+        "mechanism": {"value": "joint investigative bodies"},
+        "requesting_state": null,
+        "requested_state": null,
+        "preconditions": {"value": ["bilateral or multilateral agreement, or case-by-case agreement", "sovereignty of territorial State fully respected"]},
+        "grounds_for_refusal": null,
+        "procedures": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_50",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "50",
+      "paragraph": null,
+      "title": "Special investigative techniques",
+      "full_text": "1. In order to combat corruption effectively, each State Party shall, to the extent permitted by the basic principles of its domestic legal system and in accordance with the conditions prescribed by its domestic law, take such measures as may be necessary, within its means, to allow for the appropriate use by its competent authorities of controlled delivery and, where it deems appropriate, other special investigative techniques, such as electronic or other forms of surveillance and undercover operations, within its territory, and to allow for the admissibility in court of evidence derived therefrom. 2. For the purpose of investigating the offences covered by this Convention, States Parties are encouraged to conclude, when necessary, appropriate bilateral or multilateral agreements or arrangements for using such special investigative techniques in the context of cooperation at the international level.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "cooperation",
+      "pattern": {
+        "mechanism": {"value": ["controlled delivery", "electronic or other forms of surveillance", "undercover operations"], "conditions": ["surveillance and undercover are 'where it deems appropriate'"]},
+        "requesting_state": null,
+        "requested_state": null,
+        "preconditions": {"value": "permitted by basic principles of domestic legal system"},
+        "grounds_for_refusal": null,
+        "procedures": {"value": ["admissibility in court of evidence derived from special techniques", "bilateral or multilateral agreements for international use"]}
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_51",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "51",
+      "paragraph": null,
+      "title": "General provision — asset recovery",
+      "full_text": "The return of assets pursuant to this chapter is a fundamental principle of this Convention, and States Parties shall afford one another the widest measure of cooperation and assistance in this regard.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "asset_recovery",
+      "pattern": {
+        "asset_type": null,
+        "asset_status": null,
+        "mechanism": {"value": "widest measure of cooperation and assistance"},
+        "preconditions": null,
+        "procedures": null,
+        "return_conditions": null
+      },
+      "cross_references": [],
+      "notes": "Asset recovery declared a fundamental principle of the Convention."
+    },
+
+    {
+      "id": "UNCAC/ART_52",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "52",
+      "paragraph": null,
+      "title": "Prevention and detection of transfers of proceeds of crime",
+      "full_text": "1. Each State Party shall take such measures as may be necessary, in accordance with its domestic law, to require financial institutions within its jurisdiction to verify the identity of customers, to take reasonable steps to determine the identity of beneficial owners of funds deposited into high-value accounts and to conduct enhanced scrutiny of accounts sought or maintained by or on behalf of individuals who are, or have been, entrusted with prominent public functions and their family members and close associates. 4. Each State Party shall implement appropriate and effective measures to prevent, with the help of its regulatory and oversight bodies, the establishment of banks that have no physical presence and that are not affiliated with a regulated financial group. 5. Each State Party shall consider establishing, in accordance with its domestic law, effective financial disclosure systems for appropriate public officials and shall provide for appropriate sanctions for non-compliance.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "asset_recovery",
+      "pattern": {
+        "asset_type": {"value": "funds in financial institution accounts"},
+        "asset_status": {"value": "monitored"},
+        "mechanism": {"value": ["customer identity verification", "beneficial owner identification for high-value accounts", "enhanced scrutiny of PEP accounts", "financial disclosure systems for public officials"], "conditions": ["financial disclosure is 'shall consider'"]},
+        "preconditions": {"value": ["individuals entrusted with prominent public functions", "family members and close associates"]},
+        "procedures": {"value": ["adequate records over appropriate period", "no banks without physical presence (shell banks)", "no correspondent banking with shell banks", "appropriate sanctions for non-compliance with disclosure"]},
+        "return_conditions": null
+      },
+      "cross_references": ["14"]
+    },
+
+    {
+      "id": "UNCAC/ART_53",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "53",
+      "paragraph": null,
+      "title": "Measures for direct recovery of property",
+      "full_text": "Each State Party shall, in accordance with its domestic law: (a) Take such measures as may be necessary to permit another State Party to initiate civil action in its courts to establish title to or ownership of property acquired through the commission of an offence established in accordance with this Convention; (b) Take such measures as may be necessary to permit its courts to order those who have committed offences established in accordance with this Convention to pay compensation or damages to another State Party that has been harmed by such offences; and (c) Take such measures as may be necessary to permit its courts or competent authorities, when having to decide on confiscation, to recognize another State Party's claim as a legitimate owner of property acquired through the commission of an offence established in accordance with this Convention.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "asset_recovery",
+      "pattern": {
+        "asset_type": {"value": "property acquired through Convention offences"},
+        "asset_status": {"value": "subject to civil proceedings or confiscation decisions"},
+        "mechanism": {"value": ["civil action by foreign State Party to establish title", "court-ordered compensation or damages to harmed State Party", "recognition of foreign State Party's ownership claim in confiscation proceedings"]},
+        "preconditions": null,
+        "procedures": null,
+        "return_conditions": null
+      },
+      "cross_references": []
+    },
+
+    {
+      "id": "UNCAC/ART_54",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "54",
+      "paragraph": null,
+      "title": "Mechanisms for recovery of property through international cooperation in confiscation",
+      "full_text": "1. Each State Party, in order to provide mutual legal assistance pursuant to article 55 of this Convention with respect to property acquired through or involved in the commission of an offence established in accordance with this Convention, shall, in accordance with its domestic law: (a) Take such measures as may be necessary to permit its competent authorities to give effect to an order of confiscation issued by a court of another State Party; (b) Take such measures as may be necessary to permit its competent authorities, where they have jurisdiction, to order the confiscation of such property of foreign origin by adjudication of an offence of money-laundering or such other offence as may be within its jurisdiction; and (c) Consider taking such measures as may be necessary to allow confiscation of such property without a criminal conviction in cases in which the offender cannot be prosecuted by reason of death, flight or absence or in other appropriate cases.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "asset_recovery",
+      "pattern": {
+        "asset_type": {"value": ["proceeds of crime", "property of foreign origin"]},
+        "asset_status": {"value": ["frozen", "seized", "confiscated"]},
+        "mechanism": {"value": ["give effect to foreign confiscation order (para 1(a))", "confiscation of foreign-origin property via ML adjudication (para 1(b))", "non-conviction based confiscation (para 1(c))"], "conditions": ["non-conviction based confiscation is 'consider' only"]},
+        "preconditions": {"value": ["reasonable basis to believe sufficient grounds (para 2(a)(b))", "property would eventually be subject to confiscation order"]},
+        "procedures": null,
+        "return_conditions": null
+      },
+      "cross_references": ["31", "55"]
+    },
+
+    {
+      "id": "UNCAC/ART_55",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "55",
+      "paragraph": null,
+      "title": "International cooperation for purposes of confiscation",
+      "full_text": "1. A State Party that has received a request from another State Party having jurisdiction over an offence established in accordance with this Convention for confiscation of proceeds of crime, property, equipment or other instrumentalities referred to in article 31, paragraph 1, of this Convention situated in its territory shall, to the greatest extent possible within its domestic legal system: (a) Submit the request to its competent authorities for the purpose of obtaining an order of confiscation and, if such an order is granted, give effect to it; or (b) Submit to its competent authorities, with a view to giving effect to it to the extent requested, an order of confiscation issued by a court in the territory of the requesting State Party. 2. Following a request made by another State Party having jurisdiction, the requested State Party shall take measures to identify, trace and freeze or seize proceeds of crime for the purpose of eventual confiscation. 3. The provisions of article 46 of this Convention are applicable, mutatis mutandis, to this article. 8. States Parties shall not decline to render mutual legal assistance pursuant to this article on the ground of bank secrecy.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "asset_recovery",
+      "pattern": {
+        "asset_type": {"value": ["proceeds of crime", "property", "equipment", "instrumentalities"]},
+        "asset_status": {"value": ["identified", "traced", "frozen", "seized", "confiscated"]},
+        "mechanism": {"value": ["submit request to competent authorities for confiscation order", "give effect to foreign confiscation order"]},
+        "preconditions": {"value": ["requesting State has jurisdiction", "bank secrecy not a ground for refusal"]},
+        "procedures": {"value": ["request must describe property, provide estimated value, state facts (para 3)", "Art. 46 provisions apply mutatis mutandis"]},
+        "return_conditions": null
+      },
+      "cross_references": ["31", "46"]
+    },
+
+    {
+      "id": "UNCAC/ART_56",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "56",
+      "paragraph": null,
+      "title": "Special cooperation",
+      "full_text": "Without prejudice to its domestic law, each State Party shall endeavour to take measures to permit it to forward, without prejudice to its own investigations, prosecutions or judicial proceedings, information on proceeds of offences established in accordance with this Convention to another State Party without prior request, when it considers that the disclosure of such information might assist the receiving State Party in initiating or carrying out investigations, prosecutions or judicial proceedings or might lead to a request by that State Party under this chapter of the Convention.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "asset_recovery",
+      "pattern": {
+        "asset_type": {"value": "proceeds of Convention offences"},
+        "asset_status": {"value": "information forwarded"},
+        "mechanism": {"value": "spontaneous information sharing without prior request"},
+        "preconditions": {"value": "disclosure might assist receiving State in investigations, prosecutions or judicial proceedings"},
+        "procedures": null,
+        "return_conditions": null
+      },
+      "cross_references": [],
+      "notes": "'Shall endeavour' — mandatory but with flexibility."
+    },
+
+    {
+      "id": "UNCAC/ART_57",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "57",
+      "paragraph": null,
+      "title": "Return and disposal of assets",
+      "full_text": "1. Property confiscated by a State Party pursuant to article 31 or 55 of this Convention shall be disposed of, including by return to its prior legitimate owners, pursuant to paragraph 3 of this article, by that State Party in accordance with the provisions of this Convention and its domestic law. 3. In accordance with articles 46 and 55 of this Convention and paragraphs 1 and 2 of this article, the requested State Party shall: (a) In the case of embezzlement of public funds or of laundering of embezzled public funds as referred to in articles 17 and 23 of this Convention, when confiscation was executed in accordance with article 55 and on the basis of a final judgement in the requesting State Party, a requirement that can be waived by the requested State Party, return the confiscated property to the requesting State Party; (b) In the case of proceeds of any other offence covered by this Convention, when the confiscation was executed in accordance with article 55 and on the basis of a final judgement in the requesting State Party, a requirement that can be waived by the requested State Party, return the confiscated property to the requesting State Party, when the requesting State Party reasonably establishes its prior ownership of such confiscated property to the requested State Party or when the requested State Party recognizes damage to the requesting State Party as a basis for returning the confiscated property; (c) In all other cases, give priority consideration to returning confiscated property to the requesting State Party, returning such property to its prior legitimate owners or compensating the victims of the crime.",
+      "deontic_strength": "mandatory",
+      "normative_force": "obligation",
+      "pattern_type": "asset_recovery",
+      "pattern": {
+        "asset_type": {"value": "confiscated property"},
+        "asset_status": {"value": "confiscated"},
+        "mechanism": {"value": ["return to requesting State Party", "return to prior legitimate owners", "compensation to victims"]},
+        "preconditions": null,
+        "procedures": null,
+        "return_conditions": {"value": ["embezzlement of public funds (Art. 17) or laundering thereof (Art. 23): return on basis of final judgement in requesting State", "other Convention offences: return when prior ownership reasonably established or damage recognized", "all other cases: priority consideration to return, compensate victims"], "original_text": "In the case of embezzlement of public funds or of laundering of embezzled public funds ... return the confiscated property to the requesting State Party; In the case of proceeds of any other offence ... when the requesting State Party reasonably establishes its prior ownership ... or when the requested State Party recognizes damage; In all other cases, give priority consideration to returning confiscated property"}
+      },
+      "cross_references": ["17", "23", "31", "46", "55"]
+    },
+
+    {
+      "id": "UNCAC/ART_58",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "58",
+      "paragraph": null,
+      "title": "Financial intelligence unit",
+      "full_text": "States Parties shall cooperate with one another for the purpose of preventing and combating the transfer of proceeds of offences established in accordance with this Convention and of promoting ways and means of recovering such proceeds and, to that end, shall consider establishing a financial intelligence unit to be responsible for receiving, analysing and disseminating to the competent authorities reports of suspicious financial transactions.",
+      "deontic_strength": "recommended",
+      "normative_force": "obligation",
+      "pattern_type": "institutional",
+      "pattern": {
+        "institution": {"value": "financial intelligence unit"},
+        "mandate": {"value": ["receive reports of suspicious financial transactions", "analyse reports", "disseminate to competent authorities"]},
+        "independence": null,
+        "resources": null,
+        "powers": null,
+        "reporting": null,
+        "accountability": null
+      },
+      "cross_references": [],
+      "notes": "FIU establishment is 'shall consider'. Cooperation obligation in preventing transfer of proceeds is mandatory."
+    },
+
+    {
+      "id": "UNCAC/ART_59",
+      "parent_id": null,
+      "document": "UNCAC",
+      "number": "59",
+      "paragraph": null,
+      "title": "Bilateral and multilateral agreements and arrangements",
+      "full_text": "States Parties shall consider concluding bilateral or multilateral agreements or arrangements to enhance the effectiveness of international cooperation undertaken pursuant to this chapter of the Convention.",
+      "deontic_strength": "recommended",
+      "normative_force": "obligation",
+      "pattern_type": "cooperation",
+      "pattern": {
+        "mechanism": {"value": "bilateral or multilateral agreements to enhance Chapter V cooperation"},
+        "requesting_state": null,
+        "requested_state": null,
+        "preconditions": null,
+        "grounds_for_refusal": null,
+        "procedures": null
+      },
+      "cross_references": []
+    }
+
+  ]
+}

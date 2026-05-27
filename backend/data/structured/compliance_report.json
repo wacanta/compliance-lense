@@ -1,0 +1,537 @@
+{
+  "uncac_doc_id": "UNCAC",
+  "national_doc_id": "UK_BRIBERY_ACT_2010",
+  "national_jurisdiction": "UK",
+  "provision_comparisons": [
+    {
+      "mapping": {
+        "uncac_provision_id": "UNCAC/ART_15_A",
+        "national_provision_ids": [
+          "UKBA/S1_CASE1"
+        ],
+        "mapping_notes": "UKBA/S1_CASE1 criminalizes the conduct of offering, promising, or giving a financial or other advantage, which aligns with the UNCAC requirement of 'promise, offering, or giving an undue advantage'. Additionally, the provision requires the perpetrator to have intent related to inducing or rewarding improper performance, which can be seen as parallel to the intent of influencing a public official to act or refrain from acting in their official duties. However, it does not explicitly specify that the recipient has to be a national public official, hence the confidence is not higher."
+      },
+      "uncac_title": "Bribery of national public officials — active",
+      "uncac_deontic": "mandatory",
+      "pattern_type": "criminalization",
+      "slot_comparisons": [
+        {
+          "slot_name": "perpetrator",
+          "uncac_value": "any person",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "any person (P)",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both cover 'any person' as potential perpetrators."
+        },
+        {
+          "slot_name": "conduct",
+          "uncac_value": [
+            "promise",
+            "offering",
+            "giving"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "offers",
+            "promises",
+            "gives"
+          ],
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "The conduct described includes offering, promising, and giving in both provisions."
+        },
+        {
+          "slot_name": "recipient",
+          "uncac_value": "national public official",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "another person",
+          "national_conditions": [
+            "need not be the same person as the one who performs the function (s.1(4))"
+          ],
+          "national_exceptions": [],
+          "result": "national_narrower",
+          "reasoning": "UNCAC specifies national public officials, while the national law covers 'another person' broadly, not limited to public officials."
+        },
+        {
+          "slot_name": "advantage",
+          "uncac_value": "undue advantage",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "financial or other advantage",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "elaboration",
+          "reasoning": "UNCAC mentions 'undue advantage' while the national law specifies 'financial or other advantage'."
+        },
+        {
+          "slot_name": "mens_rea",
+          "uncac_value": "intentionally",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "intends to induce or reward improper performance",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "different",
+          "reasoning": "UNCAC uses 'intentionally', while the national specifies intent to induce or reward improper performance."
+        },
+        {
+          "slot_name": "mode",
+          "uncac_value": [
+            "directly",
+            "indirectly"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "directly",
+            "through a third party"
+          ],
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both provisions allow for direct or indirect (third-party) involvement."
+        },
+        {
+          "slot_name": "purpose",
+          "uncac_value": "act or refrain from acting in exercise of official duties",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "induce improper performance of relevant function or activity",
+            "reward improper performance of relevant function or activity"
+          ],
+          "national_conditions": [
+            "improper performance = breach of relevant expectation (s.4)",
+            "relevant function = public function, business activity, employment, body of persons (s.3)",
+            "expectation test = reasonable person in UK (s.5)"
+          ],
+          "national_exceptions": [],
+          "result": "different",
+          "reasoning": "UNCAC focuses on the exercise of official duties, the national law specifically on improper performance in various contexts."
+        },
+        {
+          "slot_name": "beneficiary",
+          "uncac_value": [
+            "the official",
+            "another person or entity"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": null,
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "gap",
+          "reasoning": "UNCAC specifies beneficiaries, whereas the national provision does not address this aspect."
+        }
+      ]
+    },
+    {
+      "mapping": {
+        "uncac_provision_id": "UNCAC/ART_15_B",
+        "national_provision_ids": [
+          "UKBA/S2_CASE3"
+        ],
+        "mapping_notes": "UKBA/S2_CASE3 addresses the conduct of a person requesting, agreeing to receive, or accepting an advantage with the intent that a relevant function or activity should be performed improperly. This aligns with UNCAC Art 15(b), which criminalizes the solicitation or acceptance of an undue advantage by a public official. Both provisions cover the passive bribery scenario where the official intentionally solicits or accepts an advantage in exchange for improper conduct. However, UKBA/S2_CASE3 does not specifically limit the perpetrator to public officials, leading to a slightly lower confidence."
+      },
+      "uncac_title": "Bribery of national public officials — passive",
+      "uncac_deontic": "mandatory",
+      "pattern_type": "criminalization",
+      "slot_comparisons": [
+        {
+          "slot_name": "perpetrator",
+          "uncac_value": "national public official",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "any person (R)",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "national_broader",
+          "reasoning": "The national law applies to any person, not just public officials."
+        },
+        {
+          "slot_name": "conduct",
+          "uncac_value": [
+            "solicitation",
+            "acceptance"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "requests",
+            "agrees to receive",
+            "accepts"
+          ],
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both cover solicitation and acceptance using similar terms."
+        },
+        {
+          "slot_name": "recipient",
+          "uncac_value": null,
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": null,
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "not_applicable",
+          "reasoning": "Neither provision specifies this aspect."
+        },
+        {
+          "slot_name": "advantage",
+          "uncac_value": "undue advantage",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "financial or other advantage",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both references cover undue or financial or other advantages."
+        },
+        {
+          "slot_name": "mens_rea",
+          "uncac_value": "intentionally",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "intending that relevant function or activity should be performed improperly",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "national_broader",
+          "reasoning": "The national law requires an intention regarding improper performance, broadening the scope."
+        },
+        {
+          "slot_name": "mode",
+          "uncac_value": [
+            "directly",
+            "indirectly"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "directly",
+            "through a third party"
+          ],
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both provisions cover direct and indirect methods."
+        },
+        {
+          "slot_name": "purpose",
+          "uncac_value": "act or refrain from acting in exercise of official duties",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "improper performance of relevant function or activity by R or another person",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "different",
+          "reasoning": "UNCAC focuses on official duties, while national law focuses on improper performance."
+        },
+        {
+          "slot_name": "beneficiary",
+          "uncac_value": [
+            "the official",
+            "another person or entity"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "R",
+            "another person"
+          ],
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both provisions allow for benefits to be conferred on the official/R or another person."
+        }
+      ]
+    },
+    {
+      "mapping": {
+        "uncac_provision_id": "UNCAC/ART_16_1",
+        "national_provision_ids": [
+          "UKBA/S6"
+        ],
+        "mapping_notes": "UKBA/S6 explicitly criminalizes the bribery of foreign public officials and is directly related to the active bribery of such officials, aligning with UNCAC Article 16, paragraph 1. The provision includes elements such as the intent to influence the foreign official, promising, offering, or giving an advantage, and an emphasis on obtaining or retaining business, matching the UNCAC requirement."
+      },
+      "uncac_title": "Bribery of foreign public officials and officials of public international organizations — active",
+      "uncac_deontic": "mandatory",
+      "pattern_type": "criminalization",
+      "slot_comparisons": [
+        {
+          "slot_name": "perpetrator",
+          "uncac_value": "any person",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "any person (P)",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both allow any person to be a perpetrator."
+        },
+        {
+          "slot_name": "conduct",
+          "uncac_value": [
+            "promise",
+            "offering",
+            "giving"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "offers",
+            "promises",
+            "gives"
+          ],
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both include promising, offering, and giving."
+        },
+        {
+          "slot_name": "recipient",
+          "uncac_value": [
+            "foreign public official",
+            "official of a public international organization"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "foreign public official (F)",
+            "another person at F's request or with F's assent or acquiescence"
+          ],
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "national_broader",
+          "reasoning": "National law includes additional nuance with assent or acquiescence by F."
+        },
+        {
+          "slot_name": "advantage",
+          "uncac_value": "undue advantage",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "financial or other advantage",
+          "national_conditions": [
+            "F must not be permitted or required by applicable written law to be influenced by the offer, promise or gift"
+          ],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both cover undue advantages, financial or otherwise."
+        },
+        {
+          "slot_name": "mens_rea",
+          "uncac_value": "intentionally",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "intention to influence F in F's capacity as a foreign public official",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both require intention to influence in official capacity."
+        },
+        {
+          "slot_name": "mode",
+          "uncac_value": [
+            "directly",
+            "indirectly"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "directly",
+            "through a third party"
+          ],
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both cover direct and indirect actions."
+        },
+        {
+          "slot_name": "purpose",
+          "uncac_value": [
+            "act or refrain from acting in exercise of official duties",
+            "obtain or retain business or other undue advantage in relation to conduct of international business"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "obtain or retain business, or an advantage in the conduct of business",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "national_narrower",
+          "reasoning": "National law focuses on business contexts, excluding other official acts."
+        },
+        {
+          "slot_name": "beneficiary",
+          "uncac_value": [
+            "the official",
+            "another person or entity"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "F",
+            "another person at F's request or with F's assent or acquiescence"
+          ],
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both include the official or another benefiting from the act."
+        }
+      ]
+    },
+    {
+      "mapping": {
+        "uncac_provision_id": "UNCAC/ART_21_A",
+        "national_provision_ids": [
+          "UKBA/S1_CASE1"
+        ],
+        "mapping_notes": "This provision criminalizes active bribery in a manner consistent with UNCAC Art. 21(a). It addresses offering, promising, or giving an advantage with the intent to induce improper performance, which aligns with the conduct, perpetrator, and purpose slots of the UNCAC provision regarding bribery in the private sector. While the exact wording differs, the fundamental nature of the offense is similar: providing an undue advantage to someone within a private sector entity to act improperly."
+      },
+      "uncac_title": "Bribery in the private sector — active",
+      "uncac_deontic": "recommended",
+      "pattern_type": "criminalization",
+      "slot_comparisons": [
+        {
+          "slot_name": "perpetrator",
+          "uncac_value": "any person",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "any person (P)",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both cover 'any person' as potential perpetrators of bribery."
+        },
+        {
+          "slot_name": "conduct",
+          "uncac_value": [
+            "promise",
+            "offering",
+            "giving"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "offers",
+            "promises",
+            "gives"
+          ],
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both involve promising, offering, or giving an advantage."
+        },
+        {
+          "slot_name": "recipient",
+          "uncac_value": "any person who directs or works, in any capacity, for a private sector entity",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "another person",
+          "national_conditions": [
+            "need not be the same person as the one who performs the function (s.1(4))"
+          ],
+          "national_exceptions": [],
+          "result": "different",
+          "reasoning": "UNCAC specifies the recipient within a private sector context, while national law refers to 'another person' with additional conditions."
+        },
+        {
+          "slot_name": "advantage",
+          "uncac_value": "undue advantage",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "financial or other advantage",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "national_broader",
+          "reasoning": "UNCAC specifies 'undue advantage,' while national law includes 'financial or other advantage' without undue requirement."
+        },
+        {
+          "slot_name": "mens_rea",
+          "uncac_value": "intentionally",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": "intends to induce or reward improper performance",
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "different",
+          "reasoning": "UNCAC uses 'intentionally,' while national law specifies intent related to improper performance."
+        },
+        {
+          "slot_name": "mode",
+          "uncac_value": [
+            "directly",
+            "indirectly"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "directly",
+            "through a third party"
+          ],
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "match",
+          "reasoning": "Both allow for direct or indirect action involving third parties."
+        },
+        {
+          "slot_name": "purpose",
+          "uncac_value": "act or refrain from acting in breach of duties",
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": [
+            "induce improper performance of relevant function or activity",
+            "reward improper performance of relevant function or activity"
+          ],
+          "national_conditions": [
+            "improper performance = breach of relevant expectation (s.4)",
+            "relevant function = public function, business activity, employment, body of persons (s.3)",
+            "expectation test = reasonable person in UK (s.5)"
+          ],
+          "national_exceptions": [],
+          "result": "different",
+          "reasoning": "UNCAC focuses on breach of duty, while national law defines improper performance with a reasonable expectation test."
+        },
+        {
+          "slot_name": "beneficiary",
+          "uncac_value": [
+            "the person",
+            "another person"
+          ],
+          "uncac_conditions": [],
+          "uncac_exceptions": [],
+          "national_value": null,
+          "national_conditions": [],
+          "national_exceptions": [],
+          "result": "gap",
+          "reasoning": "UNCAC mentions the beneficiary, while national law does not specify this aspect."
+        }
+      ]
+    }
+  ],
+  "unmapped_uncac": [
+    "UNCAC/ART_16_2",
+    "UNCAC/ART_17",
+    "UNCAC/ART_18_A",
+    "UNCAC/ART_18_B",
+    "UNCAC/ART_19",
+    "UNCAC/ART_20"
+  ],
+  "unmapped_national": [
+    "UKBA/S1_CASE2",
+    "UKBA/S2_CASE4",
+    "UKBA/S2_CASE5",
+    "UKBA/S2_CASE6",
+    "UKBA/S7",
+    "UKBA/S9",
+    "UKBA/S10",
+    "UKBA/S13",
+    "UKBA/S14"
+  ],
+  "notes": null
+}
