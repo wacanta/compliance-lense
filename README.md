@@ -1,6 +1,6 @@
 # ComplianceLense
 
-Structured compliance checking between international conventions and national law — going beyond RAG by decomposing legal texts into typed concept slots and comparing them systematically.
+Structured compliance checking between international conventions and national law. Going beyond RAG by decomposing legal texts into typed concept slots and comparing them systematically.
 
 ## What it does
 
